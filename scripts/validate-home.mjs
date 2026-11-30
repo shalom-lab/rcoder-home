@@ -25,7 +25,7 @@ for (const page of ['docs/index.html', 'docs/en/index.html']) {
   const image = new URL(meta['og:image']);
   assert.equal(image.protocol,'https:',page);
   assert.equal(image.origin,new URL(canonical).origin,page);
-  assert.equal(image.pathname.split('/').at(-1),page.includes('/en/') ? 'share-en.jpg' : 'share-zh.jpg',page);
+  assert.equal(image.pathname.split('/').at(-1),page.includes('/en/') ? 'share-mtcars-en.jpg' : 'share-mtcars-zh.jpg',page);
   assert.ok(statSync(resolve('docs/assets',image.pathname.split('/').at(-1))).size > 0,page);
   assert.ok(meta.description && meta['og:title'] && meta['og:description'] && meta['og:image:alt'],page);
   const titles = [...html.matchAll(/data-hero-line="(\d+)"[^>]*>(.*?)<\/span>\s*(?:\r?\n|$)/g)];

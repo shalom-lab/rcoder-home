@@ -6,6 +6,6 @@ Set **Settings → Pages → Build and deployment → Source** to **GitHub Actio
 
 ## Search and social sharing
 
-Both test pages have localized titles, descriptions, canonical and alternate URLs, and Open Graph/X cards. The preview artwork lives in `docs/assets/share-zh.jpg` and `docs/assets/share-en.jpg`. The test pages remain publicly readable but intentionally marked `noindex`.
+Both test pages have localized titles, descriptions, canonical and alternate URLs, and Open Graph/X cards. The preview artwork lives in `docs/assets/share-mtcars-zh.jpg` and `docs/assets/share-mtcars-en.jpg`. The test pages remain publicly readable but intentionally marked `noindex`.
 
 Before enabling search indexing on the final domain: confirm that both language routes and card images resolve over HTTPS, update canonical/hreflang/Open Graph/X image URLs and the sitemap together, then update the noindex check in the Pages workflow and the homepage validation script as part of the same release. Publish and reference the sitemap on the final origin, then verify both URLs in Search Console. Do not remove noindex from the test host.

@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="用自然语言告诉 Rcoder Agent 您想分析什么，让它编写并运行 R 代码，生成图表和分析报告。代码可查看、修改和重新运行。">
+<meta name="description" content="用自然语言分析 CSV，生成图表和报告。Rcoder 在浏览器中编写并运行 R 代码，代码可查看、修改和重跑。">
 <link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/">
 <meta name="color-scheme" content="light">
-<title>Rcoder｜AI 数据分析 Agent：生成图表与分析报告</title>
+<title>Rcoder｜用 R 运行数据分析的 AI Agent</title>
 <link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/">
 <link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/">
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/">
 <link rel="icon" href="assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=footer-2">
-<script src="app.js" defer></script>
-<script src="composer.js?v=3" defer></script>
+<link rel="stylesheet" href="styles.css?v=home-3">
+<script src="app.js?v=home-3" defer></script>
+<script src="composer.js?v=4" defer></script>
 <script src="hero-typing.js?v=2" defer></script>
 <meta name="robots" content="noindex, follow">
 <link rel="stylesheet" href="models.css?v=3">
@@ -24,17 +24,17 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Rcoder｜一句话，开始数据分析">
-<meta property="og:description" content="用自然语言告诉 Rcoder Agent 您想分析什么，让它编写并运行 R 代码，生成图表和分析报告。代码可查看、修改和重新运行。">
-<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-zh.jpg">
+<meta property="og:description" content="用自然语言分析 CSV，生成图表和报告。Rcoder 在浏览器中编写并运行 R 代码，代码可查看、修改和重跑。">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-zh.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Rcoder 分享卡片：一句话，开始数据分析。右侧是用 R 内置 Anscombe 数据绘制的四联散点图。">
+<meta property="og:image:alt" content="Rcoder：一句话，开始数据分析。右侧散点图展示 mtcars 中 32 款车型的车重与油耗表现。">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rcoder｜一句话，开始数据分析">
-<meta name="twitter:description" content="用自然语言告诉 Rcoder Agent 您想分析什么，让它编写并运行 R 代码，生成图表和分析报告。代码可查看、修改和重新运行。">
-<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-zh.jpg">
-<meta name="twitter:image:alt" content="Rcoder 分享卡片：一句话，开始数据分析。右侧是用 R 内置 Anscombe 数据绘制的四联散点图。">
+<meta name="twitter:description" content="用自然语言分析 CSV，生成图表和报告。Rcoder 在浏览器中编写并运行 R 代码，代码可查看、修改和重跑。">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-zh.jpg">
+<meta name="twitter:image:alt" content="Rcoder：一句话，开始数据分析。右侧散点图展示 mtcars 中 32 款车型的车重与油耗表现。">
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -74,7 +74,7 @@
           <p class="hero-description">把分析需求告诉 Rcoder Agent，直接拿到图表和分析报告。R 代码也能查看和修改。</p>
           <div class="actions">
             <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a>
-            <a class="button button-quiet" href="#demo">查看案例成果</a>
+            <a class="button button-quiet" href="#agent-preview">试用演示</a>
           </div>
           <button hidden type="button" class="hero-rotation" aria-label="标题轮播" aria-pressed="false" data-hero-pause="暂停标题" data-hero-play="播放标题"><span class="hero-rotation-icon" aria-hidden="true"></span><span data-hero-control>暂停标题</span></button>
         </div>
@@ -88,9 +88,9 @@
             <div class="agent-box">
               <textarea id="agent-input" rows="2" maxlength="400" placeholder="输入你想做的分析…">用 mtcars 画车重和燃油经济性的散点图，按自动挡和手动挡着色。</textarea>
               <div class="agent-box-tools">
-                <span class="agent-input-hint">支持中文和英文</span>
+                <span class="agent-input-hint">无需配置</span>
                 <button type="submit" class="agent-send" disabled>
-                  发送 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+                  <span data-example="运行样例" data-custom="查看如何运行">运行样例</span> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
                 </button>
               </div>
             </div>
@@ -192,7 +192,8 @@ plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>这�
       <div>
         <p class="eyebrow"><span class="eye-line"></span> R 内置数据 · MTCARS</p>
         <h2 id="demo-heading">车越重，越耗油吗？</h2>
-        <p>对比 32 款车的车重与燃油经济性，颜色区分自动挡和手动挡。</p>
+        <p>在 R 内置的 32 款车型数据中，车越重，每加仑行驶的里程通常越短。这是样本中的关联，不代表因果。</p>
+        <div class="case-facts" role="group" aria-label="按变速箱分组的平均燃油经济性"><div><strong>17.15 <small>mpg</small></strong><span>自动挡 · 19 款</span></div><div><strong>24.39 <small>mpg</small></strong><span>手动挡 · 13 款</span></div></div>
         <a class="button button-quiet release-case-download" href="assets/mtcars-chart.svg" download="rcoder-mtcars.svg">下载示例图</a> <a class="button button-quiet release-case-download" href="assets/mtcars.R" download>R 脚本</a> <a class="button button-quiet release-case-download" href="assets/mtcars_summary.csv" download>下载汇总表</a>
       </div>
       <figure class="release-case-chart"><img src="assets/mtcars-chart.svg" width="960" height="680" loading="lazy" alt="散点图：32 款汽车的车重和燃油经济性，按变速箱类型着色"></figure>
@@ -221,6 +222,7 @@ plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>这�
     <div class="shell faq-grid">
       <div><h2 id="faq-heading">常见问题</h2></div>
       <div class="faq-list">
+        <details open><summary>Rcoder 是什么？需要 API Key 吗？</summary><p>Rcoder 是浏览器里的 R 数据分析工作台。互动演示和手动运行 R 都不需要 API Key；使用 AI Agent 分析自己的数据时，需要配置模型服务商的 API Key。</p></details>
         <details><summary>我想学 R，Rcoder 能帮我吗？</summary><p>可以。告诉 Rcoder 你现在会什么、想学什么，它可以按你的程度安排练习。比如用你关心的数据画第一张图，边跑代码边解释；遇到报错，也可以接着问。</p></details>
         <details><summary>不会 R，也能分析自己的报表吗？</summary><p>可以。导入 CSV，用平常说话的方式交代任务，比如「按月份汇总销售额，画出趋势」。Rcoder Agent 会写 R 代码、运行分析并生成图表，你可以拿原表核对。</p></details>
         <details><summary>分析结果靠谱吗？AI 会不会编数字？</summary><p>用 Agent 跑分析时，图表和统计数值来自实际执行的 R 代码。代码和输出都能打开核对，改完也可以再跑。AI 仍可能读错字段、选错方法或解读有误，重要结论要复核。</p></details>

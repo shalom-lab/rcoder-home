@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Describe your analysis to Rcoder Agent. It writes and runs R code and produces charts and an analysis report. Inspect, edit, and rerun the code.">
+<meta name="description" content="Analyze CSV files in plain language and get charts and reports. Rcoder writes and runs R in your browser, with code you can inspect, edit, and rerun.">
 <link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/en/">
 <meta name="color-scheme" content="light">
-<title>Rcoder | AI Agent for Data Analysis, Charts &amp; Reports</title>
+<title>Rcoder | AI Data Analysis Agent That Runs R</title>
 <link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/">
 <link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/">
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/">
 <link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css?v=footer-2">
-<script src="../app.js" defer></script>
-<script src="../composer.js?v=3" defer></script>
+<link rel="stylesheet" href="../styles.css?v=home-3">
+<script src="../app.js?v=home-3" defer></script>
+<script src="../composer.js?v=4" defer></script>
 <script src="../hero-typing.js?v=2" defer></script>
 <meta name="robots" content="noindex, follow">
 <link rel="stylesheet" href="../models.css?v=3">
@@ -24,17 +24,17 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:title" content="Rcoder | One prompt. Real data analysis.">
-<meta property="og:description" content="Describe your analysis to Rcoder Agent. It writes and runs R code and produces charts and an analysis report. Inspect, edit, and rerun the code.">
-<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-en.jpg">
+<meta property="og:description" content="Analyze CSV files in plain language and get charts and reports. Rcoder writes and runs R in your browser, with code you can inspect, edit, and rerun.">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Rcoder share card: One prompt. Real data analysis. Four scatter plots from R’s built-in Anscombe dataset appear on the right.">
+<meta property="og:image:alt" content="Rcoder: One prompt. Real data analysis. The scatterplot shows weight and fuel economy for 32 cars in mtcars.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rcoder | One prompt. Real data analysis.">
-<meta name="twitter:description" content="Describe your analysis to Rcoder Agent. It writes and runs R code and produces charts and an analysis report. Inspect, edit, and rerun the code.">
-<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-en.jpg">
-<meta name="twitter:image:alt" content="Rcoder share card: One prompt. Real data analysis. Four scatter plots from R’s built-in Anscombe dataset appear on the right.">
+<meta name="twitter:description" content="Analyze CSV files in plain language and get charts and reports. Rcoder writes and runs R in your browser, with code you can inspect, edit, and rerun.">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
+<meta name="twitter:image:alt" content="Rcoder: One prompt. Real data analysis. The scatterplot shows weight and fuel economy for 32 cars in mtcars.">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -74,7 +74,7 @@
           <p class="hero-description">Tell Rcoder Agent what you want to analyze. Get charts and an analysis report, with R code you can inspect and edit.</p>
           <div class="actions">
             <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a>
-            <a class="button button-quiet" href="#demo">See the example results</a>
+            <a class="button button-quiet" href="#agent-preview">Try the demo</a>
           </div>
           <button hidden type="button" class="hero-rotation" aria-label="Headline rotation" aria-pressed="false" data-hero-pause="Pause headline" data-hero-play="Play headline"><span class="hero-rotation-icon" aria-hidden="true"></span><span data-hero-control>Pause headline</span></button>
         </div>
@@ -88,9 +88,9 @@
             <div class="agent-box">
               <textarea id="agent-input" rows="2" maxlength="400" placeholder="Describe your analysis…">Plot weight and fuel economy in mtcars, and color the points by transmission.</textarea>
               <div class="agent-box-tools">
-                <span class="agent-input-hint">Write in your own words</span>
+                <span class="agent-input-hint">No setup needed</span>
                 <button type="submit" class="agent-send" disabled>
-                  Send <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+                  <span data-example="Run example" data-custom="See how to run">Run example</span> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
                 </button>
               </div>
             </div>
@@ -192,7 +192,8 @@ plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>This 
       <div>
         <p class="eyebrow"><span class="eye-line"></span> BUILT-IN R DATA · MTCARS</p>
         <h2 id="demo-heading">Do heavier cars get fewer miles per gallon?</h2>
-        <p>Compare weight and fuel economy across 32 cars, with colors for automatic and manual transmission.</p>
+        <p>In R’s built-in dataset of 32 cars, heavier models generally get fewer miles per gallon. This is an association in the sample, not a causal result.</p>
+        <div class="case-facts" role="group" aria-label="Average fuel economy by transmission"><div><strong>17.15 <small>mpg</small></strong><span>Automatic · 19 cars</span></div><div><strong>24.39 <small>mpg</small></strong><span>Manual · 13 cars</span></div></div>
         <a class="button button-quiet release-case-download" href="../assets/mtcars-chart.svg" download="rcoder-mtcars.svg">Download sample chart</a> <a class="button button-quiet release-case-download" href="../assets/mtcars.R" download>R script</a> <a class="button button-quiet release-case-download" href="../assets/mtcars_summary.csv" download>Download summary CSV</a>
       </div>
       <figure class="release-case-chart"><img src="../assets/mtcars-chart.svg" width="960" height="680" loading="lazy" alt="Scatterplot of vehicle weight and fuel economy for 32 models, colored by transmission"></figure>
@@ -221,6 +222,7 @@ plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>This 
     <div class="shell faq-grid">
       <div><h2 id="faq-heading">FAQ</h2></div>
       <div class="faq-list">
+        <details open><summary>What is Rcoder? Do I need an API key?</summary><p>Rcoder is a browser-based workspace for R data analysis. The interactive demo and the R console don’t need a key. To analyze your data with the AI Agent, configure an API key for your model provider.</p></details>
         <details><summary>Can Rcoder help me learn R?</summary><p>Yes. Tell Rcoder what you already know and what you want to learn. It can suggest exercises at your level, walk you through your first chart with data you care about, and help you work through errors.</p></details>
         <details><summary>Can I analyze my own reports without knowing R?</summary><p>Yes. Import a CSV and ask in plain language, for example: “Summarize sales by month and plot the trend.” Rcoder Agent can write and run the R code and make the chart. You can check it against your data.</p></details>
         <details><summary>How can I tell if the results are reliable?</summary><p>When Agent runs an analysis, R computes the numbers and generates the charts. You can inspect the code and output, make changes, and rerun it. AI can still misread a column, choose the wrong method, or misinterpret the output. Double-check important conclusions.</p></details>

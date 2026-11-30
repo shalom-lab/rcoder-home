@@ -5,6 +5,7 @@
   const $ = s => root.querySelector(s);
   const chart = new URL('assets/mtcars-chart.svg', document.currentScript.src);
   const input = $('#agent-input'), form = $('.agent-form'), send = $('.agent-send');
+  const sendLabel = send.querySelector('span');
   const cycle = $('.agent-cycle'), live = $('.agent-live'), result = $('.agent-result');
   const artifacts = $('.agent-artifacts'), next = $('.agent-next'), graphic = $('.agent-graphic');
   const buttons = [...root.querySelectorAll('[data-scene]')];
@@ -95,7 +96,8 @@ which(duplicated(sales$order) |
   const canAnimate = () => !preference.matches;
   function controls() {
     buttons.forEach((button,i) => button.setAttribute('aria-pressed',String(selected===i)));
-    send.disabled = !input.value.trim();
+    send.disabled = !input.value.trim() || typing;
+    sendLabel.textContent = selected === -1 ? sendLabel.dataset.custom : sendLabel.dataset.example;
     cycle.textContent = auto ? cycle.dataset.pause : cycle.dataset.play;
     cycle.setAttribute('aria-pressed',String(auto));
   }
