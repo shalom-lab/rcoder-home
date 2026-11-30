@@ -46,7 +46,17 @@ for (const [region, total] of [['East', 200], ['West', 250]]) {
 }
 for (const page of ['docs/index.html', 'docs/en/index.html']) {
   const html = readFileSync(page, 'utf8');
-  for (const name of ['mtcars-chart.svg', 'mtcars_summary.csv', 'mtcars.R', 'my-sales.csv']) {
+  const locale = page.includes('/en/') ? 'en' : 'zh';
+  const demo = html.match(/<section class="demo section" id="demo"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(demo, page);
+  assert.doesNotMatch(demo, /17\.15|24\.39|case-facts|因果|causal/, page);
+  assert.equal([...demo.matchAll(/<a\b/g)].length, 1, page);
+  assert.match(demo, /href="#agent-preview" data-try-mtcars/, page);
+  assert.match(demo, /<figcaption>/, page);
+  const plot = `mtcars-transmission-${locale}.svg`;
+  const svg = readFileSync('docs/assets/' + plot, 'utf8');
+  assert.equal([...svg.matchAll(/<circle\b/g)].length, 32, plot);
+  for (const name of ['mtcars-chart.svg', 'mtcars_summary.csv', 'mtcars.R', 'my-sales.csv', plot]) {
     const src = [...html.matchAll(/(?:href|src)="((?:\.\.\/)?assets\/[^"]+)"/g)].find(match => match[1].endsWith('/' + name))?.[1];
     assert.ok(src && statSync(resolve(dirname(page), src)).size > 0, page + ': ' + name);
   }

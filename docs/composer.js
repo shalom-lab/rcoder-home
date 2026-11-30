@@ -3,7 +3,7 @@
   const root = document.getElementById('agent-preview');
   if (!root) return;
   const $ = s => root.querySelector(s);
-  const chart = new URL('assets/mtcars-chart.svg', document.currentScript.src);
+  const chart = new URL($('.agent-chart-link').href);
   const input = $('#agent-input'), form = $('.agent-form'), send = $('.agent-send');
   const sendLabel = send.querySelector('span');
   const cycle = $('.agent-cycle'), live = $('.agent-live'), result = $('.agent-result');
@@ -15,13 +15,12 @@
   const data = [
     {file:'mtcars.R',code:`d <- datasets::mtcars
 d$gearbox <- factor(d$am, labels = c("Automatic", "Manual"))
-colors <- c(Automatic = "#2458c6", Manual = "#be4b10")
-plot(mpg ~ wt, data = d, pch = 19,
-     col = colors[d$gearbox],
-     xlab = "Weight (1,000 lb)",
-     ylab = "Fuel economy (US mpg)")
-legend("topright", names(colors),
-       col = colors, pch = 19, bty = "n")`},
+cols <- c("#2458c6", "#be4b10")
+stripchart(mpg ~ gearbox, data = d, method = "stack",
+           pch = 19, col = cols, xlab = "Fuel economy (US mpg)")
+means <- with(d, tapply(mpg, gearbox, mean))
+segments(means, 1:2 - .11, means, 1:2 - .04, lwd = 3)
+round(means, 2)`},
     {file:'sales_summary.R',code:`sales <- read.csv("my-sales.csv")
 total <- aggregate(amount ~ region, sales, sum)
 barplot(total$amount, names.arg = total$region)
@@ -47,7 +46,7 @@ which(duplicated(sales$order) |
     const labels = scene.labels.split('|');
     if (i === 0) {
       const img = el('img'); img.src = chart.href;
-      img.alt = strings.chartAlt; img.width = 960; img.height = 680;
+      img.alt = strings.chartAlt; img.width = 760; img.height = 410;
       return img;
     }
     if (i === 1 || i === 3) {
@@ -202,6 +201,12 @@ which(duplicated(sales$order) |
     live.textContent=match?strings.running:strings.custom;
     if (!match) return;
     if (canAnimate()) runTimer=setTimeout(() => showSample(i, string),560); else showSample(i, string);
+  });
+  document.querySelector('[data-try-mtcars]')?.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    pause();
+    choose(0, false);
+    form.requestSubmit();
   });
   controls(); queue();
 })();

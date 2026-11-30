@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="410" viewBox="0 0 760 410">
+<title>自动挡与手动挡车型的燃油经济性 · mtcars</title>
+<rect width="760" height="410" rx="22" fill="#fff"/>
+<g font-family="system-ui, 'Noto Sans CJK SC', sans-serif">
+<rect x="128" y="46" width="579" height="108" rx="12" fill="#f0f5ff"/>
+<rect x="128" y="179" width="579" height="108" rx="12" fill="#fdf4ee"/>
+<path d="M192 48V318" stroke="#d8e2ef"/>
+<text x="192" y="349" text-anchor="middle" font-size="22" fill="#48607e">10</text>
+<path d="M289.5 48V318" stroke="#d8e2ef"/>
+<text x="289.5" y="349" text-anchor="middle" font-size="22" fill="#48607e">15</text>
+<path d="M387 48V318" stroke="#d8e2ef"/>
+<text x="387" y="349" text-anchor="middle" font-size="22" fill="#48607e">20</text>
+<path d="M484.5 48V318" stroke="#d8e2ef"/>
+<text x="484.5" y="349" text-anchor="middle" font-size="22" fill="#48607e">25</text>
+<path d="M582 48V318" stroke="#d8e2ef"/>
+<text x="582" y="349" text-anchor="middle" font-size="22" fill="#48607e">30</text>
+<path d="M679.5 48V318" stroke="#d8e2ef"/>
+<text x="679.5" y="349" text-anchor="middle" font-size="22" fill="#48607e">35</text>
+<path d="M153 318H700" stroke="#a3b4cd"/>
+<text x="418" y="387" text-anchor="middle" font-size="23" font-weight="650" fill="#142341">燃油经济性（英里／美制加仑）</text>
+<path d="M560 17v13" stroke="#142341" stroke-width="4" stroke-linecap="round"/><text x="581" y="30" font-size="20" fill="#48607e">组均值</text>
+<text x="24" y="109" font-size="22" font-weight="680" fill="#142341">自动挡</text>
+<circle cx="199.8" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="199.8" cy="82" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="256.35" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="275.85" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="283.65" cy="82" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="293.4" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="293.4" cy="120" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="299.25" cy="63" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="316.8" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="334.35" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="344.1" cy="82" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="349.95" cy="120" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="361.65" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="371.4" cy="82" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="371.4" cy="120" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="414.3" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="416.25" cy="82" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="441.6" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<circle cx="472.8" cy="101" r="7.4" fill="#2458c6" stroke="#fff" stroke-width="1.3"/>
+<path d="M331.37 139v11" stroke="#142341" stroke-width="4" stroke-linecap="round"/>
+<text x="24" y="242" font-size="22" font-weight="680" fill="#142341">手动挡</text>
+<circle cx="289.5" cy="234" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="305.1" cy="215" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="381.15" cy="234" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="406.5" cy="234" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="406.5" cy="215" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="414.3" cy="253" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="441.6" cy="234" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="504" cy="234" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="529.35" cy="234" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="589.8" cy="234" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="589.8" cy="215" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="628.8" cy="234" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<circle cx="658.05" cy="234" r="7.4" fill="#be4b10" stroke="#fff" stroke-width="1.3"/>
+<path d="M472.65 272v11" stroke="#142341" stroke-width="4" stroke-linecap="round"/>
+</g></svg>

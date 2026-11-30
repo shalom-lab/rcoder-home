@@ -206,9 +206,13 @@ html[lang=en] .step-caption p{max-width:40rem}
 /* The SEO release has no video assets or screen captures. */
 .release-hero-chart{display:grid;place-items:center;background:#fff;padding:13px 23px}
 .release-hero-chart img{width:auto;height:auto;max-height:350px;object-fit:contain}
-.release-case-chart{border-radius:15px;background:#fff;padding:14px;display:grid;place-items:center}
-.release-case-chart img{width:min(100%,540px);height:auto}
-.release-case-download{margin-top:18px}
+.release-case-chart{min-width:0;border-radius:16px;background:#fff;padding:clamp(12px,2vw,22px);display:grid;gap:6px;box-shadow:0 16px 36px #070e274d}
+.release-case-chart img{display:block;width:100%;height:auto}
+.release-case-chart figcaption{border-top:1px solid var(--line);padding:.75rem .25rem .12rem;text-align:center;font-size:.88rem;color:#425775}
+.demo-try{margin-top:19px}
+.demo-try span{color:#214eea}
+.workflow-downloads{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .85rem}
+.workflow-downloads .text-link{font-size:.82rem}
 .artifact-sheet{background:linear-gradient(150deg,#fff,#f2f5ff);border:1px solid var(--line);border-radius:14px;min-height:296px;padding:clamp(20px,4vw,42px)}
 .artifact-kicker{font:700 .82rem/1.4 var(--mono);letter-spacing:.06em;color:#2446ae;margin-bottom:15px}
 .artifact-sheet h3{margin-bottom:8px;font-size:clamp(1.14rem,2vw,1.45rem)}
@@ -369,13 +373,4 @@ html[lang=zh-CN] .hero-live .hero-title{letter-spacing:-.035em}
   .footer-frame{padding:14px 16px;border-radius:17px}
   .footer-community{grid-template-columns:1fr;gap:14px;justify-items:center;text-align:center;padding:5px 0 16px}
 }
-
-/* The downloadable example should also tell its story before the first click. */
-.case-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 4px;max-width:420px}
-.case-facts>div{border-top:2px solid #204ddd;background:#eef3ff;border-radius:3px 3px 10px 10px;padding:9px 12px}
-.case-facts>div+div{border-color:#a74617;background:#fff6ef}
-.case-facts strong,.case-facts span{display:block}
-.case-facts strong{font-size:clamp(1.15rem,3.7vw,1.46rem);line-height:1.2;color:var(--ink);font-variant-numeric:tabular-nums}
-.case-facts small{font-size:.7em;font-weight:650}
-.case-facts span{color:var(--sub);font-size:.88rem;margin-top:4px}
-@media(max-width:570px){.agent-preview{scroll-margin-top:118px}.case-facts{gap:9px}.case-facts>div{padding-inline:10px}}
+@media(max-width:570px){.agent-preview{scroll-margin-top:118px}}

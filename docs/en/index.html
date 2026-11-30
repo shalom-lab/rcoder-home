@@ -11,9 +11,9 @@
 <link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/">
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/">
 <link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css?v=home-3">
+<link rel="stylesheet" href="../styles.css?v=home-4">
 <script src="../app.js?v=home-3" defer></script>
-<script src="../composer.js?v=4" defer></script>
+<script src="../composer.js?v=5" defer></script>
 <script src="../hero-typing.js?v=2" defer></script>
 <meta name="robots" content="noindex, follow">
 <link rel="stylesheet" href="../models.css?v=3">
@@ -78,7 +78,7 @@
           </div>
           <button hidden type="button" class="hero-rotation" aria-label="Headline rotation" aria-pressed="false" data-hero-pause="Pause headline" data-hero-play="Play headline"><span class="hero-rotation-icon" aria-hidden="true"></span><span data-hero-control>Pause headline</span></button>
         </div>
-        <section id="agent-preview" class="agent-preview" aria-labelledby="agent-preview-title">
+        <section id="agent-preview" class="agent-preview" tabindex="-1" aria-labelledby="agent-preview-title">
           <div class="agent-top">
             <h2 id="agent-preview-title"><img src="../assets/rcoder.svg" alt="" width="25" height="25"> Rcoder Agent</h2>
             <span class="agent-demo">Interactive demo</span>
@@ -86,7 +86,7 @@
           <form class="agent-form" aria-describedby="agent-privacy">
             <label for="agent-input" class="sr-only">Analysis prompt</label>
             <div class="agent-box">
-              <textarea id="agent-input" rows="2" maxlength="400" placeholder="Describe your analysis…">Plot weight and fuel economy in mtcars, and color the points by transmission.</textarea>
+              <textarea id="agent-input" rows="2" maxlength="400" placeholder="Describe your analysis…">Compare fuel economy by transmission in mtcars. Plot the two groups and calculate their average miles per gallon.</textarea>
               <div class="agent-box-tools">
                 <span class="agent-input-hint">No setup needed</span>
                 <button type="submit" class="agent-send" disabled>
@@ -96,7 +96,7 @@
             </div>
             <div class="agent-select">
               <div class="agent-chips" role="group" aria-label="Choose a demo scenario">
-                <button type="button" data-scene="0" aria-pressed="true">Plot a relationship</button>
+                <button type="button" data-scene="0" aria-pressed="true">Fuel economy by transmission</button>
                 <button type="button" data-scene="1" aria-pressed="false">Analyze a CSV</button>
                 <button type="button" data-scene="2" aria-pressed="false">Run a statistical test</button>
                 <button type="button" data-scene="3" aria-pressed="false">Check data quality</button>
@@ -111,16 +111,16 @@
             <p class="agent-sent"></p>
             <div class="agent-artifacts" hidden>
               <div class="agent-code"><div><span aria-hidden="true">R</span><code class="agent-filename"></code></div><pre tabindex="0" aria-label="Sample R code"><code class="agent-code-content"></code></pre></div>
-              <div class="agent-output"><h3></h3><div class="agent-graphic"></div><p></p><a class="agent-chart-link" href="../assets/mtcars-chart.svg" target="_blank" rel="noopener" hidden>View full-size chart</a><a class="agent-chart-link agent-csv-link" href="../assets/my-sales.csv" download hidden>Download sample CSV</a></div>
+              <div class="agent-output"><h3></h3><div class="agent-graphic"></div><p></p><a class="agent-chart-link" href="../assets/mtcars-transmission-en.svg" target="_blank" rel="noopener" hidden>View full-size chart</a><a class="agent-chart-link agent-csv-link" href="../assets/my-sales.csv" download hidden>Download sample CSV</a></div>
             </div>
             <a class="agent-next" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer" hidden>Run your task in Rcoder</a>
           </div>
           <template id="agent-scenes">
-            <div data-title="Plot a relationship" data-prompt="Plot weight and fuel economy in mtcars, and color the points by transmission." data-note="Weight and fuel economy" data-detail="In this sample, heavier cars generally get fewer miles per gallon." data-labels=""></div>
+            <div data-title="Fuel economy by transmission" data-prompt="Compare fuel economy by transmission in mtcars. Plot the two groups and calculate their average miles per gallon." data-note="Fuel economy by transmission" data-detail="Average: 17.15 mpg for automatics (19 cars) and 24.39 mpg for manuals (13 cars)." data-labels=""></div>
             <div data-title="Analyze a CSV" data-prompt="Summarize my sales by region from my-sales.csv, plot the totals, and export a summary CSV." data-note="Total sales by region" data-detail="Recorded sales total 450. West is 50 higher than East." data-labels="East|West"></div>
             <div data-title="Run a statistical test" data-prompt="Compare mean dried weight across the three PlantGrowth groups with a one-way ANOVA and a boxplot." data-note="PlantGrowth · Three groups" data-detail="One-way ANOVA: F(2, 27) = 4.85, p = 0.0159. The boxplots show each group’s distribution." data-labels="Control|Treatment 1|Treatment 2"></div>
             <div data-title="Check data quality" data-prompt="Check my-sales.csv for missing amounts and duplicate orders, and list the row numbers." data-note="Sales file checks" data-detail="Flagged rows only. The source file is unchanged." data-labels="Missing amount|Duplicate order"></div>
-            <div data-idle="" data-running="Showing the code and run steps…" data-done="Sample result expanded" data-custom="This is your prompt. The demo does not run custom prompts. Open Rcoder to run your task." data-sent="Sent:" data-chart-alt="Scatterplot of vehicle weight and fuel economy for 32 models, colored by transmission"></div>
+            <div data-idle="" data-running="Showing the code and run steps…" data-done="Sample result expanded" data-custom="This is your prompt. The demo does not run custom prompts. Open Rcoder to run your task." data-sent="Sent:" data-chart-alt="Dot plot of fuel economy for 32 cars, grouped by transmission, with a mark for each group mean."></div>
           </template>
         </section>
 
@@ -175,7 +175,7 @@ plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>This 
           </section>
           <section class="step-panel" id="panel-output" role="tabpanel" aria-labelledby="tab-output" tabindex="0" hidden>
             <figure class="workspace-shot output-shot"><img src="../assets/mtcars-chart.svg" width="960" height="680" loading="lazy" alt="Scatterplot of vehicle weight and fuel economy for 32 models, colored by transmission"><div class="export-files"><p class="eyebrow">Files from this example</p><ul><li><span class="file-type">R</span><code>scripts/mtcars.R</code></li><li><span class="file-type file-type-png">PNG</span><code>output/mtcars_chart.png</code></li><li><span class="file-type file-type-csv">CSV</span><code>output/mtcars_summary.csv</code></li></ul></div></figure>
-            <div class="step-caption"><div><h3>Take the results with you</h3><p>Download individual files in the workspace or export a project ZIP. Open the downloads to make sure they contain what you expect.</p></div><a class="button button-quiet sample-download" href="../assets/mtcars-chart.svg" download="rcoder-mtcars.svg">Download sample chart</a></div>
+            <div class="step-caption"><div><h3>Take the results with you</h3><p>Download individual files in the workspace or export a project ZIP. Open the downloads to make sure they contain what you expect.</p></div><div class="workflow-downloads"><a class="button button-quiet sample-download" href="../assets/mtcars-chart.svg" download="rcoder-mtcars.svg">Download sample chart</a> <a class="text-link" href="../assets/mtcars.R" download>R script</a> <a class="text-link" href="../assets/mtcars_summary.csv" download>Summary CSV</a></div></div>
           </section>
         </div>
       </div>
@@ -190,13 +190,15 @@ plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>This 
   <section class="demo section" id="demo" aria-labelledby="demo-heading">
     <div class="shell demo-grid">
       <div>
-        <p class="eyebrow"><span class="eye-line"></span> BUILT-IN R DATA · MTCARS</p>
-        <h2 id="demo-heading">Do heavier cars get fewer miles per gallon?</h2>
-        <p>In R’s built-in dataset of 32 cars, heavier models generally get fewer miles per gallon. This is an association in the sample, not a causal result.</p>
-        <div class="case-facts" role="group" aria-label="Average fuel economy by transmission"><div><strong>17.15 <small>mpg</small></strong><span>Automatic · 19 cars</span></div><div><strong>24.39 <small>mpg</small></strong><span>Manual · 13 cars</span></div></div>
-        <a class="button button-quiet release-case-download" href="../assets/mtcars-chart.svg" download="rcoder-mtcars.svg">Download sample chart</a> <a class="button button-quiet release-case-download" href="../assets/mtcars.R" download>R script</a> <a class="button button-quiet release-case-download" href="../assets/mtcars_summary.csv" download>Download summary CSV</a>
+        <p class="eyebrow"><span class="eye-line"></span> R EXAMPLE · MTCARS</p>
+        <h2 id="demo-heading">Which cars are more fuel-efficient: manual or automatic?</h2>
+        <p>Use R’s built-in mtcars dataset to compare fuel economy by transmission.</p>
+        <a class="button button-quiet demo-try" href="#agent-preview" data-try-mtcars>Try this example <span aria-hidden="true">↗</span></a>
       </div>
-      <figure class="release-case-chart"><img src="../assets/mtcars-chart.svg" width="960" height="680" loading="lazy" alt="Scatterplot of vehicle weight and fuel economy for 32 models, colored by transmission"></figure>
+      <figure class="release-case-chart">
+        <img src="../assets/mtcars-transmission-en.svg" width="760" height="410" loading="lazy" alt="Dot plot of fuel economy for 32 cars, grouped by transmission, with a mark for each group mean.">
+        <figcaption>In this sample, manual cars got more miles per gallon on average.</figcaption>
+      </figure>
     </div>
   </section>
 
