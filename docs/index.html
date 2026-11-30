@@ -223,6 +223,7 @@ plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>这�
       <div><h2 id="faq-heading">常见问题</h2></div>
       <div class="faq-list">
         <details open><summary>Rcoder 是什么？需要 API Key 吗？</summary><p>Rcoder 是浏览器里的 R 数据分析工作台。互动演示和手动运行 R 都不需要 API Key；使用 AI Agent 分析自己的数据时，需要配置模型服务商的 API Key。</p></details>
+        <details><summary>我的 API Key 存在哪里？</summary><p>Rcoder 支持自带密钥（BYOK）。你的 API Key 保存在当前浏览器中，用于向你配置的模型服务发起请求。建议为 Rcoder 单独创建一把密钥，只授予所需权限。如果服务商支持设置有效期，可以选较短的期限；不用了，可在服务商后台撤销。</p></details>
         <details><summary>我想学 R，Rcoder 能帮我吗？</summary><p>可以。告诉 Rcoder 你现在会什么、想学什么，它可以按你的程度安排练习。比如用你关心的数据画第一张图，边跑代码边解释；遇到报错，也可以接着问。</p></details>
         <details><summary>不会 R，也能分析自己的报表吗？</summary><p>可以。导入 CSV，用平常说话的方式交代任务，比如「按月份汇总销售额，画出趋势」。Rcoder Agent 会写 R 代码、运行分析并生成图表，你可以拿原表核对。</p></details>
         <details><summary>分析结果靠谱吗？AI 会不会编数字？</summary><p>用 Agent 跑分析时，图表和统计数值来自实际执行的 R 代码。代码和输出都能打开核对，改完也可以再跑。AI 仍可能读错字段、选错方法或解读有误，重要结论要复核。</p></details>
