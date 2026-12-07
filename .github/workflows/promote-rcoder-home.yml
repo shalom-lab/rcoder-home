@@ -1,14 +1,21 @@
-name: Promote tagged Rcoder homepage
+name: Promote tagged Rcoder homepage to development
 
 on:
   push:
     tags: ['home-v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Version to tag on main (for example, home-v1.0.0)
+        required: true
+        type: string
 
 permissions:
   contents: read
 
 jobs:
   validate:
+    if: github.event_name == 'push' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 7
     outputs:
@@ -22,7 +29,7 @@ jobs:
       - name: Validate tag and homepage
         id: tag
         env:
-          HOME_TAG: ${{ github.ref_name }}
+          HOME_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
         run: |
           set -euo pipefail
           [[ "$HOME_TAG" =~ ^home-v(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$ ]]
@@ -37,8 +44,34 @@ jobs:
           echo "commit=$commit" >> "$GITHUB_OUTPUT"
           echo "tag=$HOME_TAG" >> "$GITHUB_OUTPUT"
 
-  promote:
+  # A tag pushed by this job's GITHUB_TOKEN does not start a second workflow.
+  # This run continues to promotion after creating the tag.
+  publish-tag:
+    if: github.event_name == 'workflow_dispatch'
     needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Create the validated tag on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HOME_COMMIT: ${{ needs.validate.outputs.commit }}
+          HOME_TAG: ${{ needs.validate.outputs.tag }}
+        run: |
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY"
+          # A repeated dispatch is safe only if the same lightweight tag already exists.
+          if sha=$(gh api "$repo/git/ref/tags/$HOME_TAG" --jq '.object.sha' 2>/dev/null); then
+            [[ "$sha" == "$HOME_COMMIT" ]] || { echo "::error::Tag already points elsewhere"; exit 1; }
+          else
+            gh api --method POST "$repo/git/refs" -f ref="refs/tags/$HOME_TAG" -f sha="$HOME_COMMIT" --jq '.ref'
+          fi
+
+  promote:
+    needs: [validate, publish-tag]
+    if: ${{ !cancelled() && needs.validate.result == 'success' && (needs.publish-tag.result == 'success' || needs.publish-tag.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 7
     concurrency:
@@ -57,7 +90,7 @@ jobs:
             exit 1
           fi
           endpoint="repos/shalom-lab/webr-online/contents/rcoder-home.lock.json"
-          gh api "$endpoint?ref=master" > "$RUNNER_TEMP/home-lock.json"
+          gh api "$endpoint?ref=develop" > "$RUNNER_TEMP/home-lock.json"
           node --input-type=module - > "$RUNNER_TEMP/home-update.json" <<'JS'
           import { readFileSync } from 'node:fs';
           const { HOME_TAG: tag, HOME_COMMIT: commit, RUNNER_TEMP } = process.env;
@@ -70,7 +103,7 @@ jobs:
           if (!/^[a-f0-9]{40}$/.test(commit)) throw new Error('Invalid homepage commit');
           const { content, sha } = JSON.parse(readFileSync(RUNNER_TEMP + '/home-lock.json', 'utf8'));
           const lock = JSON.parse(Buffer.from(content, 'base64').toString('utf8'));
-          if (typeof lock.indexable !== 'boolean') throw new Error('Deployment repository is not initialized');
+          if (lock.indexable !== false) throw new Error('Refusing to update an indexable deployment');
           if (lock.tag !== null) {
             const current = parseTag(lock.tag);
             const first = next.findIndex((n, i) => n !== current[i]);
@@ -80,7 +113,7 @@ jobs:
           const data = JSON.stringify({ ...lock, tag, commit }, null, 2) + '\n';
           process.stdout.write(JSON.stringify({
             message: 'chore(home): promote ' + tag,
-            content: Buffer.from(data).toString('base64'), sha, branch: 'master'
+            content: Buffer.from(data).toString('base64'), sha, branch: 'develop'
           }));
           JS
           if [[ -s "$RUNNER_TEMP/home-update.json" ]]; then
