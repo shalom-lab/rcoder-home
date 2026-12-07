@@ -3,15 +3,17 @@ for (const copy of document.querySelectorAll('[data-case-copy]')) {
   const promptText = turn?.querySelector('.case-chat-prompt p');
   const status = turn?.querySelector('[data-case-copy-status]');
   if (!promptText || !status) continue;
-  const label = copy.textContent.trim();
+  const label = copy.getAttribute('aria-label');
   let reset;
   copy.hidden = false;
   copy.addEventListener('click', async () => {
     clearTimeout(reset);
     try {
       await navigator.clipboard.writeText(promptText.textContent.trim());
-      copy.textContent = status.textContent = copy.dataset.success;
-      reset = setTimeout(() => { copy.textContent = label; status.textContent = ''; }, 1600);
+      copy.dataset.copied = 'true';
+      copy.title = copy.dataset.success;
+      status.textContent = copy.dataset.success;
+      reset = setTimeout(() => { delete copy.dataset.copied; copy.title = label; status.textContent = ''; }, 1600);
     } catch {
       const selection = window.getSelection();
       const range = document.createRange();
