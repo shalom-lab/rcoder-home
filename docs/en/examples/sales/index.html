@@ -13,7 +13,7 @@
 <link rel="icon" href="../../../assets/rcoder.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../styles.css">
 <link rel="stylesheet" href="../../../subpages.css">
-<link rel="stylesheet" href="../../../assets/case-pages.css">
+<link rel="stylesheet" href="../../../assets/case-pages.css?v=2">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rcoder">
 <meta property="og:locale" content="en_US">
@@ -25,6 +25,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-en.jpg">
+<script src="../../../assets/case-chat.js" defer></script>
 </head>
 <body class="subpage case-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -40,36 +41,35 @@
   </div>
  </div>
 </header>
-<main id="main">
-
-<section class="sub-hero case-detail-hero case-sales">
- <div class="shell">
-  <a class="case-back" href="../"><span aria-hidden="true">←</span> All examples</a>
-  <p class="sub-kicker">Sample CSV · Reporting</p><h1>Turn a sales CSV into a monthly trend</h1><p>Group individual orders by month, visualise the trend and export the totals.</p>
-  <div class="sub-actions"><a class="button button-primary" href="#result">See the result</a><a class="button button-quiet" href="#downloads">Get files</a></div>
+<main id="main" class="case-chat-page">
+ <div class="shell case-chat-shell">
+  <header class="case-chat-title">
+   <a class="case-back" href="../"><span aria-hidden="true">←</span> All examples</a>
+   <h1 id="case-title">Turn a sales CSV into a monthly trend</h1>
+   <p>Example conversation. The messages are illustrative, not a recording of a live run.</p>
+  </header>
+  <section class="case-chat-window" aria-labelledby="case-title">
+   <div class="case-chat-bar"><img src="../../../assets/rcoder.svg" width="24" height="24" alt=""><strong>Rcoder Agent</strong></div>
+   <ol class="case-chat-thread">
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>You</strong><button type="button" class="case-chat-copy" data-case-copy data-success="Copied" data-failure="Select the prompt to copy it." hidden>Copy prompt</button></div>
+     <div class="case-chat-prompt"><p id="case-prompt">Can you check this order CSV for invalid dates, amounts, and duplicate orders? Then total sales by month and give me a trend chart, a summary CSV, and the R script.</p><a class="case-chat-input" href="../../../assets/case-sales.csv" download><span aria-hidden="true">↓</span> Sample sales CSV</a></div>
+     <span class="sr-only" data-case-copy-status role="status"></span>
+    </li>
+    <li class="case-chat-turn case-chat-agent" id="result">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>I grouped the 24 sample orders by month and found no invalid dates, invalid amounts, or duplicate orders. Here are the trend chart, monthly summary, and R script.</p>
+     <figure class="case-chat-plot"><img src="../../../assets/case-sales-en.svg" alt="Line chart of simulated 2025 sales, from 3,090 in January to 6,850 in December." width="640" height="360"></figure>
+     <div id="downloads" class="case-chat-deliverables">
+      <h2>Deliverables</h2>
+      <div class="case-downloads"><a class="button button-quiet" href="../../../assets/case-sales.R" download>R script</a><a class="button button-quiet" href="../../../assets/case-sales.csv" download>Example CSV</a><a class="button button-quiet" href="../../../assets/case-sales-summary.csv" download>Summary CSV</a><a class="button button-quiet" href="../../../assets/case-sales-en.svg" download>Chart SVG</a></div>
+     </div>
+    </li>
+   </ol>
+  </section>
+  <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a></div>
+  <nav class="case-related" aria-label="Related examples"><strong>More examples</strong><a href="../mtcars/">Car weight and fuel economy <span aria-hidden="true">↗</span></a><a href="../iris/">Iris petal measurements <span aria-hidden="true">↗</span></a></nav>
  </div>
-</section>
-<section class="sub-section case-result" id="result" aria-labelledby="result-heading">
- <div class="shell">
-  <p class="sub-kicker">RESULT</p><h2 id="result-heading">What the chart shows</h2>
-  <div class="case-result-grid">
-   <figure class="sub-figure"><img src="../../../assets/case-sales-en.svg" alt="Line chart of simulated 2025 sales, from 3,090 in January to 6,850 in December." width="640" height="360"><figcaption>Prepared result. This page does not run R.</figcaption></figure>
-   <div class="case-take"><p>This practice file contains 24 fictional orders across the 12 months of 2025. With just a date, an order ID and an amount, you can turn individual transactions into a monthly report.</p><dl class="case-insights"><div><dt>fictional orders</dt><dd>24</dd></div><div><dt>months</dt><dd>12</dd></div><div><dt>December demo sales</dt><dd>6,850</dd></div></dl><p>January totals 3,090 and December totals 6,850. These figures come from simulated data for practice, not a real business.</p></div>
-  </div>
- </div>
-</section>
-<section class="sub-section case-method"><div class="shell sub-reading">
- <p class="sub-kicker">REPRODUCE IT</p><h2>From request to result</h2>
- <h3>What to ask Agent</h3><blockquote>Read this CSV. Check that dates and amounts are valid and order IDs are unique. Sum sales by month, plot the trend, and export the monthly totals as a CSV.</blockquote>
- <ol><li>Parse date into a year and month, then check dates, amounts and duplicate IDs.</li><li>Sum amount within each month and sort the results chronologically.</li><li>Plot the trend and cross-check the exported totals against the original amounts.</li></ol>
- <p class="case-note">To run the R script manually, no model API key is needed. Agent requires one from your provider.</p>
-</div></section>
-<section class="sub-section case-file-section" id="downloads" aria-labelledby="files-heading"><div class="shell sub-reading">
- <p class="sub-kicker">DOWNLOADS</p><h2 id="files-heading">Keep the code and results</h2>
- <div class="case-downloads"><a class="button button-quiet" href="../../../assets/case-sales.R" download>R script</a><a class="button button-quiet" href="../../../assets/case-sales.csv" download>Example CSV</a><a class="button button-quiet" href="../../../assets/case-sales-summary.csv" download>Summary CSV</a><a class="button button-quiet" href="../../../assets/case-sales-en.svg" download>Chart SVG</a></div>
- <div class="case-related"><strong>More examples</strong><a href="../mtcars/">Car weight and fuel economy <span aria-hidden="true">↗</span></a><a href="../iris/">Iris petal measurements <span aria-hidden="true">↗</span></a></div>
-</div></section>
-
 </main>
 <footer class="site-footer">
  <div class="shell footer-grid">

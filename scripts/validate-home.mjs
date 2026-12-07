@@ -66,6 +66,13 @@ for (const [path, html] of content) {
   assert.equal([...(html.match(/<header\b[\s\S]*?<\/header>/)?.[0] ?? "").matchAll(/aria-current="(?:page|location)"/g)].length, 1, path);
   assert.equal((html.match(/\sid="[^"]+"/g) || []).length, idsOf(html).size, `Duplicate ID: ${path}`);
   assert.ok(!en || !/豫ICP备|wechat-qr\.svg/.test(html), path);
+  if (/examples\/[^/]+\/$/.test(path)) {
+    const conversation = html.match(/<ol class="case-chat-thread">([\s\S]*?)<\/ol>/)?.[1];
+    assert.ok(conversation, path);
+    assert.match(conversation, /case-chat-user[\s\S]*?id="case-prompt"[\s\S]*?case-chat-agent[\s\S]*?case-chat-plot[\s\S]*?id="downloads"/);
+    assert.match(html, /示例对话，非实时运行记录|illustrative, not a recording of a live run/, path);
+    assert.ok([...conversation.matchAll(/\bdownload(?:\s|>)/g)].length >= 3, path);
+  }
   for (const [, rel] of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
     if (/^(?:https?:|mailto:|data:|tel:)/.test(rel)) continue;
     const target = new URL(rel, page);

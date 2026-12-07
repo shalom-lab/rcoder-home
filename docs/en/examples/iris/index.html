@@ -13,7 +13,7 @@
 <link rel="icon" href="../../../assets/rcoder.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../styles.css">
 <link rel="stylesheet" href="../../../subpages.css">
-<link rel="stylesheet" href="../../../assets/case-pages.css">
+<link rel="stylesheet" href="../../../assets/case-pages.css?v=2">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rcoder">
 <meta property="og:locale" content="en_US">
@@ -25,6 +25,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-iris-en.jpg">
+<script src="../../../assets/case-chat.js" defer></script>
 </head>
 <body class="subpage case-page">
 <a class="skip" href="#main">Skip to content</a>
@@ -40,36 +41,35 @@
   </div>
  </div>
 </header>
-<main id="main">
-
-<section class="sub-hero case-detail-hero case-iris">
- <div class="shell">
-  <a class="case-back" href="../"><span aria-hidden="true">←</span> All examples</a>
-  <p class="sub-kicker">Classic dataset · ggplot2</p><h1>Explore iris petal shapes with ggplot2</h1><p>Plot petal length and width, using colour and shape to distinguish three species.</p>
-  <div class="sub-actions"><a class="button button-primary" href="#result">See the result</a><a class="button button-quiet" href="#downloads">Get files</a></div>
+<main id="main" class="case-chat-page">
+ <div class="shell case-chat-shell">
+  <header class="case-chat-title">
+   <a class="case-back" href="../"><span aria-hidden="true">←</span> All examples</a>
+   <h1 id="case-title">Explore iris petal shapes with ggplot2</h1>
+   <p>Example conversation. The messages are illustrative, not a recording of a live run.</p>
+  </header>
+  <section class="case-chat-window" aria-labelledby="case-title">
+   <div class="case-chat-bar"><img src="../../../assets/rcoder.svg" width="24" height="24" alt=""><strong>Rcoder Agent</strong></div>
+   <ol class="case-chat-thread">
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>You</strong><button type="button" class="case-chat-copy" data-case-copy data-success="Copied" data-failure="Select the prompt to copy it." hidden>Copy prompt</button></div>
+     <div class="case-chat-prompt"><p id="case-prompt">Make me a ggplot2 scatterplot of petal length against petal width using iris. Use both colour and shape for the three species, and put the legend below the chart.</p></div>
+     <span class="sr-only" data-case-copy-status role="status"></span>
+    </li>
+    <li class="case-chat-turn case-chat-agent" id="result">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>The chart is ready. Both axes are labelled in centimetres, each species has its own colour and point shape, and the legend is below the plot. I’ve included the ggplot2 script so you can adjust the styling.</p>
+     <figure class="case-chat-plot"><img src="../../../assets/case-iris-en.svg" alt="Scatterplot of petal length and width for 150 irises, with three species distinguished by colour and marker shape." width="640" height="360"></figure>
+     <div id="downloads" class="case-chat-deliverables">
+      <h2>Deliverables</h2>
+      <div class="case-downloads"><a class="button button-quiet" href="../../../assets/case-iris.R" download>R script</a><a class="button button-quiet" href="../../../assets/case-iris.csv" download>Example CSV</a><a class="button button-quiet" href="../../../assets/case-iris-en.svg" download>Chart SVG</a></div>
+     </div>
+    </li>
+   </ol>
+  </section>
+  <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a></div>
+  <nav class="case-related" aria-label="Related examples"><strong>More examples</strong><a href="../sales/">Monthly sales trends <span aria-hidden="true">↗</span></a><a href="../mtcars/">Car weight and fuel economy <span aria-hidden="true">↗</span></a></nav>
  </div>
-</section>
-<section class="sub-section case-result" id="result" aria-labelledby="result-heading">
- <div class="shell">
-  <p class="sub-kicker">RESULT</p><h2 id="result-heading">What the chart shows</h2>
-  <div class="case-result-grid">
-   <figure class="sub-figure"><img src="../../../assets/case-iris-en.svg" alt="Scatterplot of petal length and width for 150 irises, with three species distinguished by colour and marker shape." width="640" height="360"><figcaption>Prepared result. This page does not run R.</figcaption></figure>
-   <div class="case-take"><p>Every row in the classic iris dataset represents one flower. Plot petal length against width and encode species with both colour and shape, so the groups can still be distinguished without relying on colour alone.</p><dl class="case-insights"><div><dt>flowers</dt><dd>150</dd></div><div><dt>species</dt><dd>3</dd></div><div><dt>petal measurements</dt><dd>2</dd></div></dl><p>Setosa separates clearly from the other species on these two measures. Versicolor and virginica still overlap. The plot is an exploratory view, not a classification model.</p></div>
-  </div>
- </div>
-</section>
-<section class="sub-section case-method"><div class="shell sub-reading">
- <p class="sub-kicker">REPRODUCE IT</p><h2>From request to result</h2>
- <h3>What to ask Agent</h3><blockquote>Use ggplot2 to plot iris petal length against width. Distinguish species with both colour and point shape, add units and a legend, then export a PNG.</blockquote>
- <ol><li>Read the example CSV or use the built-in iris dataset in R.</li><li>Map length and width in aes(), and use both colour and shape to identify species.</li><li>Review units and the legend, then export the chart with ggsave().</li></ol>
- <p class="case-note">To run the R script manually, no model API key is needed. Agent requires one from your provider.</p>
-</div></section>
-<section class="sub-section case-file-section" id="downloads" aria-labelledby="files-heading"><div class="shell sub-reading">
- <p class="sub-kicker">DOWNLOADS</p><h2 id="files-heading">Keep the code and results</h2>
- <div class="case-downloads"><a class="button button-quiet" href="../../../assets/case-iris.R" download>R script</a><a class="button button-quiet" href="../../../assets/case-iris.csv" download>Example CSV</a><a class="button button-quiet" href="../../../assets/case-iris-en.svg" download>Chart SVG</a></div>
- <div class="case-related"><strong>More examples</strong><a href="../sales/">Monthly sales trends <span aria-hidden="true">↗</span></a><a href="../mtcars/">Car weight and fuel economy <span aria-hidden="true">↗</span></a></div>
-</div></section>
-
 </main>
 <footer class="site-footer">
  <div class="shell footer-grid">
