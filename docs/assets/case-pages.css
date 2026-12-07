@@ -108,3 +108,12 @@
 .case-chat-user{width:fit-content;max-width:min(100%,630px)}
 .case-chat-prompt:has(.case-chat-copy:not([hidden])){min-height:49px}
 @media(max-width:570px){.case-chat-user{width:fit-content;max-width:95%}}
+
+.case-extra-code .case-card-media{background:#ecf2ff}
+.case-extra-quiz .case-card-media{background:#f0edfc}
+.case-extra-recreate .case-card-media{background:#eaf6f2}
+.case-extra-cox .case-card-media{background:#eff2fa}
+.case-extra-word .case-card-media{background:#eff4ff}
+.case-extra-thumb code{width:76%;padding:clamp(6px,1.2vw,15px);background:#fff;border:1px solid #dce6f8;border-radius:9px;color:#24528c;font:650 clamp(.72rem,1.1vw,.96rem)/1.65 var(--mono)}
+.case-extra-quiz .case-extra-thumb code{color:#57408d}
+.case-extra-thumb .case-thumb-word{font-family:var(--mono);font-size:clamp(1.1rem,2.45vw,1.8rem)}

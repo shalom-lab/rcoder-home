@@ -84,4 +84,64 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/report/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/report/" />
   </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/examples/learn-r/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/learn-r/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/learn-r/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/learn-r/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/en/examples/learn-r/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/learn-r/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/learn-r/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/learn-r/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/examples/r-quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/r-quiz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/r-quiz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/r-quiz/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/en/examples/r-quiz/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/r-quiz/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/r-quiz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/r-quiz/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/examples/ggplot-recreate/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/ggplot-recreate/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/ggplot-recreate/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/ggplot-recreate/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/en/examples/ggplot-recreate/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/ggplot-recreate/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/ggplot-recreate/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/ggplot-recreate/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/examples/cox/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/cox/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/cox/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/cox/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/en/examples/cox/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/cox/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/cox/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/cox/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/examples/word-report/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/word-report/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/word-report/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/word-report/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/en/examples/word-report/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/word-report/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/word-report/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/word-report/" />
+  </url>
 </urlset>
