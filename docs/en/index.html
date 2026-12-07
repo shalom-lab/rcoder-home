@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Analyze CSV files in plain language and get charts and reports. Rcoder writes and runs R in your browser, with code you can inspect, edit, and rerun.">
+<meta name="description" content="Rcoder is an AI agent for data analysis with R. Describe a task in plain language and get charts, reports, and code you can inspect, edit, and rerun.">
 <link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/en/">
 <meta name="color-scheme" content="light">
 <title>Rcoder | AI Data Analysis Agent That Runs R</title>
@@ -24,7 +24,7 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta property="og:title" content="Rcoder | One prompt. Real data analysis.">
-<meta property="og:description" content="Analyze CSV files in plain language and get charts and reports. Rcoder writes and runs R in your browser, with code you can inspect, edit, and rerun.">
+<meta property="og:description" content="Rcoder is an AI agent for data analysis with R. Describe a task in plain language and get charts, reports, and code you can inspect, edit, and rerun.">
 <meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -32,16 +32,17 @@
 <meta property="og:image:alt" content="Rcoder: One prompt. Real data analysis. The scatterplot shows weight and fuel economy for 32 cars in mtcars.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Rcoder | One prompt. Real data analysis.">
-<meta name="twitter:description" content="Analyze CSV files in plain language and get charts and reports. Rcoder writes and runs R in your browser, with code you can inspect, edit, and rerun.">
+<meta name="twitter:description" content="Rcoder is an AI agent for data analysis with R. Describe a task in plain language and get charts, reports, and code you can inspect, edit, and rerun.">
 <meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
 <meta name="twitter:image:alt" content="Rcoder: One prompt. Real data analysis. The scatterplot shows weight and fuel economy for 32 cars in mtcars.">
+<link rel="stylesheet" href="../subpages.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header" id="top">
   <div class="shell navbar">
     <a class="brand" href="#top" aria-label="Rcoder home"><img src="../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
-    <nav class="nav" aria-label="Main navigation"><a href="#workflow">Workflow</a><a href="#demo">Example</a><a href="#models">AI models</a><a href="#faq">FAQ</a></nav>
+    <nav class="nav" aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="examples/">Examples</a><a href="about/">About</a></nav>
     <div class="nav-actions">
     <a class="locale-link" id="switch-language" href="../" data-base-href="../" hreflang="zh-CN" lang="zh-CN" aria-label="查看简体中文版本"><span class="locale-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 010 18m0-18a15 15 0 000 18"/></svg></span>简体中文</a>
     <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a>
@@ -74,7 +75,7 @@
           <p class="hero-description">Tell Rcoder Agent what you want to analyze. Get charts and an analysis report, with R code you can inspect and edit.</p>
           <div class="actions">
             <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a>
-            <a class="button button-quiet" href="#agent-preview">Try the demo</a>
+            <a class="button button-quiet" href="#agent-preview">See the demo</a>
           </div>
           <button hidden type="button" class="hero-rotation" aria-label="Headline rotation" aria-pressed="false" data-hero-pause="Pause headline" data-hero-play="Play headline"><span class="hero-rotation-icon" aria-hidden="true"></span><span data-hero-control>Pause headline</span></button>
         </div>
@@ -90,7 +91,7 @@
               <div class="agent-box-tools">
                 <span class="agent-input-hint">No setup needed</span>
                 <button type="submit" class="agent-send" disabled>
-                  <span data-example="Run example" data-custom="See how to run">Run example</span> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+                  <span data-example="Show sample result" data-custom="See how to run">Show sample result</span> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
                 </button>
               </div>
             </div>
@@ -103,7 +104,7 @@
               </div>
               <button type="button" class="agent-cycle" aria-pressed="false" aria-label="Automatic prompt rotation" data-pause="Pause rotation" data-play="Play rotation">Pause rotation</button>
             </div>
-            <div class="agent-meta"><p id="agent-privacy">Sample demo. No text uploads or model calls.</p><p class="agent-live" role="status"></p></div>
+            <div class="agent-meta"><p id="agent-privacy">Shows preset results. No R code is run, and no prompts are uploaded.</p><p class="agent-live" role="status"></p></div>
           </form>
           <noscript><p class="agent-noscript">Enable JavaScript for the demo, or open the Rcoder workspace to get started.</p></noscript>
           <div class="agent-result" hidden>
@@ -139,101 +140,18 @@
     </div>
   </section>
 
-  <section class="workflow section" id="workflow" aria-labelledby="workflow-heading">
+  <section class="section home-case-section" id="demo" aria-labelledby="demo-heading">
     <div class="shell">
       <div class="section-heading">
-        <div><p class="eyebrow"><span class="eye-line"></span> From request to results</p><h2 id="workflow-heading">See the code Rcoder Agent writes.<br>Make it your own.</h2></div>
-        <p>Follow one mtcars request from prompt to chart and summary table.</p>
+        <div><p class="sub-kicker">Selected examples</p><h2 id="demo-heading">From a question to a result</h2></div>
+        <p>See the chart, inspect the R code, and take the data with you. Start with a task that looks like yours.</p>
       </div>
-      <div class="workflow-board">
-        <div class="step-list" role="tablist" aria-label="Agent workflow" aria-orientation="vertical">
-          <button class="step" id="tab-prompt" data-step="prompt" type="button" role="tab" aria-selected="true" aria-controls="panel-prompt" tabindex="0"><span class="step-mark">◎</span><span><strong>Ask</strong></span></button>
-          <button class="step" id="tab-code" data-step="code" type="button" role="tab" aria-selected="false" aria-controls="panel-code" tabindex="-1"><span class="step-mark">&lt;/&gt;</span><span><strong>Review code</strong></span></button>
-          <button class="step" id="tab-run" data-step="run" type="button" role="tab" aria-selected="false" aria-controls="panel-run" tabindex="-1"><span class="step-mark">▷</span><span><strong>Run &amp; check</strong></span></button>
-          <button class="step" id="tab-output" data-step="output" type="button" role="tab" aria-selected="false" aria-controls="panel-output" tabindex="-1"><span class="step-mark">▤</span><span><strong>Keep results</strong></span></button>
-        </div>
-        <div class="step-content">
-          <section class="step-panel" id="panel-prompt" role="tabpanel" aria-labelledby="tab-prompt" tabindex="0">
-            <div class="artifact-sheet">
-              <h3>Example prompt for Rcoder Agent</h3><blockquote>Plot weight and fuel economy in mtcars, and color the points by transmission. Export the chart and a grouped summary.</blockquote>
-            </div>
-            <div class="step-caption"><button class="button button-quiet copy-button" id="copy-prompt" type="button">Copy example prompt</button></div>
-          </section>
-          <section class="step-panel" id="panel-code" role="tabpanel" aria-labelledby="tab-code" tabindex="0" hidden>
-            <div class="artifact-sheet">
-              <p class="artifact-kicker">R · scripts/mtcars.R</p><h3>The script stays in your project</h3><pre><code>d &lt;- datasets::mtcars
-colors &lt;- c("#2458c6", "#be4b10")
-plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>This excerpt illustrates the workflow; it is not the full script or a live run.</p>
-            </div>
-            <div class="step-caption"><div><h3>The script stays in your project</h3><p>Open <code>scripts/mtcars.R</code> to review the inputs, plotting logic, and output paths. Edit it directly if needed.</p></div></div>
-          </section>
-          <section class="step-panel" id="panel-run" role="tabpanel" aria-labelledby="tab-run" tabindex="0" hidden>
-            <div class="artifact-sheet">
-              <h3>Open the results after the run</h3><ul><li>Check the units for weight and fuel economy.</li><li>Open the saved PNG instead of relying on a success message.</li><li>Verify the CSV columns, groups, and values.</li></ul>
-            </div>
-            <div class="step-caption"><div><h3>Open the results after the run</h3><p>Read the Agent&#x27;s run output, then open the PNG to check the axes, legend, and data source.</p></div></div>
-          </section>
-          <section class="step-panel" id="panel-output" role="tabpanel" aria-labelledby="tab-output" tabindex="0" hidden>
-            <figure class="workspace-shot output-shot"><img src="../assets/mtcars-chart.svg" width="960" height="680" loading="lazy" alt="Scatterplot of vehicle weight and fuel economy for 32 models, colored by transmission"><div class="export-files"><p class="eyebrow">Files from this example</p><ul><li><span class="file-type">R</span><code>scripts/mtcars.R</code></li><li><span class="file-type file-type-png">PNG</span><code>output/mtcars_chart.png</code></li><li><span class="file-type file-type-csv">CSV</span><code>output/mtcars_summary.csv</code></li></ul></div></figure>
-            <div class="step-caption"><div><h3>Take the results with you</h3><p>Download individual files in the workspace or export a project ZIP. Open the downloads to make sure they contain what you expect.</p></div><div class="workflow-downloads"><a class="button button-quiet sample-download" href="../assets/mtcars-chart.svg" download="rcoder-mtcars.svg">Download sample chart</a> <a class="text-link" href="../assets/mtcars.R" download>R script</a> <a class="text-link" href="../assets/mtcars_summary.csv" download>Summary CSV</a></div></div>
-          </section>
-        </div>
+      <div class="sub-grid" id="workflow">
+        <a class="sub-card case-tile" href="examples/sales/"><span class="case-kind">CSV analysis</span><h3>See how sales change by month</h3><p>Import a sample CSV, aggregate sales by month, and plot the trend.</p><span class="case-arrow" aria-hidden="true">View example →</span></a>
+        <a class="sub-card case-tile" href="examples/mtcars/"><span class="case-kind">Data exploration</span><h3>Manual or automatic: which cars get better mileage?</h3><p>Explore weight, fuel economy, and transmission type in mtcars.</p><span class="case-arrow" aria-hidden="true">View example →</span></a>
+        <a class="sub-card case-tile" href="examples/iris/"><span class="case-kind">Data visualisation</span><h3>Explore iris with ggplot2</h3><p>Map species to colour to see how petal length and width differ.</p><span class="case-arrow" aria-hidden="true">View example →</span></a>
       </div>
-      <p id="copy-status" class="copy-status" data-success="Example prompt copied." data-fallback="The prompt is open and selected. Use your device&#x27;s copy command." role="status" aria-live="polite"></p>
-      <details class="prompt-details" id="prompt-details">
-        <summary>Read the full example prompt</summary>
-        <div class="prompt-text" id="prompt-text">Plot weight and fuel economy in mtcars, and color the points by transmission. Use base R. Save the PNG to output/mtcars_chart.png and export the count, mean weight, and mean mpg by transmission to output/mtcars_summary.csv.</div>
-      </details>
-    </div>
-  </section>
-
-  <section class="demo section" id="demo" aria-labelledby="demo-heading">
-    <div class="shell demo-grid">
-      <div>
-        <p class="eyebrow"><span class="eye-line"></span> R EXAMPLE · MTCARS</p>
-        <h2 id="demo-heading">Which cars are more fuel-efficient: manual or automatic?</h2>
-        <p>Use R’s built-in mtcars dataset to compare fuel economy by transmission.</p>
-        <a class="button button-quiet demo-try" href="#agent-preview" data-try-mtcars>Try this example <span aria-hidden="true">↗</span></a>
-      </div>
-      <figure class="release-case-chart">
-        <img src="../assets/mtcars-transmission-en.svg" width="760" height="410" loading="lazy" alt="Dot plot of fuel economy for 32 cars, grouped by transmission, with a mark for each group mean.">
-        <figcaption>In this sample, manual cars got more miles per gallon on average.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="paths section" aria-labelledby="paths-heading">
-    <div class="shell">
-      <p class="eyebrow"><span class="eye-line"></span> Start your way</p>
-      <h2 id="paths-heading">Get help from Rcoder Agent.<br>Or run R yourself.</h2>
-      <div class="path-grid">
-        <article class="path path-agent">
-          <p class="path-tag">AGENT</p><h3>Describe the task in plain language</h3><p>Set up and verify a model API key so Agent can write and run R code.</p><a class="text-link" href="#workflow">See the Agent example</a>
-        </article>
-        <article class="path">
-          <p class="path-tag">R CONSOLE</p><h3>Run R directly</h3><p>Write and run R in your browser. No API key needed.</p><a class="text-link" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a>
-        </article>
-        <article class="path">
-          <p class="path-tag">QUICK DEMO</p><h3>Start with an example</h3><p>Explore sample code and results without any setup.</p><a class="text-link" href="#agent-preview">Try the demo</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="faq section" id="faq" aria-labelledby="faq-heading">
-    <div class="shell faq-grid">
-      <div><h2 id="faq-heading">FAQ</h2></div>
-      <div class="faq-list">
-        <details open><summary>What is Rcoder? Do I need an API key?</summary><p>Rcoder is a browser-based workspace for R data analysis. The interactive demo and the R console don’t need a key. To analyze your data with the AI Agent, configure an API key for your model provider.</p></details>
-        <details><summary>Where is my API key stored?</summary><p>Rcoder lets you bring your own API key (BYOK). Your key is stored in your current browser and used to authenticate requests to the model service you configure. Use a separate key for Rcoder with only the permissions it needs. Set a short expiry if your provider supports it, and revoke the key when you no longer need it.</p></details>
-        <details><summary>Can Rcoder help me learn R?</summary><p>Yes. Tell Rcoder what you already know and what you want to learn. It can suggest exercises at your level, walk you through your first chart with data you care about, and help you work through errors.</p></details>
-        <details><summary>Can I analyze my own reports without knowing R?</summary><p>Yes. Import a CSV and ask in plain language, for example: “Summarize sales by month and plot the trend.” Rcoder Agent can write and run the R code and make the chart. You can check it against your data.</p></details>
-        <details><summary>How can I tell if the results are reliable?</summary><p>When Agent runs an analysis, R computes the numbers and generates the charts. You can inspect the code and output, make changes, and rerun it. AI can still misread a column, choose the wrong method, or misinterpret the output. Double-check important conclusions.</p></details>
-        <details><summary>Does Rcoder support DeepSeek?</summary><p>Yes. Rcoder also supports providers such as OpenAI, Claude, and Gemini. Set up a provider to use Agent. No model API key is needed to run R manually.</p></details>
-        <details><summary>Can I use Rcoder with RStudio?</summary><p>Yes. Import R scripts and data files from RStudio into Rcoder, or export a project ZIP from Rcoder, unzip it, and open the <code>.Rproj</code> file in RStudio. Some R packages may need to be installed in the new environment.</p></details>
-        <details><summary>Where are projects saved? Can I switch browsers?</summary><p>Project files are stored in your current browser by default. Before switching browsers, devices, or domains, export a ZIP and check that you can open it in the new environment. The ZIP contains project files, not the entire workspace state.</p></details>
-        <details><summary>Where does my data go when I use Agent?</summary><p>Agent sends requests to the model provider you configure. This can include your prompt and any attachments or project content included in the request. Check the provider’s policies and your data requirements before using sensitive data.</p></details>
-      </div>
+      <div class="sub-actions"><a class="button button-quiet" href="examples/">All examples <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
@@ -267,6 +185,23 @@ plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>This 
     </div>
   </section>
 
+  <section class="faq section" id="faq" aria-labelledby="faq-heading">
+    <div class="shell faq-grid">
+      <div><h2 id="faq-heading">FAQ</h2></div>
+      <div class="faq-list">
+        <details open><summary>What is Rcoder? Do I need an API key?</summary><p>Rcoder is an AI agent for data analysis with R. It also offers a workspace where you can run R yourself. The interactive demo and the R console don’t need a key. To analyze your data with the AI Agent, configure an API key for your model provider.</p></details>
+        <details><summary>Where is my API key stored?</summary><p>Rcoder lets you bring your own API key (BYOK). Your key is stored in your current browser and used to authenticate requests to the model service you configure. Use a separate key for Rcoder with only the permissions it needs. Set a short expiry if your provider supports it, and revoke the key when you no longer need it.</p></details>
+        <details><summary>Can Rcoder help me learn R?</summary><p>Yes. Tell Rcoder what you already know and what you want to learn. It can suggest exercises at your level, walk you through your first chart with data you care about, and help you work through errors.</p></details>
+        <details><summary>Can I analyze my own reports without knowing R?</summary><p>Yes. Import a CSV and ask in plain language, for example: “Summarize sales by month and plot the trend.” Rcoder Agent can write and run the R code and make the chart. You can check it against your data.</p></details>
+        <details><summary>How can I tell if the results are reliable?</summary><p>When Agent runs an analysis, R computes the numbers and generates the charts. You can inspect the code and output, make changes, and rerun it. AI can still misread a column, choose the wrong method, or misinterpret the output. Double-check important conclusions.</p></details>
+        <details><summary>Does Rcoder support DeepSeek?</summary><p>Yes. Rcoder also supports providers such as OpenAI, Claude, and Gemini. Set up a provider to use Agent. No model API key is needed to run R manually.</p></details>
+        <details><summary>Can I use Rcoder with RStudio?</summary><p>Yes. Import R scripts and data files from RStudio into Rcoder, or export a project ZIP from Rcoder, unzip it, and open the <code>.Rproj</code> file in RStudio. Some R packages may need to be installed in the new environment.</p></details>
+        <details><summary>Where are projects saved? Can I switch browsers?</summary><p>Project files are stored in your current browser by default. Before switching browsers, devices, or domains, export a ZIP and check that you can open it in the new environment. The ZIP contains project files, not the entire workspace state.</p></details>
+        <details><summary>Where does my data go when I use Agent?</summary><p>Agent sends requests to the model provider you configure. This can include your prompt and any attachments or project content included in the request. Check the provider’s policies and your data requirements before using sensitive data.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="closing" aria-labelledby="closing-heading">
     <div class="shell"><div class="closing-card">
       <div><h2 id="closing-heading">Start your next data analysis project with Rcoder.</h2></div>
@@ -278,8 +213,8 @@ plot(mpg ~ wt, data = d, pch = 19, col = colors[d$am + 1L])</code></pre><p>This 
   <div class="shell footer-frame">
     <div class="shell footer-grid">
       <a class="brand" href="#top"><img src="../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
-      <nav class="footer-links" aria-label="Footer"><a href="#demo">Example</a><a href="#models">AI models</a><a href="https://www.youtube.com/watch?v=4WHwohzvpBI">YouTube demo</a></nav>
-      <!-- rcoder-footer-filing -->
+      <nav class="footer-links" aria-label="Footer"><a href="examples/">Examples</a><a href="about/">About</a><a href="#models">AI models</a><a href="https://www.youtube.com/watch?v=4WHwohzvpBI">YouTube demo</a></nav>
+
     </div>
   </div>
 </footer>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN" data-build="release">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="把逐笔交易按月份汇总成一张趋势图，并导出结果表。">
+<title>从交易 CSV 做出月度销售趋势 | Rcoder</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/examples/sales/">
+<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/sales/">
+<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/sales/">
+<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/sales/">
+<link rel="icon" href="../../assets/rcoder.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../subpages.css">
+<link rel="stylesheet" href="../../assets/case-pages.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rcoder">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/examples/sales/">
+<meta property="og:title" content="从交易 CSV 做出月度销售趋势 | Rcoder">
+<meta property="og:description" content="把逐笔交易按月份汇总成一张趋势图，并导出结果表。">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-zh.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-zh.jpg">
+</head>
+<body class="subpage case-page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+ <div class="shell navbar">
+  <a class="brand" href="../../" aria-label="Rcoder 首页"><img src="../../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
+  <nav class="nav" aria-label="主导航">
+   <a href="../../">首页</a><a href="../../examples/" aria-current="location">案例</a><a href="../../about/">介绍</a>
+  </nav>
+  <div class="nav-actions">
+   <a class="locale-link" href="../../en/examples/sales/" lang="en" hreflang="en">English</a>
+   <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a>
+  </div>
+ </div>
+</header>
+<main id="main">
+
+<section class="sub-hero case-detail-hero case-sales">
+ <div class="shell">
+  <a class="case-back" href="../"><span aria-hidden="true">←</span> 全部案例</a>
+  <p class="sub-kicker">示例 CSV · 报表分析</p><h1>从交易 CSV 做出月度销售趋势</h1><p>把逐笔交易按月份汇总成一张趋势图，并导出结果表。</p>
+  <div class="sub-actions"><a class="button button-primary" href="#result">查看结果</a><a class="button button-quiet" href="#downloads">获取文件</a></div>
+ </div>
+</section>
+<section class="sub-section case-result" id="result" aria-labelledby="result-heading">
+ <div class="shell">
+  <p class="sub-kicker">案例结果</p><h2 id="result-heading">这张图怎么看？</h2>
+  <div class="case-result-grid">
+   <figure class="sub-figure"><img src="../../assets/case-sales-zh.svg" alt="2025 年模拟销售额折线图，从 1 月的 3,090 上升到 12 月的 6,850。" width="640" height="360"><figcaption>预先生成的结果，当前页面不会运行 R。</figcaption></figure>
+   <div class="case-take"><p>原始表有 24 笔虚构交易，覆盖 2025 年 12 个月。只需要日期、订单编号和金额三列，就能把逐笔记录变成一张月度报表。</p><dl class="case-insights"><div><dt>笔模拟交易</dt><dd>24</dd></div><div><dt>个月份</dt><dd>12</dd></div><div><dt>12 月示例金额</dt><dd>6,850</dd></div></dl><p>这份示例里，1 月合计 3,090，12 月合计 6,850。这里的数据是模拟的，只用来练习流程，不代表真实业务。</p></div>
+  </div>
+ </div>
+</section>
+<section class="sub-section case-method"><div class="shell sub-reading">
+ <p class="sub-kicker">复现步骤</p><h2>从需求到结果</h2>
+ <h3>可以这样向 Agent 提问</h3><blockquote>读取这份 CSV，检查日期和金额列是否有效、订单编号是否重复。按月份汇总销售额，画趋势图，再导出月度汇总 CSV。</blockquote>
+ <ol><li>用 date 列得到月份，先检查日期、金额和重复订单。</li><li>把同一个月的 amount 相加，再按年和月份排序。</li><li>用月度汇总画折线，下载 CSV 后与原始金额核对。</li></ol>
+ <p class="case-note">手动运行 R 脚本不需要模型 API Key。用 Agent 时，需要配置你选择的模型服务。</p>
+</div></section>
+<section class="sub-section case-file-section" id="downloads" aria-labelledby="files-heading"><div class="shell sub-reading">
+ <p class="sub-kicker">可下载文件</p><h2 id="files-heading">把代码和结果带走</h2>
+ <div class="case-downloads"><a class="button button-quiet" href="../../assets/case-sales.R" download>R 脚本</a><a class="button button-quiet" href="../../assets/case-sales.csv" download>示例 CSV</a><a class="button button-quiet" href="../../assets/case-sales-summary.csv" download>汇总 CSV</a><a class="button button-quiet" href="../../assets/case-sales-zh.svg" download>图表 SVG</a></div>
+ <div class="case-related"><strong>继续看案例</strong><a href="../mtcars/">车重与油耗表现 <span aria-hidden="true">↗</span></a><a href="../iris/">鸢尾花的花瓣形态 <span aria-hidden="true">↗</span></a></div>
+</div></section>
+
+</main>
+<footer class="site-footer">
+ <div class="shell footer-grid">
+  <a class="brand" href="../../"><img src="../../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
+  <nav class="footer-links" aria-label="页脚导航"><a href="../../">首页</a><a href="../../examples/">案例</a><a href="../../about/">介绍</a></nav>
+ </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+/* Shared layout for static routes and homepage case links. */
+.nav a:is([aria-current=page],[aria-current=location]){color:var(--blue);font-weight:800}
+.nav a:is([aria-current=page],[aria-current=location])::after{content:"";display:block;width:1.08rem;height:2px;border-radius:2px;background:currentColor;margin:3px auto 0}
+.nav a:is([aria-current=page],[aria-current=location]){display:inline-flex;flex-direction:column;justify-content:center;align-items:center}
+.sub-hero{background:radial-gradient(ellipse at 82% 20%,#e0e8ff 0%,transparent 54%),linear-gradient(156deg,#f4f7ff,#fff 86%);padding:clamp(46px,8vw,104px) 0 clamp(36px,5vw,68px);border-bottom:1px solid #e6ecfa}
+.sub-hero h1{font-size:clamp(2.45rem,5.8vw,4.55rem);color:var(--ink);line-height:1.08;letter-spacing:-.045em;font-weight:870;margin:.48rem 0 1rem;max-width:23ch;text-wrap:balance}
+.sub-hero p:not(.sub-kicker){font-size:clamp(1rem,2vw,1.2rem);line-height:1.75;max-width:65ch}
+.sub-kicker{display:flex;align-items:center;gap:.65rem;color:#2849a1;font-size:.78rem;line-height:1.3;font-weight:820;letter-spacing:.085em;text-transform:uppercase}
+.sub-kicker::before{content:"";width:18px;height:2px;background:#5479f6;border-radius:2px;flex:none}
+.sub-section{padding:clamp(40px,6.8vw,84px) 0}
+.sub-section + .sub-section{border-top:1px solid #e8edf9}
+.sub-section h2{font-size:clamp(1.72rem,3.6vw,2.72rem);line-height:1.19;letter-spacing:-.035em;margin:0 0 .7rem;text-wrap:balance}
+.sub-section p+h2,.sub-reading h2:not(:first-child){margin-top:2rem}
+.sub-section h3{line-height:1.36;letter-spacing:-.015em}
+.sub-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch;margin-top:24px}
+.sub-card{display:flex;flex-direction:column;min-width:0;padding:clamp(18px,2.65vw,29px);border:1px solid #dde5f7;border-radius:19px;background:#fff;box-shadow:0 9px 24px #20396308}
+.sub-card p{margin-top:.44rem}
+.sub-card .text-link{align-self:flex-start;margin-top:auto;padding-top:.85rem}
+.sub-card:is(a):hover,.sub-card:focus-within{border-color:#9eb2fb}
+.sub-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:24px}
+.sub-actions .button{white-space:normal}
+.sub-reading{max-width:72ch;min-width:0}
+.sub-reading p+p{margin-top:.85rem}
+.sub-reading :is(ul,ol){padding-inline-start:1.4rem}
+.sub-reading li+li{margin-top:.46rem}
+.sub-reading pre,.subpage pre{margin:1rem 0;padding:1rem;max-width:100%;overflow:auto;background:#f4f7ff;border:1px solid #dbe5fa;border-radius:13px;color:#182d60}
+.subpage blockquote{margin:1rem 0;padding:.85rem 1.15rem;background:#f3f6ff;border-left:3px solid #5278f2;border-radius:0 10px 10px 0;color:#23395f}
+.sub-figure{padding:clamp(8px,2vw,20px);border:1px solid #e1e8f8;border-radius:20px;background:#fff;margin-block:1rem;overflow:hidden;min-width:0}
+.sub-figure img{margin-inline:auto;max-width:100%;height:auto}
+.sub-figure figcaption{margin-top:.6rem;font-size:.86rem;color:var(--sub)}
+.subpage table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.subpage :is(th,td){border-bottom:1px solid #e2e8f5;padding:.55rem .6rem;text-align:left;overflow-wrap:anywhere}
+.home-case-section{background:linear-gradient(180deg,#fff,#f8faff)}
+.home-case-section .section-heading{margin-bottom:0}
+.home-case-section .section-heading h2{margin-top:8px}
+.case-tile{position:relative;min-height:175px;gap:9px;transition:border-color .16s,transform .16s,box-shadow .16s}
+.case-tile:hover{transform:translateY(-3px);box-shadow:0 14px 30px #20396311}
+.case-tile h3{font-size:1.16rem}
+.case-tile p{margin:0;font-size:.94rem}
+.case-tile .case-kind{font-size:.75rem;font-weight:850;letter-spacing:.075em;color:#234cae}
+.case-arrow{color:var(--blue);font-size:.86rem;font-weight:760;margin-top:auto;padding-top:4px}
+.home-case-section .sub-actions{justify-content:flex-end}
+@media(max-width:780px){.sub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){.sub-grid{grid-template-columns:minmax(0,1fr);gap:12px}.case-tile{min-height:145px}.home-case-section .sub-actions{justify-content:flex-start}.subpage :is(th,td){padding:.42rem .32rem}}
+@media(prefers-reduced-motion:reduce){.case-tile{transition:none}.case-tile:hover{transform:none}}
+.about-hero .sub-grid{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:clamp(16px,5vw,72px);margin-top:0}
+.about-hero .sub-figure{padding:clamp(20px,3.4vw,40px);background:#142445;border:none;color:#fff;box-shadow:0 18px 45px #12284c26}
+.about-hero .sub-figure figcaption{margin:0;color:#c8d7fd;font-weight:750}
+.about-flow{list-style:none;counter-reset:flow;margin:1rem 0 0;padding:0}
+.about-flow li{counter-increment:flow;display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:12px;align-items:center;padding:.66rem 0}
+.about-flow li::before{content:"0" counter(flow);grid-row:span 2;width:32px;height:32px;display:grid;place-items:center;background:#294270;color:#deebff;border-radius:9px;font:700 .75rem var(--mono)}
+.about-flow li+li{border-top:1px solid #ffffff22}
+.about-hero .about-flow p{color:#c8d7f2;font-size:.88rem;line-height:1.52;margin:.2rem 0 0}
+.sub-section .sub-reading>.sub-kicker{margin-bottom:.5rem}
+.sub-card>.sub-kicker{margin-bottom:.7rem}
+@media(max-width:750px){.about-hero .sub-grid{grid-template-columns:minmax(0,1fr)}}
+/* The case templates have their own inner layout; avoid doubling hero spacing. */
+body.case-page .case-index-hero,body.case-page .case-detail-hero{padding-block:0}

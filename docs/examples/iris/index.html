@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN" data-build="release">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="用花瓣长度、宽度和物种画散点图，练习配色、形状和图例。">
+<title>用 ggplot2 比较三种鸢尾花的花瓣 | Rcoder</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/examples/iris/">
+<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/iris/">
+<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/iris/">
+<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/iris/">
+<link rel="icon" href="../../assets/rcoder.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../subpages.css">
+<link rel="stylesheet" href="../../assets/case-pages.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rcoder">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/examples/iris/">
+<meta property="og:title" content="用 ggplot2 比较三种鸢尾花的花瓣 | Rcoder">
+<meta property="og:description" content="用花瓣长度、宽度和物种画散点图，练习配色、形状和图例。">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-iris-zh.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-iris-zh.jpg">
+</head>
+<body class="subpage case-page">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header">
+ <div class="shell navbar">
+  <a class="brand" href="../../" aria-label="Rcoder 首页"><img src="../../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
+  <nav class="nav" aria-label="主导航">
+   <a href="../../">首页</a><a href="../../examples/" aria-current="location">案例</a><a href="../../about/">介绍</a>
+  </nav>
+  <div class="nav-actions">
+   <a class="locale-link" href="../../en/examples/iris/" lang="en" hreflang="en">English</a>
+   <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a>
+  </div>
+ </div>
+</header>
+<main id="main">
+
+<section class="sub-hero case-detail-hero case-iris">
+ <div class="shell">
+  <a class="case-back" href="../"><span aria-hidden="true">←</span> 全部案例</a>
+  <p class="sub-kicker">经典数据集 · ggplot2</p><h1>用 ggplot2 比较三种鸢尾花的花瓣</h1><p>用花瓣长度、宽度和物种画散点图，练习配色、形状和图例。</p>
+  <div class="sub-actions"><a class="button button-primary" href="#result">查看结果</a><a class="button button-quiet" href="#downloads">获取文件</a></div>
+ </div>
+</section>
+<section class="sub-section case-result" id="result" aria-labelledby="result-heading">
+ <div class="shell">
+  <p class="sub-kicker">案例结果</p><h2 id="result-heading">这张图怎么看？</h2>
+  <div class="case-result-grid">
+   <figure class="sub-figure"><img src="../../assets/case-iris-zh.svg" alt="散点图展示 150 朵鸢尾花的花瓣长宽，三种物种以不同颜色和点形表示。" width="640" height="360"><figcaption>预先生成的结果，当前页面不会运行 R。</figcaption></figure>
+   <div class="case-take"><p>在经典 iris 数据集中，每一行是一朵花。我们用花瓣长度与宽度绘图，并同时用颜色和点形表示物种，方便在灰度或色觉差异下辨读。</p><dl class="case-insights"><div><dt>朵花</dt><dd>150</dd></div><div><dt>种物种</dt><dd>3</dd></div><div><dt>个花瓣测量维度</dt><dd>2</dd></div></dl><p>setosa 在这两个维度上与另外两种明显分开；versicolor 与 virginica 仍有重叠。图形用来探索差异，不等于分类模型。</p></div>
+  </div>
+ </div>
+</section>
+<section class="sub-section case-method"><div class="shell sub-reading">
+ <p class="sub-kicker">复现步骤</p><h2>从需求到结果</h2>
+ <h3>可以这样向 Agent 提问</h3><blockquote>用 ggplot2 画 iris 的花瓣长度与宽度散点图，按物种设置颜色和形状。标明单位、放好图例，导出 PNG。</blockquote>
+ <ol><li>读取示例 CSV，或直接使用 R 内置的 iris 数据。</li><li>用 aes() 指定长和宽，再用颜色与点形区分物种。</li><li>检查坐标单位及图例，使用 ggsave() 导出 PNG。</li></ol>
+ <p class="case-note">手动运行 R 脚本不需要模型 API Key。用 Agent 时，需要配置你选择的模型服务。</p>
+</div></section>
+<section class="sub-section case-file-section" id="downloads" aria-labelledby="files-heading"><div class="shell sub-reading">
+ <p class="sub-kicker">可下载文件</p><h2 id="files-heading">把代码和结果带走</h2>
+ <div class="case-downloads"><a class="button button-quiet" href="../../assets/case-iris.R" download>R 脚本</a><a class="button button-quiet" href="../../assets/case-iris.csv" download>示例 CSV</a><a class="button button-quiet" href="../../assets/case-iris-zh.svg" download>图表 SVG</a></div>
+ <div class="case-related"><strong>继续看案例</strong><a href="../sales/">月度销售趋势 <span aria-hidden="true">↗</span></a><a href="../mtcars/">车重与油耗表现 <span aria-hidden="true">↗</span></a></div>
+</div></section>
+
+</main>
+<footer class="site-footer">
+ <div class="shell footer-grid">
+  <a class="brand" href="../../"><img src="../../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
+  <nav class="footer-links" aria-label="页脚导航"><a href="../../">首页</a><a href="../../examples/">案例</a><a href="../../about/">介绍</a></nav>
+ </div>
+</footer>
+</body>
+</html>

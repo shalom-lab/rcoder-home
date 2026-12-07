@@ -44,21 +44,47 @@ assert.equal(salesRows.filter(row => row[0] === 'A02').length, 2);
 for (const [region, total] of [['East', 200], ['West', 250]]) {
   assert.equal(salesRows.filter(row => row[1] === region).reduce((n, row) => n + Number(row[2]), 0), total);
 }
-for (const page of ['docs/index.html', 'docs/en/index.html']) {
-  const html = readFileSync(page, 'utf8');
-  const locale = page.includes('/en/') ? 'en' : 'zh';
-  const demo = html.match(/<section class="demo section" id="demo"[\s\S]*?<\/section>/)?.[0];
-  assert.ok(demo, page);
-  assert.doesNotMatch(demo, /17\.15|24\.39|case-facts|因果|causal/, page);
-  assert.equal([...demo.matchAll(/<a\b/g)].length, 1, page);
-  assert.match(demo, /href="#agent-preview" data-try-mtcars/, page);
-  assert.match(demo, /<figcaption>/, page);
-  const plot = `mtcars-transmission-${locale}.svg`;
-  const svg = readFileSync('docs/assets/' + plot, 'utf8');
-  assert.equal([...svg.matchAll(/<circle\b/g)].length, 32, plot);
-  for (const name of ['mtcars-chart.svg', 'mtcars_summary.csv', 'mtcars.R', 'my-sales.csv', plot]) {
-    const src = [...html.matchAll(/(?:href|src)="((?:\.\.\/)?assets\/[^"]+)"/g)].find(match => match[1].endsWith('/' + name))?.[1];
-    assert.ok(src && statSync(resolve(dirname(page), src)).size > 0, page + ': ' + name);
+const paths = ['', 'en/', 'about/', 'en/about/', 'examples/', 'en/examples/',
+  ...['mtcars', 'sales', 'iris'].flatMap(slug => [`examples/${slug}/`, `en/examples/${slug}/`])];
+const origin = 'https://shalom-lab.github.io/rcoder-home/';
+const content = new Map(paths.map(path => [path, readFileSync(resolve('docs', path, 'index.html'), 'utf8')]));
+const byRoute = url => content.get(url.pathname.slice(new URL(origin).pathname.length));
+const idsOf = html => new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
+const sitemap = readFileSync('docs/sitemap.xml', 'utf8');
+for (const [path, html] of content) {
+  const en = path.startsWith('en/');
+  const zhPath = en ? path.slice(3) : path;
+  const page = new URL(path, origin);
+  assert.equal([...html.matchAll(/<h1(?:\s|>)/g)].length, 1, path);
+  assert.ok(html.includes(`<html lang="${en ? 'en' : 'zh-CN'}"`), path);
+  assert.ok(html.includes('content="noindex, follow"'), path);
+  assert.ok(html.includes(`<link rel="canonical" href="${page}">`), path);
+  for (const [lang, target] of [['zh-CN', zhPath], ['en', 'en/' + zhPath]]) {
+    assert.match(html, new RegExp(`hreflang="${lang}"[^>]*href="${new URL(target, origin)}"|href="${new URL(target, origin)}"[^>]*hreflang="${lang}"`), path);
+  }
+  assert.ok(sitemap.includes(`<loc>${page}</loc>`), path);
+  assert.equal([...(html.match(/<header\b[\s\S]*?<\/header>/)?.[0] ?? "").matchAll(/aria-current="(?:page|location)"/g)].length, 1, path);
+  assert.equal((html.match(/\sid="[^"]+"/g) || []).length, idsOf(html).size, `Duplicate ID: ${path}`);
+  assert.ok(!en || !/豫ICP备|wechat-qr\.svg/.test(html), path);
+  for (const [, rel] of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
+    if (/^(?:https?:|mailto:|data:|tel:)/.test(rel)) continue;
+    const target = new URL(rel, page);
+    assert.ok(target.href.startsWith(origin), path + ': ' + rel);
+    const targetPath = decodeURIComponent(target.pathname.slice(new URL(origin).pathname.length));
+    const local = resolve('docs', targetPath, target.pathname.endsWith('/') ? 'index.html' : '');
+    assert.ok(statSync(local).size > 0, path + ': ' + rel);
+    if (target.hash && byRoute(target)) assert.ok(idsOf(byRoute(target)).has(decodeURIComponent(target.hash.slice(1))), path + ': ' + rel);
   }
 }
-console.log('Both locales: mtcars chart and downloads, shared CSV inputs, totals, and missing value.');
+for (const path of ['', 'en/']) {
+  const html = content.get(path);
+  for (const slug of ['mtcars','sales','iris']) assert.ok(html.includes(`href="examples/${slug}/"`), slug);
+  assert.match(html, /id="agent-preview"/);
+  assert.equal([...html.matchAll(/data-scene="\d+"/g)].length, 4);
+  assert.ok(html.indexOf('id="demo"') < html.indexOf('id="models"'), path);
+  assert.ok(html.indexOf('id="models"') < html.indexOf('id="faq"'), path);
+  const plot = `mtcars-transmission-${path ? 'en' : 'zh'}.svg`;
+  const svg = readFileSync('docs/assets/' + plot, 'utf8');
+  assert.equal([...svg.matchAll(/<circle\b/g)].length, 32, plot);
+}
+console.log(`Verified ${paths.length} bilingual static pages: routes, assets, metadata, demo controls and homepage order.`);

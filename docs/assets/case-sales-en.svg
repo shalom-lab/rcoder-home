@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+<title id="title">Monthly sales</title><desc id="desc">2025 synthetic monthly sales, from 3,090 in January to 6,850 in December.</desc>
+<rect width="640" height="360" fill="#fff"/>
+<g font-family="system-ui, sans-serif" font-size="14" fill="#475569">
+<text x="67" y="26" font-weight="650" fill="#0f2438">Sales (demo units)</text>
+<path d="M67 293L589 293" stroke="#dce7ef" fill="none"/>
+<text x="58" y="298.0" text-anchor="end">0</text>
+<path d="M67 229L589 229" stroke="#dce7ef" fill="none"/>
+<text x="58" y="234.0" text-anchor="end">2,000</text>
+<path d="M67 165L589 165" stroke="#dce7ef" fill="none"/>
+<text x="58" y="170.0" text-anchor="end">4,000</text>
+<path d="M67 101L589 101" stroke="#dce7ef" fill="none"/>
+<text x="58" y="106.0" text-anchor="end">6,000</text>
+<path d="M67 37L589 37" stroke="#dce7ef" fill="none"/>
+<text x="58" y="42.0" text-anchor="end">8,000</text>
+<text x="67" y="316" text-anchor="middle">01</text>
+<text x="114" y="316" text-anchor="middle">02</text>
+<text x="161" y="316" text-anchor="middle">03</text>
+<text x="208" y="316" text-anchor="middle">04</text>
+<text x="255" y="316" text-anchor="middle">05</text>
+<text x="302" y="316" text-anchor="middle">06</text>
+<text x="349" y="316" text-anchor="middle">07</text>
+<text x="396" y="316" text-anchor="middle">08</text>
+<text x="443" y="316" text-anchor="middle">09</text>
+<text x="490" y="316" text-anchor="middle">10</text>
+<text x="537" y="316" text-anchor="middle">11</text>
+<text x="584" y="316" text-anchor="middle">12</text>
+<polygon points="67,293 67,194.12 114,197.00 161,169.48 208,166.28 255,152.84 302,164.68 349,139.08 396,134.60 443,138.44 490,116.68 537,104.52 584,73.80 584,293" fill="#e7f4fa"/>
+<polyline points="67,194.12 114,197.00 161,169.48 208,166.28 255,152.84 302,164.68 349,139.08 396,134.60 443,138.44 490,116.68 537,104.52 584,73.80" fill="none" stroke="#005c99" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="67.00" cy="194.12" r="4.2" fill="#005c99"/>
+<circle cx="114.00" cy="197.00" r="4.2" fill="#005c99"/>
+<circle cx="161.00" cy="169.48" r="4.2" fill="#005c99"/>
+<circle cx="208.00" cy="166.28" r="4.2" fill="#005c99"/>
+<circle cx="255.00" cy="152.84" r="4.2" fill="#005c99"/>
+<circle cx="302.00" cy="164.68" r="4.2" fill="#005c99"/>
+<circle cx="349.00" cy="139.08" r="4.2" fill="#005c99"/>
+<circle cx="396.00" cy="134.60" r="4.2" fill="#005c99"/>
+<circle cx="443.00" cy="138.44" r="4.2" fill="#005c99"/>
+<circle cx="490.00" cy="116.68" r="4.2" fill="#005c99"/>
+<circle cx="537.00" cy="104.52" r="4.2" fill="#005c99"/>
+<circle cx="584.00" cy="73.80" r="4.2" fill="#005c99"/>
+<text x="590" y="61.79999999999998" text-anchor="end" fill="#005c99" font-weight="700">6,850</text>
+<text x="327" y="343" text-anchor="middle">Month · 2025</text>
+</g></svg>
