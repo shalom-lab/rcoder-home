@@ -1,86 +1,12 @@
 <!doctype html>
-<html lang="zh-CN" data-build="release">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="把逐笔交易按月份汇总成一张趋势图，并导出结果表。">
-<title>从交易 CSV 做出月度销售趋势 | Rcoder</title>
+<title>从检查 CSV 到季度报告 | Rcoder</title>
 <meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/examples/sales/">
-<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/sales/">
-<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/sales/">
-<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/sales/">
-<link rel="icon" href="../../assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../styles.css">
-<link rel="stylesheet" href="../../subpages.css">
-<link rel="stylesheet" href="../../assets/case-pages.css?v=4">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Rcoder">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/examples/sales/">
-<meta property="og:title" content="从交易 CSV 做出月度销售趋势 | Rcoder">
-<meta property="og:description" content="把逐笔交易按月份汇总成一张趋势图，并导出结果表。">
-<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-zh.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-zh.jpg">
-<script src="../../assets/case-chat.js?v=4" defer></script>
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/examples/report/">
+<meta http-equiv="refresh" content="0; url=../report/">
 </head>
-<body class="subpage case-page">
-<a class="skip" href="#main">跳到正文</a>
-<header class="site-header">
- <div class="shell navbar">
-  <a class="brand" href="../../" aria-label="Rcoder 首页"><img src="../../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
-  <nav class="nav" aria-label="主导航">
-   <a href="../../">首页</a><a href="../../examples/" aria-current="location">案例</a><a href="../../about/">介绍</a>
-  </nav>
-  <div class="nav-actions">
-   <a class="locale-link" href="../../en/examples/sales/" lang="en" hreflang="en">English</a>
-   <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a>
-  </div>
- </div>
-</header>
-<main id="main" class="case-chat-page">
- <div class="shell case-chat-shell">
-  <header class="case-chat-title">
-   <a class="case-back" href="../"><span aria-hidden="true">←</span> 全部案例</a>
-   <h1 id="case-title">从交易 CSV 做出月度销售趋势</h1>
-   <p>示例对话，非实时运行记录。</p>
-  </header>
-  <section class="case-chat-window" aria-labelledby="case-title">
-   <div class="case-chat-bar"><img src="../../assets/rcoder.svg" width="24" height="24" alt=""><strong>Rcoder Agent</strong></div>
-   <ol class="case-chat-thread">
-    <li class="case-chat-turn case-chat-user">
-     <div class="case-chat-person"><strong>你</strong></div>
-     <div class="case-chat-prompt"><p id="case-prompt">帮我检查这份订单 CSV，再画一张月度销售趋势图。</p><button type="button" class="case-chat-copy" data-case-copy data-success="已复制" data-failure="可选中提问手动复制。" title="复制提问" aria-label="复制提问" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"/><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/><path class="case-copy-check" d="m6 12 4 4 8-8"/></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
-
-    </li>
-    <li class="case-chat-turn case-chat-agent" id="result">
-     <div class="case-chat-person"><img src="../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
-     <p>我按月汇总了这 24 笔示例订单，没发现无效日期、无效金额或重复订单。趋势图、月度汇总和 R 脚本都在下面。</p>
-     <figure class="case-chat-plot"><img src="../../assets/case-sales-zh.svg" alt="2025 年模拟销售额折线图，从 1 月的 3,090 上升到 12 月的 6,850。" width="640" height="360"></figure>
-     <div id="downloads" class="case-chat-deliverables">
-      <h2>交付文件</h2>
-      <ul class="case-file-list">
-       <li><a class="case-file" href="../../assets/case-sales.R" data-file-preview="r"><span class="case-file-kind" aria-hidden="true">R</span><span class="case-file-name">case-sales.R</span><span class="case-file-action">预览 <span aria-hidden="true">↗</span></span></a></li>
-       <li><a class="case-file" href="../../assets/case-sales.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-sales.csv</span><span class="case-file-action">预览 <span aria-hidden="true">↗</span></span></a></li>
-       <li><a class="case-file" href="../../assets/case-sales-summary.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-sales-summary.csv</span><span class="case-file-action">预览 <span aria-hidden="true">↗</span></span></a></li>
-       <li><a class="case-file" href="../../assets/case-sales-zh.svg" data-file-preview="svg"><span class="case-file-kind" aria-hidden="true">SVG</span><span class="case-file-name">case-sales-zh.svg</span><span class="case-file-action">预览 <span aria-hidden="true">↗</span></span></a></li>
-      </ul>
-     </div>
-    </li>
-   </ol>
-  </section>
-  <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a></div>
-  <nav class="case-related" aria-label="相关案例"><strong>继续看案例</strong><a href="../mtcars/">车重与油耗表现 <span aria-hidden="true">↗</span></a><a href="../iris/">鸢尾花的花瓣形态 <span aria-hidden="true">↗</span></a><a href="../report/">接着看：生成季度报告 <span aria-hidden="true">↗</span></a></nav>
- </div>
-</main>
-<footer class="site-footer">
- <div class="shell footer-grid">
-  <a class="brand" href="../../"><img src="../../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
-  <nav class="footer-links" aria-label="页脚导航"><a href="../../">首页</a><a href="../../examples/">案例</a><a href="../../about/">介绍</a></nav>
- </div>
-</footer>
-</body>
+<body><main><p><a href="../report/">从检查 CSV 到季度报告</a></p></main></body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="See how a four-turn analysis turns a sample sales CSV into a one-page report with a trend chart and quarter-on-quarter comparison.">
-<title>From a sales CSV to a management briefing | Rcoder</title>
+<title>From CSV checks to a quarterly report | Rcoder</title>
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/en/examples/report/">
 <link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/report/">
@@ -18,7 +18,7 @@
 <meta property="og:site_name" content="Rcoder">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/en/examples/report/">
-<meta property="og:title" content="From a sales CSV to a management briefing | Rcoder">
+<meta property="og:title" content="From CSV checks to a quarterly report | Rcoder">
 <meta property="og:description" content="See how a four-turn analysis turns a sample sales CSV into a one-page report with a trend chart and quarter-on-quarter comparison.">
 <meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -45,7 +45,7 @@
  <div class="shell case-chat-shell">
   <header class="case-chat-title">
    <a class="case-back" href="../"><span aria-hidden="true">←</span> All examples</a>
-   <h1 id="case-title">From a sales CSV to a management briefing</h1>
+   <h1 id="case-title">From CSV checks to a quarterly report</h1>
    <p>Example conversation using synthetic orders, not a live session recording.</p>
   </header>
   <section class="case-chat-window" aria-labelledby="case-title">
@@ -58,6 +58,13 @@
     <li class="case-chat-turn case-chat-agent" id="result">
      <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
      <p>The file has 24 sample orders across 12 months, with no missing dates or amounts and no repeated order IDs. Sales trend upward overall, with some dips. January totals 3,090 and December totals 6,850.</p><figure class="case-chat-plot"><img src="../../../assets/case-sales-en.svg" alt="Line chart for twelve monthly totals, January 3,090 and December 6,850." width="640" height="360"></figure>
+     <div class="case-chat-deliverables"><h2>Monthly analysis files</h2>
+      <ul class="case-file-list">
+        <li><a class="case-file" href="../../../assets/case-sales.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-sales.csv</span><span class="case-file-action">Preview <span aria-hidden="true">↗</span></span></a></li>
+        <li><a class="case-file" href="../../../assets/case-sales-summary.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-sales-summary.csv</span><span class="case-file-action">Preview <span aria-hidden="true">↗</span></span></a></li>
+        <li><a class="case-file" href="../../../assets/case-sales.R" data-file-preview="r"><span class="case-file-kind" aria-hidden="true">R</span><span class="case-file-name">case-sales.R</span><span class="case-file-action">Preview <span aria-hidden="true">↗</span></span></a></li>
+      </ul>
+     </div>
     </li>
     <li class="case-chat-turn case-chat-user">
      <div class="case-chat-person"><strong>You</strong></div>
@@ -89,7 +96,7 @@
    </ol>
   </section>
   <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a></div>
-  <nav class="case-related" aria-label="Related examples"><strong>More examples</strong><a href="../sales/">Monthly sales trends <span aria-hidden="true">↗</span></a><a href="../iris/">Iris petal measurements <span aria-hidden="true">↗</span></a></nav>
+  <nav class="case-related" aria-label="Related examples"><strong>More examples</strong><a href="../word-report/">Sales analysis in Word <span aria-hidden="true">↗</span></a><a href="../iris/">Iris petal measurements <span aria-hidden="true">↗</span></a></nav>
  </div>
 </main>
 <footer class="site-footer">

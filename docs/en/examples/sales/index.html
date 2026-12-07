@@ -1,86 +1,12 @@
 <!doctype html>
-<html lang="en" data-build="release">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Group individual orders by month, visualise the trend and export the totals.">
-<title>Turn a sales CSV into a monthly trend | Rcoder</title>
+<title>From CSV checks to a quarterly report | Rcoder</title>
 <meta name="robots" content="noindex, follow">
-<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/en/examples/sales/">
-<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/sales/">
-<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/sales/">
-<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/sales/">
-<link rel="icon" href="../../../assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../../styles.css">
-<link rel="stylesheet" href="../../../subpages.css">
-<link rel="stylesheet" href="../../../assets/case-pages.css?v=4">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Rcoder">
-<meta property="og:locale" content="en_US">
-<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/en/examples/sales/">
-<meta property="og:title" content="Turn a sales CSV into a monthly trend | Rcoder">
-<meta property="og:description" content="Group individual orders by month, visualise the trend and export the totals.">
-<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-en.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-en.jpg">
-<script src="../../../assets/case-chat.js?v=4" defer></script>
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/en/examples/report/">
+<meta http-equiv="refresh" content="0; url=../report/">
 </head>
-<body class="subpage case-page">
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
- <div class="shell navbar">
-  <a class="brand" href="../../../en/" aria-label="Rcoder Home"><img src="../../../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
-  <nav class="nav" aria-label="Main navigation">
-   <a href="../../../en/">Home</a><a href="../../../en/examples/" aria-current="location">Examples</a><a href="../../../en/about/">About</a>
-  </nav>
-  <div class="nav-actions">
-   <a class="locale-link" href="../../../examples/sales/" lang="zh-CN" hreflang="zh-CN">简体中文</a>
-   <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a>
-  </div>
- </div>
-</header>
-<main id="main" class="case-chat-page">
- <div class="shell case-chat-shell">
-  <header class="case-chat-title">
-   <a class="case-back" href="../"><span aria-hidden="true">←</span> All examples</a>
-   <h1 id="case-title">Turn a sales CSV into a monthly trend</h1>
-   <p>Example conversation. The messages are illustrative, not a recording of a live run.</p>
-  </header>
-  <section class="case-chat-window" aria-labelledby="case-title">
-   <div class="case-chat-bar"><img src="../../../assets/rcoder.svg" width="24" height="24" alt=""><strong>Rcoder Agent</strong></div>
-   <ol class="case-chat-thread">
-    <li class="case-chat-turn case-chat-user">
-     <div class="case-chat-person"><strong>You</strong></div>
-     <div class="case-chat-prompt"><p id="case-prompt">Check this order CSV and plot monthly sales.</p><button type="button" class="case-chat-copy" data-case-copy data-success="Copied" data-failure="Select the prompt to copy it." title="Copy prompt" aria-label="Copy prompt" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"/><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/><path class="case-copy-check" d="m6 12 4 4 8-8"/></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
-
-    </li>
-    <li class="case-chat-turn case-chat-agent" id="result">
-     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
-     <p>I grouped the 24 sample orders by month and found no invalid dates, invalid amounts, or duplicate orders. Here are the trend chart, monthly summary, and R script.</p>
-     <figure class="case-chat-plot"><img src="../../../assets/case-sales-en.svg" alt="Line chart of simulated 2025 sales, from 3,090 in January to 6,850 in December." width="640" height="360"></figure>
-     <div id="downloads" class="case-chat-deliverables">
-      <h2>Deliverables</h2>
-      <ul class="case-file-list">
-       <li><a class="case-file" href="../../../assets/case-sales.R" data-file-preview="r"><span class="case-file-kind" aria-hidden="true">R</span><span class="case-file-name">case-sales.R</span><span class="case-file-action">Preview <span aria-hidden="true">↗</span></span></a></li>
-       <li><a class="case-file" href="../../../assets/case-sales.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-sales.csv</span><span class="case-file-action">Preview <span aria-hidden="true">↗</span></span></a></li>
-       <li><a class="case-file" href="../../../assets/case-sales-summary.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-sales-summary.csv</span><span class="case-file-action">Preview <span aria-hidden="true">↗</span></span></a></li>
-       <li><a class="case-file" href="../../../assets/case-sales-en.svg" data-file-preview="svg"><span class="case-file-kind" aria-hidden="true">SVG</span><span class="case-file-name">case-sales-en.svg</span><span class="case-file-action">Preview <span aria-hidden="true">↗</span></span></a></li>
-      </ul>
-     </div>
-    </li>
-   </ol>
-  </section>
-  <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a></div>
-  <nav class="case-related" aria-label="Related examples"><strong>More examples</strong><a href="../mtcars/">Car weight and fuel economy <span aria-hidden="true">↗</span></a><a href="../iris/">Iris petal measurements <span aria-hidden="true">↗</span></a><a href="../report/">Continue to the quarterly report <span aria-hidden="true">↗</span></a></nav>
- </div>
-</main>
-<footer class="site-footer">
- <div class="shell footer-grid">
-  <a class="brand" href="../../../en/"><img src="../../../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
-  <nav class="footer-links" aria-label="Footer navigation"><a href="../../../en/">Home</a><a href="../../../en/examples/">Examples</a><a href="../../../en/about/">About</a></nav>
- </div>
-</footer>
-</body>
+<body><main><p><a href="../report/">From CSV checks to a quarterly report</a></p></main></body>
 </html>

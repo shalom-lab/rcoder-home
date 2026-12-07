@@ -49,18 +49,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/mtcars/" />
   </url>
   <url>
-    <loc>https://shalom-lab.github.io/rcoder-home/examples/sales/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/sales/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/sales/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/sales/" />
-  </url>
-  <url>
-    <loc>https://shalom-lab.github.io/rcoder-home/en/examples/sales/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/sales/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/sales/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/sales/" />
-  </url>
-  <url>
     <loc>https://shalom-lab.github.io/rcoder-home/examples/iris/</loc>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/iris/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/iris/" />

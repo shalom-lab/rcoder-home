@@ -44,7 +44,7 @@ assert.equal(salesRows.filter(row => row[0] === 'A02').length, 2);
 for (const [region, total] of [['East', 200], ['West', 250]]) {
   assert.equal(salesRows.filter(row => row[1] === region).reduce((n, row) => n + Number(row[2]), 0), total);
 }
-const slugs = ['mtcars', 'sales', 'iris', 'report', 'learn-r', 'r-quiz', 'ggplot-recreate', 'cox', 'word-report'];
+const slugs = ['learn-r', 'r-quiz', 'ggplot-recreate', 'cox', 'report', 'mtcars', 'iris', 'word-report'];
 const paths = ['', 'en/', 'about/', 'en/about/', 'examples/', 'en/examples/',
   ...slugs.flatMap(slug => [`examples/${slug}/`, `en/examples/${slug}/`])];
 const origin = 'https://shalom-lab.github.io/rcoder-home/';
@@ -78,7 +78,7 @@ for (const [path, html] of content) {
     const copies = [...conversation.matchAll(/\bdata-case-copy(?=\s)/g)].length;
     assert.equal(copies, turns, path);
     if (path.endsWith('/report/')) {
-      assert.ok(turns >= 3 && files.includes('html'), path);
+      assert.ok(turns >= 3 && files.includes('html') && files.includes('csv') && files.includes('r'), path);
     } else if (path.endsWith('/word-report/')) {
       assert.equal(turns, 2, path);
       assert.ok(files.includes('html'), path);
@@ -102,11 +102,14 @@ for (const [path, html] of content) {
   }
 }
 for (const path of ['examples/', 'en/examples/']) {
-  for (const slug of slugs) assert.ok(content.get(path).includes(`href="${slug}/"`), path+slug);
+  const order = [...content.get(path).matchAll(/class="case-card-link" href="([^/]+)\/"/g)].map(m => m[1]);
+  assert.deepEqual(order, slugs, path);
+  assert.ok(!sitemap.includes(new URL('sales/', new URL(path, origin)).href), path);
+  assert.match(readFileSync(resolve('docs', path, 'sales/index.html'), 'utf8'), /url=\.\.\/report\//, path);
 }
 for (const path of ['', 'en/']) {
   const html = content.get(path);
-  for (const slug of ['mtcars','sales','iris']) assert.ok(html.includes(`href="examples/${slug}/"`), slug);
+  for (const slug of ['mtcars','report','iris']) assert.ok(html.includes(`href="examples/${slug}/"`), slug);
   assert.match(html, /id="agent-preview"/);
   assert.equal([...html.matchAll(/data-scene="\d+"/g)].length, 4);
   assert.ok(html.indexOf('id="demo"') < html.indexOf('id="models"'), path);
