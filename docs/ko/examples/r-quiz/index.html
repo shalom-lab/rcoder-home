@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ko" data-build="release" data-preview-close="미리 보기 닫기" data-preview-chart-error="차트를 불러오지 못했습니다." data-preview-empty="빈 파일" data-preview-opening="여는 중…" data-preview-error="미리 보기를 열지 못했습니다. 닫은 후 다시 시도해 주세요.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="R 코드 한 줄의 결과를 예측하고 논리 인덱싱이 값을 고르는 방법을 살펴보세요.">
+<title>R 퀴즈: 벡터에서 값 고르기 | Rcoder</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/ko/examples/r-quiz/">
+<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/r-quiz/">
+<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/r-quiz/">
+<link rel="alternate" hreflang="ja" href="https://shalom-lab.github.io/rcoder-home/ja/examples/r-quiz/">
+<link rel="alternate" hreflang="es" href="https://shalom-lab.github.io/rcoder-home/es/examples/r-quiz/">
+<link rel="alternate" hreflang="fr" href="https://shalom-lab.github.io/rcoder-home/fr/examples/r-quiz/">
+<link rel="alternate" hreflang="de" href="https://shalom-lab.github.io/rcoder-home/de/examples/r-quiz/">
+<link rel="alternate" hreflang="ru" href="https://shalom-lab.github.io/rcoder-home/ru/examples/r-quiz/">
+<link rel="alternate" hreflang="pt" href="https://shalom-lab.github.io/rcoder-home/pt/examples/r-quiz/">
+<link rel="alternate" hreflang="zh-Hant" href="https://shalom-lab.github.io/rcoder-home/zh-hant/examples/r-quiz/">
+<link rel="alternate" hreflang="ko" href="https://shalom-lab.github.io/rcoder-home/ko/examples/r-quiz/">
+<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/r-quiz/">
+<link rel="icon" href="../../../assets/rcoder.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../../subpages.css">
+<link rel="stylesheet" href="../../../assets/case-pages.css?v=4">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rcoder">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/ko/examples/r-quiz/">
+<meta property="og:title" content="R 퀴즈: 벡터에서 값 고르기 | Rcoder">
+<meta property="og:description" content="R 코드 한 줄의 결과를 예측하고 논리 인덱싱이 값을 고르는 방법을 살펴보세요.">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-en.jpg">
+<meta property="og:image:alt" content="R 퀴즈: 벡터에서 값 고르기">
+<meta name="twitter:image:alt" content="R 퀴즈: 벡터에서 값 고르기">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-en.jpg">
+<script src="../../../assets/case-chat.js?v=5" defer></script>
+<meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="zh_TW"><!-- rlocale-assets:start --><link rel="stylesheet" href="../../../assets/locales/language.css"><script src="../../../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
+</head>
+<body class="subpage case-page">
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header">
+ <div class="shell navbar">
+  <a class="brand" href="../../" aria-label="Rcoder 홈"><img src="../../../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
+  <nav class="nav" aria-label="주 메뉴">
+   <a href="../../">홈</a><a href="../" aria-current="location">사례</a><a href="../../about/">소개</a>
+  </nav>
+  <div class="nav-actions">
+<!-- rlocale:start --><details class="locale-picker" data-locale-anchors="main result downloads"><summary class="locale-link" aria-label="언어: 한국어"><svg class="locale-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg><span lang="ko">한국어</span><span class="locale-chevron" aria-hidden="true"></span></summary><ul class="locale-options"><li><a href="../../../examples/r-quiz/" hreflang="zh-CN" lang="zh-CN">简体中文<span aria-hidden="true"></span></a></li><li><a href="../../../en/examples/r-quiz/" hreflang="en" lang="en">English<span aria-hidden="true"></span></a></li><li><a href="../../../ja/examples/r-quiz/" hreflang="ja" lang="ja">日本語<span aria-hidden="true"></span></a></li><li><a href="../../../es/examples/r-quiz/" hreflang="es" lang="es">Español<span aria-hidden="true"></span></a></li><li><a href="../../../fr/examples/r-quiz/" hreflang="fr" lang="fr">Français<span aria-hidden="true"></span></a></li><li><a href="../../../de/examples/r-quiz/" hreflang="de" lang="de">Deutsch<span aria-hidden="true"></span></a></li><li><a href="../../../ru/examples/r-quiz/" hreflang="ru" lang="ru">Русский<span aria-hidden="true"></span></a></li><li><a href="../../../pt/examples/r-quiz/" hreflang="pt" lang="pt-BR">Português<span aria-hidden="true"></span></a></li><li><a href="../../../zh-hant/examples/r-quiz/" hreflang="zh-Hant" lang="zh-Hant">繁體中文<span aria-hidden="true"></span></a></li><li><a href="./" hreflang="ko" lang="ko" aria-current="true">한국어<span aria-hidden="true">✓</span></a></li></ul></details><!-- rlocale:end -->
+
+   <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">작업 공간 열기</a>
+  </div>
+ </div>
+</header>
+<main id="main" class="case-chat-page">
+ <div class="shell case-chat-shell">
+  <header class="case-chat-title">
+   <a class="case-back" href="../"><span aria-hidden="true">←</span> 모든 사례</a>
+   <h1 id="case-title">R 퀴즈: 벡터에서 값 고르기</h1>
+   <p>실제 실행 녹화가 아닌 예시 대화입니다.</p>
+  </header>
+  <section class="case-chat-window" aria-labelledby="case-title">
+   <div class="case-chat-bar"><img src="../../../assets/rcoder.svg" width="24" height="24" alt=""><strong>Rcoder Agent</strong></div>
+   <ol class="case-chat-thread">
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>나</strong></div>
+     <div class="case-chat-prompt"><p id="case-prompt">쉬운 R 퀴즈를 내 주세요. 정답은 아직 말하지 마세요.</p><button type="button" class="case-chat-copy" data-case-copy data-success="복사됨" data-failure="프롬프트를 선택해 복사하세요." title="프롬프트 복사" aria-label="프롬프트 복사" hidden><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"></rect><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path><path class="case-copy-check" d="m6 12 4 4 8-8"></path></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
+    </li>
+    <li class="case-chat-turn case-chat-agent" id="result">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>벡터 문제입니다. 아래 코드를 실행하기 전에 마지막 줄의 답이 무엇일지 생각해 보세요.</p>
+<pre><code>x &lt;- c(10, 20, 30)
+x[x &gt;= 20]</code></pre>
+<p>A. <code>FALSE TRUE TRUE</code><br>B. <code>20 30</code><br>C. <code>2 3</code></p>
+    </li>
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>나</strong></div>
+     <div class="case-chat-prompt"><p>A 같아요. 비교하면 TRUE나 FALSE가 나오지 않나요?</p><button type="button" class="case-chat-copy" data-case-copy data-success="복사됨" data-failure="프롬프트를 선택해 복사하세요." title="프롬프트 복사" aria-label="프롬프트 복사" hidden><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"></rect><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path><path class="case-copy-check" d="m6 12 4 4 8-8"></path></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
+    </li>
+    <li class="case-chat-turn case-chat-agent">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>비교 결과에 대해서는 맞습니다: <code>x &gt;= 20</code> 의 결과는 <code>FALSE TRUE TRUE</code>입니다. 하지만 바깥의 <code>x[...]</code> 는 이 논리값을 이용해 원래 벡터에서 값을 고릅니다. 따라서 정답은 <strong>B: 20과 30</strong>.</p>
+<pre><code>x &gt;= 20
+# [1] FALSE  TRUE  TRUE
+x[x &gt;= 20]
+# [1] 20 30</code></pre>
+<p>C처럼 값이 있는 위치를 얻으려면 다음 함수를 사용하세요: <code>which(x &gt;= 20)</code>. 반환값은 <code>2 3</code>.</p>
+    </li>
+   </ol>
+  </section>
+  <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">작업 공간 열기</a></div>
+  <nav class="case-related" aria-label="관련 사례"><strong>더 살펴보기</strong><a href="../learn-r/">R로 첫 평균 구하기 <span aria-hidden="true">↗</span></a></nav>
+ </div>
+</main>
+<footer class="site-footer">
+ <div class="shell footer-grid">
+  <a class="brand" href="../../"><img src="../../../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
+  <nav class="footer-links" aria-label="바닥글 메뉴"><a href="../../">홈</a><a href="../">사례</a><a href="../../about/">소개</a></nav>
+ </div>
+</footer>
+</body>
+</html>

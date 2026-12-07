@@ -4,7 +4,7 @@ from lxml import html, etree
 import re, json
 ROOT=Path(__file__).resolve().parents[2]
 DOCS=ROOT/'docs'
-LOCALES=['zh-CN','en','ja','es','fr','de','ru','pt']
+LOCALES=['zh-CN','en','ja','es','fr','de','ru','pt','zh-hant','ko']
 ATTRS={'alt','title','aria-label','placeholder','data-chart-alt','data-custom','data-detail','data-done','data-example','data-failure','data-hero-pause','data-hero-play','data-idle','data-labels','data-note','data-pause','data-play','data-prompt','data-running','data-sent','data-stop','data-success','data-title'}
 NO_TRANSLATE={'Rcoder','Rcoder Agent','GitHub','DeepSeek','OpenAI','Gemini','Claude','Qwen','Kimi','MiniMax','Zhipu','SiliconFlow','Ollama','R','CSV','SVG','HTML','DOCX','R CONSOLE','QUICK DEMO','AGENT','Q1','Q2','Q3','Q4','R script','mtcars.R'}
 def template_paths():

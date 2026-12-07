@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build the six additional static locales and the shared language navigation.
+"""Build the eight additional static locales and the shared language navigation.
 
 The Chinese and English pages are authored templates. Run with Python 3 and lxml.
-When English copy changes, update source.json and the six locale dictionaries first.
+When English copy changes, update source.json and the eight locale dictionaries first.
 """
 from pathlib import Path
 from html import escape
@@ -12,9 +12,10 @@ from lxml import html, etree
 from catalogue import DOCS, ROOT, LOCALES, build, template_paths, slots, parse, value, key, svg_templates, svg_slots
 
 ORIGIN='https://shalom-lab.github.io/rcoder-home/'
-LABELS={'zh-CN':'中文','en':'English','ja':'日本語','es':'Español','fr':'Français','de':'Deutsch','ru':'Русский','pt':'Português'}
-LANG_TAG={'zh-CN':'zh-CN','en':'en','ja':'ja','es':'es','fr':'fr','de':'de','ru':'ru','pt':'pt-BR'}
-OG={'zh-CN':'zh_CN','en':'en_US','ja':'ja_JP','es':'es_ES','fr':'fr_FR','de':'de_DE','ru':'ru_RU','pt':'pt_BR'}
+LABELS={'zh-CN':'简体中文','en':'English','ja':'日本語','es':'Español','fr':'Français','de':'Deutsch','ru':'Русский','pt':'Português','zh-hant':'繁體中文','ko':'한국어'}
+LANG_TAG={'zh-CN':'zh-CN','en':'en','ja':'ja','es':'es','fr':'fr','de':'de','ru':'ru','pt':'pt-BR','zh-hant':'zh-Hant','ko':'ko'}
+HREFLANG={**LANG_TAG,'pt':'pt'}
+OG={'zh-CN':'zh_CN','en':'en_US','ja':'ja_JP','es':'es_ES','fr':'fr_FR','de':'de_DE','ru':'ru_RU','pt':'pt_BR','zh-hant':'zh_TW','ko':'ko_KR'}
 FIELDS={'Language':'language','Close preview':'preview-close','The chart could not load.':'preview-chart-error','Empty file':'preview-empty','Opening…':'preview-opening','The preview could not open. Close it and try again.':'preview-error'}
 BASE=Path(__file__).parent
 MENU_START='<!-- rlocale:start -->'
@@ -60,14 +61,14 @@ def map_href(url, source,target, lang, localizable):
  if p.fragment:result+='#'+p.fragment
  return result
 def alternates(content_path):
- return '\n'.join(f'<link rel="alternate" hreflang="{lc}" href="{ORIGIN+prefix(lc)+route(content_path)}">' for lc in LOCALES)+f'\n<link rel="alternate" hreflang="x-default" href="{ORIGIN+route(content_path)}">\n'
+ return '\n'.join(f'<link rel="alternate" hreflang="{HREFLANG[lc]}" href="{ORIGIN+prefix(lc)+route(content_path)}">' for lc in LOCALES)+f'\n<link rel="alternate" hreflang="x-default" href="{ORIGIN+route(content_path)}">\n'
 def make_menu(path,content_path,lang,language):
  options=[]
  suffixes=JS_ROUTE_IDS.get(content_path,['main','result','downloads'])
  for x in LOCALES:
   addr=relto(path,prefix(x)+route(content_path) or './')
   now=' aria-current="true"' if x==lang else ''
-  options.append(f'<li><a href="{addr}" hreflang="{x}" lang="{LANG_TAG[x]}"{now}>{LABELS[x]}<span aria-hidden="true">{"✓" if x==lang else ""}</span></a></li>')
+  options.append(f'<li><a href="{addr}" hreflang="{HREFLANG[x]}" lang="{LANG_TAG[x]}"{now}>{LABELS[x]}<span aria-hidden="true">{"✓" if x==lang else ""}</span></a></li>')
  return MENU_START+f'<details class="locale-picker" data-locale-anchors="{" ".join(suffixes)}"><summary class="locale-link" aria-label="{esc(language)}: {LABELS[lang]}"><svg class="locale-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg><span lang="{LANG_TAG[lang]}">{LABELS[lang]}</span><span class="locale-chevron" aria-hidden="true"></span></summary><ul class="locale-options">{"".join(options)}</ul></details>'+MENU_END
 def apply_shared(s,lang,content_path,tr):
  p=prefix(lang)+content_path
@@ -88,6 +89,16 @@ def try_titles(t,lang,tr):
  if path_meta:
   for lc in LOCALES:
    if lc!=lang:etree.SubElement(data,'meta',property='og:locale:alternate',content=OG[lc])
+def add_traditional_footer(tree):
+ frame=tree.xpath('//footer/div[contains(concat(" ",normalize-space(@class)," ")," footer-frame ")]')[0]
+ grid=frame.xpath('./div[contains(concat(" ",normalize-space(@class)," ")," footer-grid ")]')[0]
+ community=html.fragment_fromstring("""<section class="footer-community" aria-labelledby="footer-community-heading">
+   <div><h2 id="footer-community-heading">關注 Rcoder</h2><p>用微信掃碼，取得產品更新和 R 實用教學。</p></div>
+   <figure class="footer-wechat"><img src="../assets/wechat-qr.svg" width="144" height="144" loading="lazy" alt="Rcoder 微信公眾號 QR Code"><figcaption>微信公眾號</figcaption></figure>
+ </section>""")
+ grid.set('class',grid.get('class')+' footer-grid--filing')
+ grid.append(html.fragment_fromstring('<p class="footer-filing"><a href="https://beian.miit.gov.cn/">豫ICP备2022018163号-9</a></p>'))
+ frame.insert(0,community)
 def generate(allowed):
  data,contexts=build()
  source={i:{'text':raw,'context':sorted(contexts[i])} for raw,i in data.items()}
@@ -140,6 +151,7 @@ def generate(allowed):
     if node.tag=='meta' and (node.get('property','') in {'og:url','og:image'} or node.get('name')=='twitter:image'):
      val=node.get('content')
      if val:node.set('content',map_href(val,sourcefile,target,lang,charts))
+   if lang=='zh-hant' and content=='index.html':add_traditional_footer(t)
    try_titles(t,lang,tr)
    page=html.tostring(t,encoding='unicode',method='html',doctype='<!doctype html>')+'\n'
    if sourcefile.startswith('en/'):
@@ -158,7 +170,7 @@ def generate(allowed):
  for r in routes:
   for lc in langs:
    sitemap+=['  <url>',f'    <loc>{ORIGIN+prefix(lc)+r}</loc>']
-   sitemap+=[f'    <xhtml:link rel="alternate" hreflang="{x}" href="{ORIGIN+prefix(x)+r}" />' for x in langs]
+   sitemap+=[f'    <xhtml:link rel="alternate" hreflang="{HREFLANG[x]}" href="{ORIGIN+prefix(x)+r}" />' for x in langs]
    sitemap += [f'    <xhtml:link rel="alternate" hreflang="x-default" href="{ORIGIN+r}" />','  </url>']
  write(DOCS/'sitemap.xml','\n'.join(sitemap+['</urlset>','']))
 def main():

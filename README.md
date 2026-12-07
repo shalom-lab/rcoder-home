@@ -6,7 +6,7 @@ Set **Settings → Pages → Build and deployment → Source** to **GitHub Actio
 
 ## Search and social sharing
 
-Both test pages have localized titles, descriptions, canonical and alternate URLs, and Open Graph/X cards. The preview artwork lives in `docs/assets/share-mtcars-zh.jpg` and `docs/assets/share-mtcars-en.jpg`. The test pages remain publicly readable but intentionally marked `noindex`.
+The preview pages have localized titles, descriptions, canonical and alternate URLs, and Open Graph/X cards. The preview artwork lives in `docs/assets/share-mtcars-zh.jpg` and `docs/assets/share-mtcars-en.jpg`. The test pages remain publicly readable but intentionally marked `noindex`.
 
 Before enabling search indexing on the final domain: confirm that both language routes and card images resolve over HTTPS, update canonical/hreflang/Open Graph/X image URLs and the sitemap together, then update the noindex check in the Pages workflow and the homepage validation script as part of the same release. Publish and reference the sitemap on the final origin, then verify both URLs in Search Console. Do not remove noindex from the test host.
 
@@ -14,18 +14,18 @@ Before enabling search indexing on the final domain: confirm that both language 
 
 `docs/` is the Chinese site and `docs/en/` is its English counterpart. Both have a home page, an `examples/` index with individually shareable case pages, and an `about/` page. Shared assets live under `docs/assets/`. Run `node scripts/validate-home.mjs` before pushing.
 
-The existing `webr-online` composer only accepts the old two-page layout; keep its pinned commit unchanged until the composer supports these new routes and assets. This repository's GitHub Pages workflow publishes the multi-page preview independently.
+GitHub Pages publishes a standalone preview from `main`. The `home-v*` tag workflow promotes a validated, pinned commit to `webr-online/develop` only; the production branch is not updated automatically.
 
-## Eight-language preview
+## Ten-language preview
 
 Chinese and English are the authored templates. Japanese, Spanish, French, German,
-Russian and Portuguese pages are generated from the English templates and the reviewed
+Russian, Brazilian Portuguese, Traditional Chinese and Korean pages are generated from the English templates and the reviewed
 JSON catalogues under `scripts/i18n/`. Language switching keeps the current page;
 all routes are standalone static HTML, including case discussions and report previews.
 English and Chinese remain available without a regeneration step.
 
 When updating shared English text, run `python scripts/i18n/catalogue.py` and review the
-catalogue diff, then update all six translation files to match the new catalogue.
+catalogue diff, then update all eight translation files to match the new catalogue.
 Build with Python 3 and `lxml`: `python scripts/i18n/build.py`. The generated pages
 are checked in so GitHub Pages does not need Python. Run
 `python scripts/i18n/build.py --check` and `node scripts/validate-home.mjs`

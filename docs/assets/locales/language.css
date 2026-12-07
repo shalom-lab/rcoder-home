@@ -3,8 +3,8 @@
 .locale-picker summary::-webkit-details-marker{display:none}
 .locale-picker .locale-chevron{width:.42rem;height:.42rem;border-bottom:1.5px solid currentColor;border-right:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);margin-inline-start:2px}
 .locale-picker[open] summary{background:#eef3ff;border-color:#aab9f5}
-.locale-picker .locale-options{position:absolute;top:calc(100% + 7px);right:0;display:grid;list-style:none;min-width:152px;max-height:min(60dvh,355px);overflow:auto;margin:0;padding:5px;border:1px solid #e0e8f7;border-radius:13px;background:#fff;box-shadow:0 14px 36px #213b7428}
+.locale-picker .locale-options{position:absolute;top:calc(100% + 7px);right:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;list-style:none;width:min(260px,calc(100vw - 28px));max-height:min(60dvh,355px);overflow:auto;margin:0;padding:5px;border:1px solid #e0e8f7;border-radius:13px;background:#fff;box-shadow:0 14px 36px #213b7428}
 .locale-picker .locale-options a{min-height:35px;display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding:4px 8px;color:#263c64;font-size:.9rem;line-height:1.2;border-radius:7px;white-space:nowrap}
 .locale-options a:hover,.locale-options a[aria-current=true]{background:#eef3ff;color:#2446ae}
 .locale-options a:focus-visible{outline-offset:-2px}
-@media(max-width:450px){.locale-picker .locale-icon{display:none}.locale-picker .locale-chevron{margin-inline-start:1px}.locale-picker summary{padding-inline:.48rem}.locale-picker .locale-options{min-width:144px}}
+@media(max-width:450px){.locale-picker .locale-icon{display:none}.locale-picker .locale-chevron{margin-inline-start:1px}.locale-picker summary{padding-inline:.48rem}.locale-picker .locale-options{width:min(235px,calc(100vw - 28px))}}

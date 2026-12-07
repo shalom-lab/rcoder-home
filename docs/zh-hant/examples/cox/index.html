@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant" data-build="release" data-preview-close="關閉預覽" data-preview-chart-error="無法載入圖表。" data-preview-empty="空白檔案" data-preview-opening="開啟中…" data-preview-error="無法開啟預覽，請關閉後再試一次。">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="用模擬的訂閱追蹤資料做 Cox 迴歸，比較調整後的風險比並檢查比例風險假設。">
+<title>訂閱流失的 Cox 迴歸 | Rcoder</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/zh-hant/examples/cox/">
+<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/cox/">
+<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/cox/">
+<link rel="alternate" hreflang="ja" href="https://shalom-lab.github.io/rcoder-home/ja/examples/cox/">
+<link rel="alternate" hreflang="es" href="https://shalom-lab.github.io/rcoder-home/es/examples/cox/">
+<link rel="alternate" hreflang="fr" href="https://shalom-lab.github.io/rcoder-home/fr/examples/cox/">
+<link rel="alternate" hreflang="de" href="https://shalom-lab.github.io/rcoder-home/de/examples/cox/">
+<link rel="alternate" hreflang="ru" href="https://shalom-lab.github.io/rcoder-home/ru/examples/cox/">
+<link rel="alternate" hreflang="pt" href="https://shalom-lab.github.io/rcoder-home/pt/examples/cox/">
+<link rel="alternate" hreflang="zh-Hant" href="https://shalom-lab.github.io/rcoder-home/zh-hant/examples/cox/">
+<link rel="alternate" hreflang="ko" href="https://shalom-lab.github.io/rcoder-home/ko/examples/cox/">
+<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/cox/">
+<link rel="icon" href="../../../assets/rcoder.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../../subpages.css">
+<link rel="stylesheet" href="../../../assets/case-pages.css?v=4">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rcoder">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/zh-hant/examples/cox/">
+<meta property="og:title" content="訂閱流失的 Cox 迴歸 | Rcoder">
+<meta property="og:description" content="用模擬的訂閱追蹤資料做 Cox 迴歸，比較調整後的風險比並檢查比例風險假設。">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
+<script src="../../../assets/case-chat.js?v=5" defer></script>
+<meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="ko_KR"><!-- rlocale-assets:start --><link rel="stylesheet" href="../../../assets/locales/language.css"><script src="../../../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
+</head>
+<body class="subpage case-page">
+<a class="skip" href="#main">跳至主要內容</a>
+<header class="site-header">
+ <div class="shell navbar">
+  <a class="brand" href="../../" aria-label="Rcoder 首頁"><img src="../../../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
+  <nav class="nav" aria-label="主導覽">
+   <a href="../../">首頁</a><a href="../" aria-current="location">案例</a><a href="../../about/">介紹</a>
+  </nav>
+  <div class="nav-actions">
+<!-- rlocale:start --><details class="locale-picker" data-locale-anchors="main result downloads"><summary class="locale-link" aria-label="語言: 繁體中文"><svg class="locale-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg><span lang="zh-Hant">繁體中文</span><span class="locale-chevron" aria-hidden="true"></span></summary><ul class="locale-options"><li><a href="../../../examples/cox/" hreflang="zh-CN" lang="zh-CN">简体中文<span aria-hidden="true"></span></a></li><li><a href="../../../en/examples/cox/" hreflang="en" lang="en">English<span aria-hidden="true"></span></a></li><li><a href="../../../ja/examples/cox/" hreflang="ja" lang="ja">日本語<span aria-hidden="true"></span></a></li><li><a href="../../../es/examples/cox/" hreflang="es" lang="es">Español<span aria-hidden="true"></span></a></li><li><a href="../../../fr/examples/cox/" hreflang="fr" lang="fr">Français<span aria-hidden="true"></span></a></li><li><a href="../../../de/examples/cox/" hreflang="de" lang="de">Deutsch<span aria-hidden="true"></span></a></li><li><a href="../../../ru/examples/cox/" hreflang="ru" lang="ru">Русский<span aria-hidden="true"></span></a></li><li><a href="../../../pt/examples/cox/" hreflang="pt" lang="pt-BR">Português<span aria-hidden="true"></span></a></li><li><a href="./" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文<span aria-hidden="true">✓</span></a></li><li><a href="../../../ko/examples/cox/" hreflang="ko" lang="ko">한국어<span aria-hidden="true"></span></a></li></ul></details><!-- rlocale:end -->
+
+   <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">開啟工作區</a>
+  </div>
+ </div>
+</header>
+<main id="main" class="case-chat-page">
+ <div class="shell case-chat-shell">
+  <header class="case-chat-title">
+   <a class="case-back" href="../"><span aria-hidden="true">←</span> 全部案例</a>
+   <h1 id="case-title">訂閱流失的 Cox 迴歸</h1>
+   <p>這是範例對話，不是實際執行的錄影。</p>
+  </header>
+  <section class="case-chat-window" aria-labelledby="case-title">
+   <div class="case-chat-bar"><img src="../../../assets/rcoder.svg" width="24" height="24" alt=""><strong>Rcoder Agent</strong></div>
+   <ol class="case-chat-thread">
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>你</strong></div>
+     <div class="case-chat-prompt"><p id="case-prompt">幫我用這份訂閱資料做一個 Cox 迴歸。</p><button type="button" class="case-chat-copy" data-case-copy data-success="已複製" data-failure="請選取提問文字後手動複製。" title="複製提問" aria-label="複製提問" hidden><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"></rect><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path><path class="case-copy-check" d="m6 12 4 4 8-8"></path></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
+
+    </li>
+    <li class="case-chat-turn case-chat-agent" id="result">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>180 個模擬訂閱帳號中，有 117 個取消訂閱。我以註冊後的觀察天數作為追蹤時間，取消訂閱為事件。觀察結束時仍未取消的帳號，則視為右設限。</p>
+     <p>調整此前使用次數後，引導式入門組相對自助組的 <strong>HR 為 0.56（95% CI：0.39–0.81）</strong> 。它比較的是同一時刻仍在訂閱的帳號取消訂閱的瞬時風險，不是說總取消人數少了 44%。</p>
+     <p>解讀前，建議用 <code>cox.zph()</code> 檢查比例風險假設，再看 Schoenfeld 殘差圖有無隨時間變化的趨勢。檢驗不顯著，也不能證明假設一定成立。</p>
+     <figure class="case-chat-plot"><img src="../../../assets/case-cox-zh-hant.svg" alt="森林圖：引導式入門 0.56（0.39–0.81）；先前每多使用一次 0.87（0.82–0.92）。" width="600" height="340"></figure>
+     <div id="downloads" class="case-chat-deliverables">
+      <h2>交付檔案</h2>
+      <ul class="case-file-list">
+       <li><a class="case-file" href="../../../assets/case-cox-analysis.R" data-file-preview="r"><span class="case-file-kind" aria-hidden="true">R</span><span class="case-file-name">case-cox-analysis.R</span><span class="case-file-action">預覽 <span aria-hidden="true">↗</span></span></a></li>
+       <li><a class="case-file" href="../../../assets/case-cox-input.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-cox-input.csv</span><span class="case-file-action">預覽 <span aria-hidden="true">↗</span></span></a></li>
+       <li><a class="case-file" href="../../../assets/case-cox-results.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-cox-results.csv</span><span class="case-file-action">預覽 <span aria-hidden="true">↗</span></span></a></li>
+       <li><a class="case-file" href="../../../assets/case-cox-zh-hant.svg" data-file-preview="svg"><span class="case-file-kind" aria-hidden="true">SVG</span><span class="case-file-name">case-cox-en.svg</span><span class="case-file-action">預覽 <span aria-hidden="true">↗</span></span></a></li>
+      </ul>
+      <p><a class="text-link" href="https://stat.ethz.ch/R-manual/R-devel/library/survival/help/cox.zph.html">R survival 的診斷說明</a></p>
+     </div>
+    </li>
+   </ol>
+  </section>
+  <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">開啟工作區</a></div>
+  <nav class="case-related" aria-label="相關案例"><strong>繼續看案例</strong><a href="../report/">季度銷售分析 <span aria-hidden="true">↗</span></a><a href="../iris/">鳶尾花的花瓣形態 <span aria-hidden="true">↗</span></a></nav>
+ </div>
+</main>
+<footer class="site-footer">
+ <div class="shell footer-grid">
+  <a class="brand" href="../../"><img src="../../../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
+  <nav class="footer-links" aria-label="頁尾導覽"><a href="../../">首頁</a><a href="../">案例</a><a href="../../about/">介紹</a></nav>
+ </div>
+</footer>
+</body>
+</html>

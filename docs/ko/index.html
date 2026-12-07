@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="ko" data-build="release" data-preview-close="미리 보기 닫기" data-preview-chart-error="차트를 불러오지 못했습니다." data-preview-empty="빈 파일" data-preview-opening="여는 중…" data-preview-error="미리 보기를 열지 못했습니다. 닫은 후 다시 시도해 주세요.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Rcoder는 R로 데이터를 분석하는 AI 에이전트입니다. 하고 싶은 일을 일상적인 말로 설명하면 차트, 보고서, 코드를 만들고, 직접 검토하고 수정해 다시 실행할 수 있습니다.">
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/ko/">
+<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/">
+<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/">
+<link rel="alternate" hreflang="ja" href="https://shalom-lab.github.io/rcoder-home/ja/">
+<link rel="alternate" hreflang="es" href="https://shalom-lab.github.io/rcoder-home/es/">
+<link rel="alternate" hreflang="fr" href="https://shalom-lab.github.io/rcoder-home/fr/">
+<link rel="alternate" hreflang="de" href="https://shalom-lab.github.io/rcoder-home/de/">
+<link rel="alternate" hreflang="ru" href="https://shalom-lab.github.io/rcoder-home/ru/">
+<link rel="alternate" hreflang="pt" href="https://shalom-lab.github.io/rcoder-home/pt/">
+<link rel="alternate" hreflang="zh-Hant" href="https://shalom-lab.github.io/rcoder-home/zh-hant/">
+<link rel="alternate" hreflang="ko" href="https://shalom-lab.github.io/rcoder-home/ko/">
+<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/">
+<meta name="color-scheme" content="light">
+<title>Rcoder | R로 실행하는 AI 데이터 분석 에이전트</title>
+<link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css?v=home-4">
+<script src="../app.js?v=home-4" defer></script>
+<script src="../composer.js?v=5" defer></script>
+<script src="../hero-typing.js?v=2" defer></script>
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="../models.css?v=3">
+<script src="../models.js?v=2" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rcoder">
+<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/ko/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="Rcoder | 한 문장으로 시작하는 데이터 분석">
+<meta property="og:description" content="Rcoder는 R로 데이터를 분석하는 AI 에이전트입니다. 하고 싶은 일을 일상적인 말로 설명하면 차트, 보고서, 코드를 만들고, 직접 검토하고 수정해 다시 실행할 수 있습니다.">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rcoder: 한 문장으로 시작하는 데이터 분석. 산점도는 mtcars의 자동차 32대의 무게와 연비를 보여 줍니다.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rcoder | 한 문장으로 시작하는 데이터 분석">
+<meta name="twitter:description" content="Rcoder는 R로 데이터를 분석하는 AI 에이전트입니다. 하고 싶은 일을 일상적인 말로 설명하면 차트, 보고서, 코드를 만들고, 직접 검토하고 수정해 다시 실행할 수 있습니다.">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
+<meta name="twitter:image:alt" content="Rcoder: 한 문장으로 시작하는 데이터 분석. 산점도는 mtcars의 자동차 32대의 무게와 연비를 보여 줍니다.">
+<link rel="stylesheet" href="../subpages.css?v=1">
+<meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="zh_TW"><!-- rlocale-assets:start --><link rel="stylesheet" href="../assets/locales/language.css"><script src="../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<header class="site-header" id="top">
+  <div class="shell navbar">
+    <a class="brand" href="#top" aria-label="Rcoder 홈"><img src="../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
+    <nav class="nav" aria-label="주 메뉴"><a href="./" aria-current="page">홈</a><a href="examples/">사례</a><a href="about/">소개</a></nav>
+    <div class="nav-actions">
+<!-- rlocale:start --><details class="locale-picker" data-locale-anchors="top main workflow demo faq agent-preview capabilities models footer"><summary class="locale-link" aria-label="언어: 한국어"><svg class="locale-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg><span lang="ko">한국어</span><span class="locale-chevron" aria-hidden="true"></span></summary><ul class="locale-options"><li><a href="../" hreflang="zh-CN" lang="zh-CN">简体中文<span aria-hidden="true"></span></a></li><li><a href="../en/" hreflang="en" lang="en">English<span aria-hidden="true"></span></a></li><li><a href="../ja/" hreflang="ja" lang="ja">日本語<span aria-hidden="true"></span></a></li><li><a href="../es/" hreflang="es" lang="es">Español<span aria-hidden="true"></span></a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français<span aria-hidden="true"></span></a></li><li><a href="../de/" hreflang="de" lang="de">Deutsch<span aria-hidden="true"></span></a></li><li><a href="../ru/" hreflang="ru" lang="ru">Русский<span aria-hidden="true"></span></a></li><li><a href="../pt/" hreflang="pt" lang="pt-BR">Português<span aria-hidden="true"></span></a></li><li><a href="../zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文<span aria-hidden="true"></span></a></li><li><a href="./" hreflang="ko" lang="ko" aria-current="true">한국어<span aria-hidden="true">✓</span></a></li></ul></details><!-- rlocale:end -->
+
+    <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">작업 공간 열기</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero hero-live" aria-labelledby="hero-heading">
+    <div class="shell">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eye-line"></span> 데이터 분석 AI 에이전트</p>
+          <h1 id="hero-heading" class="hero-title" aria-label="한 문장으로 시작하는 데이터 분석.">
+            <span class="hero-title-visible" aria-hidden="true"><span class="hero-title-part" data-hero-part>질문 한 문장. </span><span class="hero-title-part hero-title-accent" data-hero-part>실제 데이터 분석.</span><span class="hero-title-part" data-hero-part></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="0"><span class="hero-title-part">질문 한 문장. </span><span class="hero-title-part hero-title-accent">실제 데이터 분석.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="1"><span class="hero-title-part">질문 한 문장. </span><span class="hero-title-part hero-title-accent">데이터에서 찾는 새로운 발견.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="2"><span class="hero-title-part">질문 한 문장. </span><span class="hero-title-part hero-title-accent">그다음은 Rcoder가 돕습니다.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="3"><span class="hero-title-part">질문 한 문장. </span><span class="hero-title-part hero-title-accent">데이터 탐색을 시작하세요.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="4"><span class="hero-title-part">질문 한 문장. </span><span class="hero-title-part hero-title-accent">강력한 데이터 분석.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="5"><span class="hero-title-part">질문 한 문장이면</span><span class="hero-title-part hero-title-accent"> 시작할 수 있어요.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="6"><span class="hero-title-part">분석은 </span><span class="hero-title-part hero-title-accent">대화에서 시작됩니다.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="7"><span class="hero-title-part">궁금한 것을 물어보세요. </span><span class="hero-title-part hero-title-accent">Rcoder가 분석을 실행합니다.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="8"><span class="hero-title-part">생각하고, </span><span class="hero-title-part hero-title-accent">질문하고, </span><span class="hero-title-part">분석하세요.</span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="9"><span class="hero-title-part">아이디어를 코드로. </span><span class="hero-title-part hero-title-accent">결과에서 인사이트를.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="10"><span class="hero-title-part">데이터 분석을 </span><span class="hero-title-part hero-title-accent">다시 생각하다.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="11"><span class="hero-title-part">데이터를 다루는 </span><span class="hero-title-part hero-title-accent">새로운 방법.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="12"><span class="hero-title-part">코드는 줄이고, </span><span class="hero-title-part hero-title-accent">발견은 늘리고.</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="13"><span class="hero-title-part">떠오른 생각을 </span><span class="hero-title-part hero-title-accent">바로 분석으로.</span><span class="hero-title-part"></span></span>
+          </h1>
+          <p class="hero-description">분석하고 싶은 것을 Rcoder 에이전트에 알려 주세요. 차트와 분석 보고서가 만들어지고, R 코드도 직접 보고 수정할 수 있습니다.</p>
+          <div class="actions">
+            <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">작업 공간 열기</a>
+            <a class="button button-quiet" href="#agent-preview">데모 보기</a>
+          </div>
+          <button hidden type="button" class="hero-rotation" aria-label="제목 자동 전환" aria-pressed="false" data-hero-pause="제목 자동 전환 멈추기" data-hero-play="제목 자동 전환 재생"><span class="hero-rotation-icon" aria-hidden="true"></span><span data-hero-control>제목 자동 전환 멈추기</span></button>
+        </div>
+        <section id="agent-preview" class="agent-preview" tabindex="-1" aria-labelledby="agent-preview-title">
+          <div class="agent-top">
+            <h2 id="agent-preview-title"><img src="../assets/rcoder.svg" alt="" width="25" height="25"> Rcoder Agent</h2>
+            <span class="agent-demo">인터랙티브 데모</span>
+          </div>
+          <form class="agent-form" aria-describedby="agent-privacy">
+            <label for="agent-input" class="sr-only">분석 프롬프트</label>
+            <div class="agent-box">
+              <textarea id="agent-input" rows="2" maxlength="400" placeholder="분석하고 싶은 일을 입력하세요…">mtcars에서 변속기 유형별 연비를 비교해 주세요. 두 그룹을 그래프로 그리고 갤런당 평균 주행 거리를 계산해 주세요.</textarea>
+              <div class="agent-box-tools">
+                <span class="agent-input-hint">별도 설정 불필요</span>
+                <button type="submit" class="agent-send" disabled>
+                  <span data-example="예시 결과 보기" data-custom="실행 방법 보기">예시 결과 보기</span> <svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"></path></svg>
+                </button>
+              </div>
+            </div>
+            <div class="agent-select">
+              <div class="agent-chips" role="group" aria-label="데모 주제 선택">
+                <button type="button" data-scene="0" aria-pressed="true">변속기 유형별 연비</button>
+                <button type="button" data-scene="1" aria-pressed="false">CSV 분석</button>
+                <button type="button" data-scene="2" aria-pressed="false">통계 검정</button>
+                <button type="button" data-scene="3" aria-pressed="false">데이터 품질 점검</button>
+              </div>
+              <button type="button" class="agent-cycle" aria-pressed="false" aria-label="프롬프트 자동 전환" data-pause="자동 전환 멈추기" data-play="자동 전환 재생">자동 전환 멈추기</button>
+            </div>
+            <div class="agent-meta"><p id="agent-privacy">미리 준비한 결과를 보여 줍니다. R 코드를 실행하거나 프롬프트를 전송하지 않습니다.</p><p class="agent-live" role="status"></p></div>
+          </form>
+          <noscript><p class="agent-noscript">JavaScript를 켜서 데모를 보거나 Rcoder 작업 공간을 열어 시작하세요.</p></noscript>
+          <div class="agent-result" hidden>
+            <div class="agent-result-head"><strong>Rcoder 에이전트 · 예시 결과</strong><span class="agent-result-state"></span></div>
+            <p class="agent-sent"></p>
+            <div class="agent-artifacts" hidden>
+              <div class="agent-code"><div><span aria-hidden="true">R</span><code class="agent-filename"></code></div><pre tabindex="0" aria-label="예시 R 코드"><code class="agent-code-content"></code></pre></div>
+              <div class="agent-output"><h3></h3><div class="agent-graphic"></div><p></p><a class="agent-chart-link" href="../assets/mtcars-transmission-ko.svg" target="_blank" rel="noopener" hidden>차트 크게 보기</a><a class="agent-chart-link agent-csv-link" href="../assets/my-sales.csv" download hidden>예시 CSV 내려받기</a></div>
+            </div>
+            <a class="agent-next" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer" hidden>Rcoder에서 작업 실행</a>
+          </div>
+          <template id="agent-scenes">
+            <div data-title="변속기 유형별 연비" data-prompt="mtcars에서 변속기 유형별 연비를 비교해 주세요. 두 그룹을 그래프로 그리고 갤런당 평균 주행 거리를 계산해 주세요." data-note="변속기 유형별 연비" data-detail="평균 연비: 자동 변속기 17.15 mpg(19대), 수동 변속기 24.39 mpg(13대)." data-labels=""></div>
+            <div data-title="CSV 분석" data-prompt="my-sales.csv에서 지역별 매출을 요약하고 합계를 차트로 그린 다음 요약 CSV로 내보내 주세요." data-note="지역별 매출 합계" data-detail="기록된 매출 합계는 450입니다. 서부가 동부보다 50 높습니다." data-labels="동부|서부"></div>
+            <div data-title="통계 검정" data-prompt="PlantGrowth의 세 그룹의 평균 건조 중량을 일원분산분석과 상자 그림으로 비교해 주세요." data-note="PlantGrowth · 세 그룹" data-detail="일원분산분석: F(2, 27) = 4.85, p = 0.0159. 상자 그림은 각 그룹의 분포를 보여 줍니다." data-labels="대조군|처리군 1|처리군 2"></div>
+            <div data-title="데이터 품질 점검" data-prompt="my-sales.csv에서 금액이 빠졌거나 주문이 중복된 행을 찾아 행 번호를 알려 주세요." data-note="매출 파일 점검" data-detail="문제가 있는 행만 표시했습니다. 원본 파일은 변경하지 않았습니다." data-labels="금액 누락|중복 주문"></div>
+            <div data-idle="" data-running="코드와 실행 단계 표시 중…" data-done="예시 결과 펼침" data-custom="입력하신 프롬프트입니다. 데모에서는 직접 입력한 프롬프트를 실행하지 않습니다. Rcoder 작업 공간에서 실행하세요." data-sent="보낸 내용:" data-chart-alt="자동차 32대의 연비를 변속기 유형별로 보여 주는 점 그림입니다. 그룹별 평균에 표시를 넣었습니다."></div>
+          </template>
+        </section>
+
+      </div>
+      <section class="capabilities" id="capabilities" aria-labelledby="capabilities-heading">
+        <h2 id="capabilities-heading">Rcoder는 어떤 일을 도와주나요?</h2>
+        <ul class="capability-grid" role="list">
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h5a4 4 0 0 1 4 4v11a4 4 0 0 0-4-4H3zm18 0h-5a4 4 0 0 0-4 4v11a4 4 0 0 1 4-4h5z"></path></svg></span><div><h3>나만의 R 튜터</h3><p>내 속도에 맞춰 배우세요. 맞춤형 설명과 실습, 즉각적인 피드백을 받을 수 있습니다.</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18M7 15l4-5 4 2 5-6"></path><circle cx="11" cy="10" r="1"></circle><circle cx="20" cy="6" r="1"></circle></svg></span><div><h3>보기 좋은 데이터 시각화</h3><p>ggplot2로 데이터를 출판에 쓸 수 있는 완성도 높은 차트로 만드세요.</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2"></rect><path d="M7 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2M7 13l3-3 3 2"></path></svg></span><div><h3>참고 차트 스타일 재현</h3><p>참고 이미지를 바탕으로 복잡한 시각화도 R에서 재현해 보세요.</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M3 14h18M9 9v11M15 9v11"></path></svg></span><div><h3>일상적인 말로 데이터 분석</h3><p>무엇이 알고 싶은지 설명하세요. Rcoder가 코드를 작성하고 분석을 실행합니다.</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"></path></svg></span><div><h3>전문적인 분석 보고서 작성</h3><p>분석 결과와 그림, 해석을 편집 가능한 Word 문서에 정리하세요.</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18m-1 0v12H4V4m8 12v5m-3 0h6M8 12l3-3 2 2 3-3"></path></svg></span><div><h3>분석 결과를 발표 자료로</h3><p>분석 결과를 편집 가능한 PowerPoint 슬라이드로 정리하세요.</p></div></li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <section class="section home-case-section" id="demo" aria-labelledby="demo-heading">
+    <div class="shell">
+      <div class="section-heading">
+        <div><p class="sub-kicker">추천 사례</p><h2 id="demo-heading">질문에서 결과까지</h2></div>
+        <p>차트를 보고 R 코드를 살펴보고 데이터도 가져가세요. 내 작업과 가장 비슷한 사례로 시작해 보세요.</p>
+      </div>
+      <div class="sub-grid" id="workflow">
+        <a class="sub-card case-tile" href="examples/report/"><span class="case-kind">CSV 분석</span><h3>CSV 점검부터 매출 요약 보고서까지</h3><p>예제 CSV를 점검하고 추이를 분석한 뒤 결과를 보고서로 정리합니다.</p><span class="case-arrow" aria-hidden="true">사례 보기 →</span></a>
+        <a class="sub-card case-tile" href="examples/mtcars/"><span class="case-kind">데이터 탐색</span><h3>수동과 자동, 어느 쪽의 연비가 더 좋을까요?</h3><p>mtcars에서 자동차 무게, 연비, 변속기 유형의 관계를 살펴보세요.</p><span class="case-arrow" aria-hidden="true">사례 보기 →</span></a>
+        <a class="sub-card case-tile" href="examples/iris/"><span class="case-kind">데이터 시각화</span><h3>ggplot2로 iris 탐색하기</h3><p>종마다 색을 다르게 표시하고 꽃잎 길이와 너비의 차이를 살펴보세요.</p><span class="case-arrow" aria-hidden="true">사례 보기 →</span></a>
+      </div>
+      <div class="sub-actions"><a class="button button-quiet" href="examples/">모든 사례 <span aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+
+  <section class="models-band" id="models" aria-labelledby="models-heading">
+    <div class="shell">
+      <div class="models-panel">
+        <div class="models-intro">
+          <div>
+            <h2 id="models-heading">내 작업에 맞는 AI 모델을 선택하세요.</h2>
+            <p>호환 API를 지원합니다. 요금과 사용 제한은 제공업체마다 다릅니다.</p>
+          </div>
+          <button type="button" class="models-toggle" aria-controls="models-list" data-play="슬라이드 재생" data-stop="멈추고 모두 보기" hidden>멈추고 모두 보기</button>
+        </div>
+        <div class="models-viewport">
+          <div class="models-track">
+            <ul class="models-list" id="models-list" role="list">
+          <li class="model-tile"><img src="../assets/models/deepseek.svg" width="32" height="32" alt=""> <span>DeepSeek</span></li>
+          <li class="model-tile"><img src="../assets/models/openai.svg" width="32" height="32" alt=""> <span>OpenAI</span></li>
+          <li class="model-tile"><img src="../assets/models/gemini.svg" width="32" height="32" alt=""> <span>Gemini</span></li>
+          <li class="model-tile"><img src="../assets/models/claude.svg" width="32" height="32" alt=""> <span>Claude</span></li>
+          <li class="model-tile"><img src="../assets/models/qwen.svg" width="32" height="32" alt=""> <span>Qwen</span></li>
+          <li class="model-tile"><img src="../assets/models/kimi.svg" width="32" height="32" alt=""> <span>Kimi</span></li>
+          <li class="model-tile"><img src="../assets/models/minimax.svg" width="32" height="32" alt=""> <span>MiniMax</span></li>
+          <li class="model-tile"><img src="../assets/models/zhipu.svg" width="32" height="32" alt=""> <span>Zhipu AI</span></li>
+          <li class="model-tile"><img src="../assets/models/siliconflow.svg" width="32" height="32" alt=""> <span>SiliconFlow</span></li>
+          <li class="model-tile"><img src="../assets/models/ollama.svg" width="32" height="32" alt=""> <span>Ollama</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq section" id="faq" aria-labelledby="faq-heading">
+    <div class="shell faq-grid">
+      <div><h2 id="faq-heading">자주 묻는 질문</h2></div>
+      <div class="faq-list">
+        <details open><summary>Rcoder란 무엇인가요? API 키가 필요한가요?</summary><p>Rcoder는 R로 데이터를 분석하는 AI 에이전트입니다. R을 직접 실행할 수 있는 작업 공간도 제공합니다. 인터랙티브 데모와 R 콘솔은 API 키 없이 사용할 수 있습니다. AI 에이전트로 내 데이터를 분석하려면 모델 제공업체의 API 키를 설정하세요.</p></details>
+        <details><summary>내 API 키는 어디에 저장되나요?</summary><p>Rcoder는 직접 발급받은 API 키를 사용하는 방식(BYOK)을 지원합니다. 키는 현재 브라우저에 저장되며, 설정한 모델 서비스에 요청할 때 인증에 사용됩니다. 필요한 권한만 부여한 별도 키를 사용하는 것이 좋습니다. 제공업체에서 지원한다면 만료 기간을 짧게 설정하고, 더 이상 쓰지 않는 키는 폐기하세요.</p></details>
+        <details><summary>Rcoder로 R을 배울 수 있나요?</summary><p>네. 이미 알고 있는 내용과 배우고 싶은 것을 알려 주세요. 실력에 맞는 연습 문제를 제안하고, 관심 있는 데이터로 첫 차트를 만드는 과정을 안내하고, 오류 해결도 도와줍니다.</p></details>
+        <details><summary>R을 몰라도 내 데이터를 분석할 수 있나요?</summary><p>네. CSV를 가져와 “월별 매출을 요약하고 추이 그래프를 그려 줘”처럼 자연스럽게 요청하세요. Rcoder 에이전트가 R 코드를 작성하고 실행해 차트를 만들 수 있습니다. 결과를 원본 데이터와 대조해 보세요.</p></details>
+        <details><summary>결과를 믿을 수 있는지 어떻게 확인하나요?</summary><p>에이전트가 분석을 실행하면 R에서 수치를 계산하고 차트를 만듭니다. 코드와 출력을 검토하고 수정한 뒤 다시 실행할 수 있습니다. 다만 AI가 열을 잘못 읽거나, 맞지 않는 분석 방법을 고르거나, 결과를 잘못 해석할 수 있습니다. 중요한 결론은 다시 확인하세요.</p></details>
+        <details><summary>DeepSeek를 지원하나요?</summary><p>네. DeepSeek뿐 아니라 OpenAI, Claude, Gemini 등도 지원합니다. 에이전트를 사용하려면 모델 제공업체를 설정하세요. R을 직접 실행하는 데는 모델 API 키가 필요 없습니다.</p></details>
+        <details><summary>RStudio와 함께 쓸 수 있나요?</summary><p>네. RStudio에서 사용하던 R 스크립트와 데이터를 Rcoder에서 가져올 수 있습니다. 반대로 Rcoder 프로젝트를 ZIP으로 내보내 압축을 푼 다음 <code>.Rproj</code> 파일을 RStudio에서 열 수도 있습니다. 새 환경에서는 일부 R 패키지를 설치해야 할 수 있습니다.</p></details>
+        <details><summary>프로젝트는 어디에 저장되나요? 브라우저를 바꿔도 되나요?</summary><p>프로젝트 파일은 기본적으로 현재 브라우저에 저장됩니다. 브라우저, 기기 또는 도메인을 바꾸기 전에 ZIP으로 내보내고 새 환경에서 열 수 있는지 확인하세요. ZIP에는 프로젝트 파일이 들어가며 작업 공간의 모든 상태가 저장되는 것은 아닙니다.</p></details>
+        <details><summary>에이전트를 사용할 때 내 데이터는 어디로 가나요?</summary><p>에이전트 요청은 설정한 모델 제공업체에 전송됩니다. 요청에는 프롬프트와 첨부 파일이나 요청에 포함된 프로젝트 내용이 담길 수 있습니다. 민감한 데이터를 사용하기 전에 제공업체의 정책과 해당 데이터의 처리 요건을 확인하세요.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" aria-labelledby="closing-heading">
+    <div class="shell"><div class="closing-card">
+      <div><h2 id="closing-heading">다음 데이터 분석 프로젝트를 Rcoder로 시작하세요.</h2></div>
+      <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">작업 공간 열기</a>
+    </div></div>
+  </section>
+</main>
+<footer class="site-footer" id="footer">
+  <div class="shell footer-frame">
+    <div class="shell footer-grid">
+      <a class="brand" href="#top"><img src="../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
+      <nav class="footer-links" aria-label="바닥글"><a href="examples/">사례</a><a href="about/">소개</a><a href="#models">AI 모델</a><a href="https://www.youtube.com/watch?v=4WHwohzvpBI">YouTube 데모</a></nav>
+
+    </div>
+  </div>
+</footer>
+</body>
+</html>

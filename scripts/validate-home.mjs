@@ -120,8 +120,9 @@ for (const path of ['', 'en/']) {
 }
 console.log(`Verified ${paths.length} bilingual static pages: routes, assets, metadata, demo controls and homepage order.`);
 
-const locales = ['zh-CN','en','ja','es','fr','de','ru','pt'];
-const language = loc => loc === 'pt' ? 'pt-BR' : loc;
+const locales = ['zh-CN','en','ja','es','fr','de','ru','pt','zh-hant','ko'];
+const language = loc => ({pt:'pt-BR','zh-hant':'zh-Hant'})[loc] ?? loc;
+const hrefLang = loc => loc === 'pt' ? 'pt' : language(loc);
 for (const route of ['', 'about/', 'examples/', ...slugs.map(slug => `examples/${slug}/`)]) {
   for (const loc of locales) {
     const at = (loc === 'zh-CN' ? '' : loc + '/') + route;
@@ -135,7 +136,7 @@ for (const route of ['', 'about/', 'examples/', ...slugs.map(slug => `examples/$
     assert.ok(menu, at);
     assert.equal([...menu.matchAll(/aria-current="true"/g)].length, 1, at);
     assert.deepEqual([...menu.matchAll(/href="([^"]+)" hreflang="([^"]+)"/g)].map(([, href, code]) => [new URL(href, url).href,code]),
-      locales.map(l => [new URL((l === 'zh-CN' ? '' : l + '/') + route, origin).href,l]), at);
+      locales.map(l => [new URL((l === 'zh-CN' ? '' : l + '/') + route, origin).href,hrefLang(l)]), at);
     for (const [, rel] of raw.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
       if (/^(?:https?:|mailto:|data:|tel:|#)/.test(rel)) continue;
       const target = new URL(rel.replaceAll('&amp;','&'), url);
@@ -145,4 +146,4 @@ for (const route of ['', 'about/', 'examples/', ...slugs.map(slug => `examples/$
     }
   }
 }
-console.log('Verified 88 landing pages across eight languages, with equivalent-page switching and valid local assets.');
+console.log(`Verified ${locales.length * (3 + slugs.length)} landing pages across ${locales.length} languages, with equivalent-page switching and valid local assets.`);
