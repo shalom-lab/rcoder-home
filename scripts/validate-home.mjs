@@ -147,3 +147,5 @@ for (const route of ['', 'about/', 'examples/', ...slugs.map(slug => `examples/$
   }
 }
 console.log(`Verified ${locales.length * (3 + slugs.length)} landing pages across ${locales.length} languages, with equivalent-page switching and valid local assets.`);
+
+await import('./validate-language.mjs');
