@@ -45,7 +45,7 @@ for (const [region, total] of [['East', 200], ['West', 250]]) {
   assert.equal(salesRows.filter(row => row[1] === region).reduce((n, row) => n + Number(row[2]), 0), total);
 }
 const paths = ['', 'en/', 'about/', 'en/about/', 'examples/', 'en/examples/',
-  ...['mtcars', 'sales', 'iris'].flatMap(slug => [`examples/${slug}/`, `en/examples/${slug}/`])];
+  ...['mtcars', 'sales', 'iris', 'report'].flatMap(slug => [`examples/${slug}/`, `en/examples/${slug}/`])];
 const origin = 'https://shalom-lab.github.io/rcoder-home/';
 const content = new Map(paths.map(path => [path, readFileSync(resolve('docs', path, 'index.html'), 'utf8')]));
 const byRoute = url => content.get(url.pathname.slice(new URL(origin).pathname.length));
@@ -69,9 +69,16 @@ for (const [path, html] of content) {
   if (/examples\/[^/]+\/$/.test(path)) {
     const conversation = html.match(/<ol class="case-chat-thread">([\s\S]*?)<\/ol>/)?.[1];
     assert.ok(conversation, path);
-    assert.match(conversation, /case-chat-user[\s\S]*?id="case-prompt"[\s\S]*?case-chat-agent[\s\S]*?case-chat-plot[\s\S]*?id="downloads"/);
-    assert.match(html, /示例对话，非实时运行记录|illustrative, not a recording of a live run/, path);
-    assert.ok([...conversation.matchAll(/\bdownload(?:\s|>)/g)].length >= 3, path);
+    assert.match(conversation, /case-chat-user[\s\S]*?case-chat-prompt[\s\S]*?case-chat-agent[\s\S]*?case-file-list/);
+    assert.match(html, /示例对话|Example conversation/i, path);
+    assert.doesNotMatch(conversation, /\sdownload(?:\s|>|=)/, path);
+    const files = [...conversation.matchAll(/data-file-preview="(r|csv|svg|html)"/g)].map(m => m[1]);
+    if (path.endsWith('/report/')) {
+      assert.ok([...conversation.matchAll(/case-chat-user/g)].length >= 3, path);
+      assert.ok(files.includes('html'), path);
+    } else {
+      assert.ok(files.length >= 3 && files.includes('svg') && files.includes('r'), path);
+    }
   }
   for (const [, rel] of html.matchAll(/\b(?:href|src)="([^"]+)"/g)) {
     if (/^(?:https?:|mailto:|data:|tel:)/.test(rel)) continue;
@@ -82,6 +89,9 @@ for (const [path, html] of content) {
     assert.ok(statSync(local).size > 0, path + ': ' + rel);
     if (target.hash && byRoute(target)) assert.ok(idsOf(byRoute(target)).has(decodeURIComponent(target.hash.slice(1))), path + ': ' + rel);
   }
+}
+for (const path of ['examples/', 'en/examples/']) {
+  assert.ok(content.get(path).includes('href="report/"'), path);
 }
 for (const path of ['', 'en/']) {
   const html = content.get(path);

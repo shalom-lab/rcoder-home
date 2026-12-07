@@ -72,4 +72,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/iris/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/iris/" />
   </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/examples/report/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/report/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/report/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/report/" />
+  </url>
+  <url>
+    <loc>https://shalom-lab.github.io/rcoder-home/en/examples/report/</loc>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/report/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/report/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/report/" />
+  </url>
 </urlset>
