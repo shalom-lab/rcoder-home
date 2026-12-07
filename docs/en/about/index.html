@@ -13,7 +13,7 @@
   <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/about/">
   <link rel="icon" href="../../assets/rcoder.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../styles.css">
-  <link rel="stylesheet" href="../../subpages.css">
+  <link rel="stylesheet" href="../../subpages.css?v=2">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rcoder">
   <meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/en/about/">
@@ -44,13 +44,17 @@
           <p>Rcoder is an AI agent for data analysis with R. Tell it what you want to find out, and it writes the code, runs the analysis, and creates charts or reports. The code and results stay in your project so you can check, edit, and rerun them.</p>
           <div class="sub-actions"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a><a class="button button-quiet" href="../examples/">Browse examples</a></div>
         </div>
-        <figure class="sub-figure sub-card">
-          <figcaption>What does an analysis leave behind?</figcaption>
-          <ol class="about-flow">
-              <li><strong>Ask a question</strong><p>How did sales change from month to month?</p></li>
-              <li><strong>Run the R script</strong><p>Import the CSV, group by month, and plot the trend.</p></li>
-              <li><strong>Take the results with you</strong><p>R script, summary table, chart, and editable documents.</p></li>
-          </ol>
+        <figure class="about-agent-stage">
+          <div class="about-agent-header"><img src="../../assets/rcoder.svg" alt="" width="25" height="25"><strong>Rcoder Agent</strong></div>
+          <div class="about-agent-code">
+           <span class="about-agent-file"><span aria-hidden="true">R</span> mtcars.R</span>
+           <pre><code><span>plot</span>(mpg ~ wt, data = d, pch = 19,
+     col = palette[d$gearbox])</code></pre>
+          </div>
+          <div class="about-agent-output">
+           <img src="../../assets/mtcars-chart.svg" alt="Weight and fuel economy in mtcars" width="960" height="680">
+           <div><strong>From R code to a chart</strong><a href="../../en/examples/mtcars/">View the example <span aria-hidden="true">↗</span></a></div>
+          </div>
         </figure>
       </div>
     </section>

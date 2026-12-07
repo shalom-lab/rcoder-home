@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/">
 <link rel="icon" href="../../assets/rcoder.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../styles.css">
-<link rel="stylesheet" href="../../subpages.css">
+<link rel="stylesheet" href="../../subpages.css?v=2">
 <link rel="stylesheet" href="../../assets/case-pages.css?v=5">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rcoder">
@@ -42,12 +42,28 @@
 </header>
 <main id="main">
 
-<section class="sub-hero case-index-hero">
- <div class="shell"><h1>Start a conversation. Analyse data with AI.</h1>
-  <p>From the first question to the final report, see how an analysis comes together.</p>
+<section class="sub-hero case-index-hero hero-showcase" aria-labelledby="case-hero-title">
+ <div class="shell hero-showcase-grid">
+  <div class="hero-showcase-copy">
+   <h1 id="case-hero-title">Start a conversation.<span>Analyse data with AI.</span></h1>
+   <p>From the first question to the final report, see how an analysis comes together.</p>
+   <div class="sub-actions"><a class="button button-primary" href="#example-list">Browse eight examples <span aria-hidden="true">↓</span></a></div>
+  </div>
+  <div class="hero-chat-stage">
+   <div class="hero-chat-top"><img src="../../assets/rcoder.svg" alt="" width="26" height="26"><strong>Rcoder Agent</strong></div>
+   <div class="hero-chat-body">
+    <p class="hero-chat-message">Can you compare Q3 and Q4 sales?</p>
+    <p class="hero-chat-answer">Q4 was 25.1% higher. Here are the chart and briefing.</p>
+    <div class="hero-chat-files" aria-hidden="true">
+     <div class="hero-chat-output"><svg width="38" height="26" viewBox="0 0 38 26" fill="none"><path d="M2 24h34" stroke="#e0e8fb"/><path d="m3 19 7 1 6-7 7 2 5-5 7-6" stroke="#2858c8" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Sales trend</strong></div>
+     <div class="hero-chat-output"><svg width="22" height="25" viewBox="0 0 22 25" fill="none"><path d="M5 2h8l4 4v16H5zM13 2v5h4M8 11h6m-6 4h6m-6 4h4" stroke="#2858c8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><strong>Quarterly briefing</strong></div>
+    </div>
+    <a class="hero-chat-link" href="report/">View the conversation <span aria-hidden="true">↗</span></a>
+   </div>
+  </div>
  </div>
 </section>
-<section class="sub-section case-index-list" aria-label="All examples">
+<section class="sub-section case-index-list" id="example-list" aria-label="All examples">
  <div class="shell sub-grid case-index-grid"><article class="sub-card case-card case-extra case-extra-code">
   <a class="case-card-link" href="learn-r/">
     <div class="case-card-media" aria-hidden="true"><div class="case-report-thumb case-extra-thumb"><code>temps &lt;- c(18, 20, 22)<br>mean(temps)<br><strong>[1] 20</strong></code></div></div>

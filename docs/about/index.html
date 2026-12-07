@@ -13,7 +13,7 @@
   <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/about/">
   <link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="../subpages.css">
+  <link rel="stylesheet" href="../subpages.css?v=2">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rcoder">
   <meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/about/">
@@ -44,13 +44,17 @@
           <p>Rcoder 是用 R 做数据分析的 AI Agent。告诉它你想弄清什么，它会写代码、运行分析并生成图表或报告。代码和结果都留在项目里，随时可以检查、修改、重跑。</p>
           <div class="sub-actions"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a><a class="button button-quiet" href="../examples/">看看案例</a></div>
         </div>
-        <figure class="sub-figure sub-card">
-          <figcaption>一次分析，留下什么？</figcaption>
-          <ol class="about-flow">
-              <li><strong>你提出问题</strong><p>按月汇总销售额，有没有明显变化？</p></li>
-              <li><strong>R 执行脚本</strong><p>导入 CSV → 按月汇总 → 绘制趋势图</p></li>
-              <li><strong>你拿走成果</strong><p>R 脚本、汇总表、图表和可编辑文档</p></li>
-          </ol>
+        <figure class="about-agent-stage">
+          <div class="about-agent-header"><img src="../assets/rcoder.svg" alt="" width="25" height="25"><strong>Rcoder Agent</strong></div>
+          <div class="about-agent-code">
+           <span class="about-agent-file"><span aria-hidden="true">R</span> mtcars.R</span>
+           <pre><code><span>plot</span>(mpg ~ wt, data = d, pch = 19,
+     col = palette[d$gearbox])</code></pre>
+          </div>
+          <div class="about-agent-output">
+           <img src="../assets/case-mtcars-zh.svg" alt="mtcars：车重与燃油经济性" width="960" height="680">
+           <div><strong>从 R 代码到图表</strong><a href="../examples/mtcars/">看这个案例 <span aria-hidden="true">↗</span></a></div>
+          </div>
         </figure>
       </div>
     </section>

@@ -56,3 +56,36 @@
 @media(max-width:750px){.about-hero .sub-grid{grid-template-columns:minmax(0,1fr)}}
 /* The case templates have their own inner layout; avoid doubling hero spacing. */
 body.case-page .case-index-hero,body.case-page .case-detail-hero{padding-block:0}
+
+/* The two landing pages show a different facet of the same workflow. */
+body.case-page .case-index-hero.hero-showcase,.about-hero{position:relative;isolation:isolate;background:radial-gradient(ellipse at 76% 30%,#dce7ff,transparent 63%),linear-gradient(126deg,#f4f8ff,#f7f9fc)}
+.hero-showcase::before,.about-hero::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(90deg,#8ea9e719 1px,transparent 1px) 0 0/34px 34px,linear-gradient(#8ea9e719 1px,transparent 1px) 0 0/34px 34px;mask-image:linear-gradient(90deg,transparent 27%,#000 75%,transparent)}
+.hero-showcase-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5.7vw,86px);align-items:center}
+.case-index-hero.hero-showcase>.shell{padding-block:clamp(40px,6vw,83px)}
+.hero-showcase-copy h1 span{display:block;color:#2751c0}
+.case-index-hero.hero-showcase h1{max-width:24ch;font-size:clamp(2.06rem,4.45vw,4.18rem);margin-top:0}
+.case-page:lang(zh-CN) .case-index-hero.hero-showcase h1{max-width:none}
+.hero-showcase-copy>p{max-width:39rem;line-height:1.75}
+.hero-chat-stage,.about-agent-stage{min-width:0;border-radius:21px;overflow:hidden}
+.hero-chat-stage{background:#fff;border:1px solid #d7e3fc;box-shadow:0 19px 42px #213d7521}
+.hero-chat-top,.about-agent-header{display:flex;align-items:center;gap:9px;padding:12px 15px;font-size:.94rem}
+.hero-chat-top{background:#f7f9ff;border-bottom:1px solid #e5ecfb}
+.hero-chat-body{padding:clamp(13px,2.3vw,23px);display:grid;gap:12px}
+.hero-chat-message{justify-self:end;max-width:100%;padding:.56rem .77rem;color:#233d78;background:#eaf0ff;border:1px solid #dfe7fd;border-radius:12px 4px 12px 12px}
+.hero-chat-answer{color:#233652}
+.hero-chat-files{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.hero-chat-output{min-width:0;display:flex;gap:8px;align-items:center;background:#f6f8ff;border:1px solid #e1e8fa;border-radius:10px;padding:9px 8px;color:#233b75;font-size:.85rem;line-height:1.3}
+.hero-chat-output svg{flex:none}
+.hero-chat-link,.about-agent-output a{justify-self:start;align-self:start;color:#2751ba;font-weight:760;font-size:.88rem;text-decoration:underline;text-underline-offset:.2em}
+.about-agent-stage{background:#142445;border:1px solid #2e4775;box-shadow:0 22px 48px #1431633c;color:white}
+.about-agent-header{background:#192c50;border-bottom:1px solid #263f6b}
+.about-agent-code{padding:13px 16px 15px}
+.about-agent-file{display:flex;align-items:center;gap:6px;font:700 .84rem var(--mono);color:#cad8fc}
+.about-agent-file span{padding:.16rem .33rem;background:#2a457b;color:#e1ebff;border-radius:6px}
+.subpage .about-agent-code pre{margin:.5rem 0 0;padding:.62rem .71rem;background:#0e1b36;border:1px solid #2a4170;border-radius:8px;color:#eef3ff;font-size:clamp(.76rem,1.1vw,.95rem);white-space:pre-wrap;overflow-wrap:anywhere}
+.about-agent-code pre span{color:#b7cafc}
+.about-agent-output{margin:0 13px 13px;background:#f7f9ff;padding:9px;border-radius:12px;color:#172e56;display:grid;grid-template-columns:minmax(110px,1fr) minmax(0,.86fr);gap:12px;align-items:center}
+.about-agent-output img{width:100%;height:auto;max-height:145px;object-fit:contain;background:#fff;border:1px solid #e2e8f7;border-radius:8px}
+.about-agent-output>div{display:grid;gap:7px;padding-right:4px}
+@media(max-width:780px){.hero-showcase-grid{grid-template-columns:minmax(0,1fr);gap:24px}.hero-showcase-copy>p{max-width:35rem}.hero-chat-stage{max-width:510px;width:100%}}
+@media(max-width:460px){.hero-chat-output svg{max-width:25px}.about-agent-output{grid-template-columns:1fr}.about-agent-output img{max-height:170px}.about-agent-output>div{padding:2px 3px 4px}}
