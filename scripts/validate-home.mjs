@@ -119,3 +119,30 @@ for (const path of ['', 'en/']) {
   assert.equal([...svg.matchAll(/<circle\b/g)].length, 32, plot);
 }
 console.log(`Verified ${paths.length} bilingual static pages: routes, assets, metadata, demo controls and homepage order.`);
+
+const locales = ['zh-CN','en','ja','es','fr','de','ru','pt'];
+const language = loc => loc === 'pt' ? 'pt-BR' : loc;
+for (const route of ['', 'about/', 'examples/', ...slugs.map(slug => `examples/${slug}/`)]) {
+  for (const loc of locales) {
+    const at = (loc === 'zh-CN' ? '' : loc + '/') + route;
+    const raw = readFileSync(resolve('docs', at, 'index.html'), 'utf8');
+    const url = new URL(at, origin);
+    assert.equal(raw.match(/<html lang="([^"]+)"/)?.[1], language(loc), at);
+    assert.ok(raw.includes('content="noindex, follow"'), at);
+    assert.ok(sitemap.includes(`<loc>${url}</loc>`), at);
+    assert.ok(raw.includes(`<link rel="canonical" href="${url}">`), at);
+    const menu = raw.match(/<details class="locale-picker"[^>]*>([\s\S]+?)<\/details>/)?.[1];
+    assert.ok(menu, at);
+    assert.equal([...menu.matchAll(/aria-current="true"/g)].length, 1, at);
+    assert.deepEqual([...menu.matchAll(/href="([^"]+)" hreflang="([^"]+)"/g)].map(([, href, code]) => [new URL(href, url).href,code]),
+      locales.map(l => [new URL((l === 'zh-CN' ? '' : l + '/') + route, origin).href,l]), at);
+    for (const [, rel] of raw.matchAll(/\s(?:href|src)="([^"]+)"/g)) {
+      if (/^(?:https?:|mailto:|data:|tel:|#)/.test(rel)) continue;
+      const target = new URL(rel.replaceAll('&amp;','&'), url);
+      assert.ok(target.href.startsWith(origin), at + ': ' + rel);
+      const dest = target.pathname.slice(new URL(origin).pathname.length);
+      assert.ok(statSync(resolve('docs', dest, dest.endsWith('/') || !dest ? 'index.html' : '')).size > 0, at + ': ' + rel);
+    }
+  }
+}
+console.log('Verified 88 landing pages across eight languages, with equivalent-page switching and valid local assets.');

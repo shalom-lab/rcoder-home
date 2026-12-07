@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 344" role="img" aria-labelledby="title desc"><title id="title">Referência em estilo de artigo</title><desc id="desc">Quatro estimativas simuladas com intervalos de 95% e linha vertical tracejada em zero.</desc><rect width="640" height="344" fill="#fff"/><g font-family="system-ui, sans-serif" font-size="18" fill="#304553">
+<text x="24" y="29" font-size="16" fill="#516d78">Intervalos de 95%</text>
+<path d="M138.50 42L138.50 266" fill="none" stroke="#e7edf0" stroke-width="1" stroke-linecap="round"/>
+<text x="138.5" y="291" text-anchor="middle">−4</text>
+<path d="M244.50 42L244.50 266" fill="none" stroke="#e7edf0" stroke-width="1" stroke-linecap="round"/>
+<text x="244.5" y="291" text-anchor="middle">−2</text>
+<path d="M350.50 42L350.50 266" fill="none" stroke="#83929b" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 6"/>
+<text x="350.5" y="291" text-anchor="middle">0</text>
+<path d="M456.50 42L456.50 266" fill="none" stroke="#e7edf0" stroke-width="1" stroke-linecap="round"/>
+<text x="456.5" y="291" text-anchor="middle">2</text>
+<path d="M562.50 42L562.50 266" fill="none" stroke="#e7edf0" stroke-width="1" stroke-linecap="round"/>
+<text x="562.5" y="291" text-anchor="middle">4</text>
+<text x="87" y="75" text-anchor="end" font-weight="650">I</text>
+<path d="M387.60 69L536.00 69" fill="none" stroke="#236b73" stroke-width="3" stroke-linecap="round"/>
+<circle cx="461.80" cy="69" r="6.5" fill="#236b73" stroke="white" stroke-width="1.3"/>
+<text x="87" y="129" text-anchor="end" font-weight="650">II</text>
+<path d="M218.00 123L355.80 123" fill="none" stroke="#236b73" stroke-width="3" stroke-linecap="round"/>
+<circle cx="286.90" cy="123" r="6.5" fill="#236b73" stroke="white" stroke-width="1.3"/>
+<text x="87" y="183" text-anchor="end" font-weight="650">III</text>
+<path d="M329.30 177L467.10 177" fill="none" stroke="#236b73" stroke-width="3" stroke-linecap="round"/>
+<circle cx="398.20" cy="177" r="6.5" fill="#236b73" stroke="white" stroke-width="1.3"/>
+<text x="87" y="237" text-anchor="end" font-weight="650">IV</text>
+<path d="M445.90 231L573.10 231" fill="none" stroke="#236b73" stroke-width="3" stroke-linecap="round"/>
+<circle cx="509.50" cy="231" r="6.5" fill="#236b73" stroke="white" stroke-width="1.3"/>
+<path d="M112.00 266L589.00 266" fill="none" stroke="#aab9be" stroke-width="1.2" stroke-linecap="round"/>
+<text x="351" y="324" text-anchor="middle">Diferença em relação ao controle (pontos percentuais)</text>
+</g></svg>

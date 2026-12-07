@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ru" data-build="release" data-preview-close="Закрыть предпросмотр" data-preview-chart-error="Не удалось загрузить график." data-preview-empty="Пустой файл" data-preview-opening="Открываем…" data-preview-error="Не удалось открыть предпросмотр. Закройте его и попробуйте снова.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Как за четыре реплики превратить CSV с примерами продаж в одностраничную сводку с графиком и сравнением кварталов.">
+<title>От проверки CSV до квартального отчёта | Rcoder</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/ru/examples/report/">
+<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/report/">
+<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/report/">
+<link rel="alternate" hreflang="ja" href="https://shalom-lab.github.io/rcoder-home/ja/examples/report/">
+<link rel="alternate" hreflang="es" href="https://shalom-lab.github.io/rcoder-home/es/examples/report/">
+<link rel="alternate" hreflang="fr" href="https://shalom-lab.github.io/rcoder-home/fr/examples/report/">
+<link rel="alternate" hreflang="de" href="https://shalom-lab.github.io/rcoder-home/de/examples/report/">
+<link rel="alternate" hreflang="ru" href="https://shalom-lab.github.io/rcoder-home/ru/examples/report/">
+<link rel="alternate" hreflang="pt" href="https://shalom-lab.github.io/rcoder-home/pt/examples/report/">
+<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/report/">
+<link rel="icon" href="../../../assets/rcoder.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../../subpages.css">
+<link rel="stylesheet" href="../../../assets/case-pages.css?v=4">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rcoder">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/ru/examples/report/">
+<meta property="og:title" content="От проверки CSV до квартального отчёта | Rcoder">
+<meta property="og:description" content="Как за четыре реплики превратить CSV с примерами продаж в одностраничную сводку с графиком и сравнением кварталов.">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/case-share-sales-en.jpg">
+<script src="../../../assets/case-chat.js?v=5" defer></script>
+<meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="pt_BR"><!-- rlocale-assets:start --><link rel="stylesheet" href="../../../assets/locales/language.css"><script src="../../../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
+</head>
+<body class="subpage case-page">
+<a class="skip" href="#main">К содержанию</a>
+<header class="site-header">
+ <div class="shell navbar">
+  <a class="brand" href="../../" aria-label="Главная Rcoder"><img src="../../../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
+  <nav class="nav" aria-label="Главное меню">
+   <a href="../../">Главная</a><a href="../" aria-current="location">Примеры</a><a href="../../about/">О продукте</a>
+  </nav>
+  <div class="nav-actions">
+<!-- rlocale:start --><details class="locale-picker" data-locale-anchors="main result downloads"><summary class="locale-link" aria-label="Язык: Русский"><svg class="locale-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg><span lang="ru">Русский</span><span class="locale-chevron" aria-hidden="true"></span></summary><ul class="locale-options"><li><a href="../../../examples/report/" hreflang="zh-CN" lang="zh-CN">中文<span aria-hidden="true"></span></a></li><li><a href="../../../en/examples/report/" hreflang="en" lang="en">English<span aria-hidden="true"></span></a></li><li><a href="../../../ja/examples/report/" hreflang="ja" lang="ja">日本語<span aria-hidden="true"></span></a></li><li><a href="../../../es/examples/report/" hreflang="es" lang="es">Español<span aria-hidden="true"></span></a></li><li><a href="../../../fr/examples/report/" hreflang="fr" lang="fr">Français<span aria-hidden="true"></span></a></li><li><a href="../../../de/examples/report/" hreflang="de" lang="de">Deutsch<span aria-hidden="true"></span></a></li><li><a href="./" hreflang="ru" lang="ru" aria-current="true">Русский<span aria-hidden="true">✓</span></a></li><li><a href="../../../pt/examples/report/" hreflang="pt" lang="pt-BR">Português<span aria-hidden="true"></span></a></li></ul></details><!-- rlocale:end -->
+
+   <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Открыть рабочую среду</a>
+  </div>
+ </div>
+</header>
+<main id="main" class="case-chat-page">
+ <div class="shell case-chat-shell">
+  <header class="case-chat-title">
+   <a class="case-back" href="../"><span aria-hidden="true">←</span> Все примеры</a>
+   <h1 id="case-title">От проверки CSV до квартального отчёта</h1>
+   <p>Пример диалога на искусственных данных о заказах, не запись реального сеанса.</p>
+  </header>
+  <section class="case-chat-window" aria-labelledby="case-title">
+   <div class="case-chat-bar"><img src="../../../assets/rcoder.svg" width="24" height="24" alt=""><strong>Rcoder Agent</strong></div>
+   <ol class="case-chat-thread">
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>Вы</strong></div>
+     <div class="case-chat-prompt"><p id="case-prompt">Проверь этот CSV с заказами и покажи динамику по месяцам.</p><button type="button" class="case-chat-copy" data-case-copy data-success="Скопировано" data-failure="Выделите запрос и скопируйте его." title="Копировать запрос" aria-label="Копировать запрос" hidden><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"></rect><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path><path class="case-copy-check" d="m6 12 4 4 8-8"></path></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
+    </li>
+    <li class="case-chat-turn case-chat-agent" id="result">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>В файле 24 примера заказов за 12 месяцев. Нет пропусков в датах и суммах или повторяющихся номеров заказов. Продажи в целом росли, хотя местами снижались. В январе сумма составила 3 090, в декабре — 6 850.</p><figure class="case-chat-plot"><img src="../../../assets/case-sales-ru.svg" alt="График итогов за двенадцать месяцев: 3 090 в январе и 6 850 в декабре." width="640" height="360"></figure>
+     <div class="case-chat-deliverables"><h2>Файлы помесячного анализа</h2>
+      <ul class="case-file-list">
+        <li><a class="case-file" href="../../../assets/case-sales.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-sales.csv</span><span class="case-file-action">Предпросмотр <span aria-hidden="true">↗</span></span></a></li>
+        <li><a class="case-file" href="../../../assets/case-sales-summary.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">case-sales-summary.csv</span><span class="case-file-action">Предпросмотр <span aria-hidden="true">↗</span></span></a></li>
+        <li><a class="case-file" href="../../../assets/case-sales.R" data-file-preview="r"><span class="case-file-kind" aria-hidden="true">R</span><span class="case-file-name">case-sales.R</span><span class="case-file-action">Предпросмотр <span aria-hidden="true">↗</span></span></a></li>
+      </ul>
+     </div>
+    </li>
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>Вы</strong></div>
+     <div class="case-chat-prompt"><p>Насколько продажи в IV квартале выше, чем в III, в абсолютных числах и процентах?</p><button type="button" class="case-chat-copy" data-case-copy data-success="Скопировано" data-failure="Выделите запрос и скопируйте его." title="Копировать запрос" aria-label="Копировать запрос" hidden><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"></rect><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path><path class="case-copy-check" d="m6 12 4 4 8-8"></path></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
+    </li>
+    <li class="case-chat-turn case-chat-agent">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>Продажи в III квартале составили <strong>14,590</strong> , а в IV квартале — <strong>18,250</strong>. В IV квартале получилось <strong>на 3 660 больше (+25,1%)</strong>. Процент рассчитан относительно III квартала.</p>
+    </li>
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>Вы</strong></div>
+     <div class="case-chat-prompt"><p>Декабрь обеспечил большую часть прироста?</p><button type="button" class="case-chat-copy" data-case-copy data-success="Скопировано" data-failure="Выделите запрос и скопируйте его." title="Копировать запрос" aria-label="Копировать запрос" hidden><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"></rect><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path><path class="case-copy-check" d="m6 12 4 4 8-8"></path></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
+    </li>
+    <li class="case-chat-turn case-chat-agent">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>Каждый месяц IV квартала оказался выше соответствующего месяца III квартала: октябрь выше июля, ноябрь выше августа, декабрь выше сентября. Больше всего на прирост повлиял декабрь: <strong>6 850 в условных единицах</strong>, или 37,5% от продаж за IV квартал. Разница между декабрём и сентябрём — <strong>2,020</strong> — составила 55,2% общего прироста. Итак, продажи выросли во всех трёх парах месяцев, но вклад декабря был наибольшим.</p>
+    </li>
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>Вы</strong></div>
+     <div class="case-chat-prompt"><p>Сделай одностраничную сводку: вывод, график и таблица. Без кода.</p><button type="button" class="case-chat-copy" data-case-copy data-success="Скопировано" data-failure="Выделите запрос и скопируйте его." title="Копировать запрос" aria-label="Копировать запрос" hidden><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"></rect><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path><path class="case-copy-check" d="m6 12 4 4 8-8"></path></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
+    </li>
+    <li class="case-chat-turn case-chat-agent">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>Одностраничная сводка готова. В ней показан квартальный рост на 25,1%, объясняется вклад декабря и отмечается, что по одним суммам заказов нельзя определить причины изменения продаж.</p><div id="downloads" class="case-chat-deliverables">
+      <h2>Результат</h2>
+      <ul class="case-file-list"><li><a class="case-file" href="../../../assets/case-report-ru.html" data-file-preview="html"><span class="case-file-kind" aria-hidden="true">HTML</span><span class="case-file-name">case-report-en.html</span><span class="case-file-action">Предпросмотр <span aria-hidden="true">↗</span></span></a></li></ul>
+     </div>
+    </li>
+   </ol>
+  </section>
+  <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Открыть рабочую среду</a></div>
+  <nav class="case-related" aria-label="Похожие примеры"><strong>Другие примеры</strong><a href="../word-report/">Анализ продаж в Word <span aria-hidden="true">↗</span></a><a href="../iris/">Размеры лепестков ириса <span aria-hidden="true">↗</span></a></nav>
+ </div>
+</main>
+<footer class="site-footer">
+ <div class="shell footer-grid">
+  <a class="brand" href="../../"><img src="../../../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
+  <nav class="footer-links" aria-label="Навигация внизу страницы"><a href="../../">Главная</a><a href="../">Примеры</a><a href="../../about/">О продукте</a></nav>
+ </div>
+</footer>
+</body>
+</html>

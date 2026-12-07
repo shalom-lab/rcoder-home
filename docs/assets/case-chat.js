@@ -28,6 +28,7 @@ for (const copy of document.querySelectorAll('[data-case-copy]')) {
 const links = [...document.querySelectorAll('a[data-file-preview]')];
 if (links.length && typeof HTMLDialogElement === 'function') {
   const zh = document.documentElement.lang.startsWith('zh');
+  const strings = document.documentElement.dataset;
   const dialog = document.createElement('dialog');
   dialog.className = 'case-preview';
   dialog.setAttribute('aria-labelledby','case-preview-title');
@@ -39,7 +40,7 @@ if (links.length && typeof HTMLDialogElement === 'function') {
   close.type = 'button';
   close.className = 'case-preview-close';
   close.textContent = '×';
-  close.setAttribute('aria-label',zh ? '关闭预览' : 'Close preview');
+  close.setAttribute('aria-label',strings.previewClose || (zh ? '关闭预览' : 'Close preview'));
   close.addEventListener('click',() => dialog.close());
   head.append(title, close);
   const body = document.createElement('div');
@@ -72,7 +73,7 @@ if (links.length && typeof HTMLDialogElement === 'function') {
       } else { value+=c; }
     }
     if (row.length || value) { row.push(value); rows.push(row); }
-    if (!rows.length) { put('p',zh?'空文件':'Empty file'); return; }
+    if (!rows.length) { put('p',strings.previewEmpty || (zh?'空文件':'Empty file')); return; }
     const table=document.createElement('table'), header=table.createTHead().insertRow(), records=table.createTBody();
     for (const label of rows.shift()) { const th=document.createElement('th');th.scope='col';th.textContent=label;header.append(th); }
     for (const row of rows) { const tr=records.insertRow();for(const value of row) tr.insertCell().textContent=value; }
@@ -96,7 +97,7 @@ if (links.length && typeof HTMLDialogElement === 'function') {
       const img=document.createElement('img');
       img.alt=title.textContent;
       img.src=url.href;
-      img.addEventListener('error', () => { if (!controller.signal.aborted) put('p',zh?'无法加载图表。':'The chart could not load.'); });
+      img.addEventListener('error', () => { if (!controller.signal.aborted) put('p',strings.previewChartError || (zh?'无法加载图表。':'The chart could not load.')); });
       body.append(img);
       return;
     }
@@ -108,7 +109,7 @@ if (links.length && typeof HTMLDialogElement === 'function') {
       body.append(frame);
       return;
     }
-    put('p',zh?'正在打开…':'Opening…').setAttribute('role','status');
+    put('p',strings.previewOpening || (zh?'正在打开…':'Opening…')).setAttribute('role','status');
     try {
       const response=await fetch(url,{signal:controller.signal});
       if (!response.ok) throw new Error('Preview unavailable');
@@ -117,7 +118,7 @@ if (links.length && typeof HTMLDialogElement === 'function') {
       if (kind==='csv') csvTable(source);
       else put('pre',source);
     } catch {
-      if (!controller.signal.aborted) put('p',zh?'预览没能打开，请关闭后重试。':'The preview could not open. Close it and try again.');
+      if (!controller.signal.aborted) put('p',strings.previewError || (zh?'预览没能打开，请关闭后重试。':'The preview could not open. Close it and try again.'));
     }
   });
 }

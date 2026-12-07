@@ -15,3 +15,18 @@ Before enabling search indexing on the final domain: confirm that both language 
 `docs/` is the Chinese site and `docs/en/` is its English counterpart. Both have a home page, an `examples/` index with individually shareable case pages, and an `about/` page. Shared assets live under `docs/assets/`. Run `node scripts/validate-home.mjs` before pushing.
 
 The existing `webr-online` composer only accepts the old two-page layout; keep its pinned commit unchanged until the composer supports these new routes and assets. This repository's GitHub Pages workflow publishes the multi-page preview independently.
+
+## Eight-language preview
+
+Chinese and English are the authored templates. Japanese, Spanish, French, German,
+Russian and Portuguese pages are generated from the English templates and the reviewed
+JSON catalogues under `scripts/i18n/`. Language switching keeps the current page;
+all routes are standalone static HTML, including case discussions and report previews.
+English and Chinese remain available without a regeneration step.
+
+When updating shared English text, run `python scripts/i18n/catalogue.py` and review the
+catalogue diff, then update all six translation files to match the new catalogue.
+Build with Python 3 and `lxml`: `python scripts/i18n/build.py`. The generated pages
+are checked in so GitHub Pages does not need Python. Run
+`python scripts/i18n/build.py --check` and `node scripts/validate-home.mjs`
+before committing changes. Keep the previews noindex.

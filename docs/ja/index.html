@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ja" data-build="release" data-preview-close="プレビューを閉じる" data-preview-chart-error="グラフを読み込めませんでした。" data-preview-empty="空のファイル" data-preview-opening="開いています…" data-preview-error="プレビューを開けませんでした。閉じてからもう一度お試しください。">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RcoderはRでデータ分析を行うAIエージェントです。やりたいことを普段の言葉で伝えるだけで、グラフ、レポート、確認・編集・再実行できるコードが手に入ります。">
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/ja/">
+<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/">
+<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/">
+<link rel="alternate" hreflang="ja" href="https://shalom-lab.github.io/rcoder-home/ja/">
+<link rel="alternate" hreflang="es" href="https://shalom-lab.github.io/rcoder-home/es/">
+<link rel="alternate" hreflang="fr" href="https://shalom-lab.github.io/rcoder-home/fr/">
+<link rel="alternate" hreflang="de" href="https://shalom-lab.github.io/rcoder-home/de/">
+<link rel="alternate" hreflang="ru" href="https://shalom-lab.github.io/rcoder-home/ru/">
+<link rel="alternate" hreflang="pt" href="https://shalom-lab.github.io/rcoder-home/pt/">
+<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/">
+<meta name="color-scheme" content="light">
+<title>Rcoder｜Rを動かすデータ分析AIエージェント</title>
+<link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css?v=home-4">
+<script src="../app.js?v=home-4" defer></script>
+<script src="../composer.js?v=5" defer></script>
+<script src="../hero-typing.js?v=2" defer></script>
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="../models.css?v=3">
+<script src="../models.js?v=2" defer></script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rcoder">
+<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/ja/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Rcoder｜ひとことで、本物のデータ分析。">
+<meta property="og:description" content="RcoderはRでデータ分析を行うAIエージェントです。やりたいことを普段の言葉で伝えるだけで、グラフ、レポート、確認・編集・再実行できるコードが手に入ります。">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Rcoder：ひとことで、本物のデータ分析。散布図はmtcarsの32車種の車重と燃費を示します。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rcoder｜ひとことで、本物のデータ分析。">
+<meta name="twitter:description" content="RcoderはRでデータ分析を行うAIエージェントです。やりたいことを普段の言葉で伝えるだけで、グラフ、レポート、確認・編集・再実行できるコードが手に入ります。">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
+<meta name="twitter:image:alt" content="Rcoder：ひとことで、本物のデータ分析。散布図はmtcarsの32車種の車重と燃費を示します。">
+<link rel="stylesheet" href="../subpages.css?v=1">
+<meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="pt_BR"><!-- rlocale-assets:start --><link rel="stylesheet" href="../assets/locales/language.css"><script src="../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header" id="top">
+  <div class="shell navbar">
+    <a class="brand" href="#top" aria-label="Rcoderのホーム"><img src="../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
+    <nav class="nav" aria-label="メインナビゲーション"><a href="./" aria-current="page">ホーム</a><a href="examples/">作例</a><a href="about/">Rcoderについて</a></nav>
+    <div class="nav-actions">
+<!-- rlocale:start --><details class="locale-picker" data-locale-anchors="top main workflow demo faq agent-preview capabilities models footer"><summary class="locale-link" aria-label="言語: 日本語"><svg class="locale-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg><span lang="ja">日本語</span><span class="locale-chevron" aria-hidden="true"></span></summary><ul class="locale-options"><li><a href="../" hreflang="zh-CN" lang="zh-CN">中文<span aria-hidden="true"></span></a></li><li><a href="../en/" hreflang="en" lang="en">English<span aria-hidden="true"></span></a></li><li><a href="./" hreflang="ja" lang="ja" aria-current="true">日本語<span aria-hidden="true">✓</span></a></li><li><a href="../es/" hreflang="es" lang="es">Español<span aria-hidden="true"></span></a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français<span aria-hidden="true"></span></a></li><li><a href="../de/" hreflang="de" lang="de">Deutsch<span aria-hidden="true"></span></a></li><li><a href="../ru/" hreflang="ru" lang="ru">Русский<span aria-hidden="true"></span></a></li><li><a href="../pt/" hreflang="pt" lang="pt-BR">Português<span aria-hidden="true"></span></a></li></ul></details><!-- rlocale:end -->
+
+    <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">ワークスペースを開く</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero hero-live" aria-labelledby="hero-heading">
+    <div class="shell">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eye-line"></span> データ分析のためのAIエージェント</p>
+          <h1 id="hero-heading" class="hero-title" aria-label="ひとことで、本物のデータ分析。">
+            <span class="hero-title-visible" aria-hidden="true"><span class="hero-title-part" data-hero-part>ひとことで。 </span><span class="hero-title-part hero-title-accent" data-hero-part>本物のデータ分析。</span><span class="hero-title-part" data-hero-part></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="0"><span class="hero-title-part">ひとことで。 </span><span class="hero-title-part hero-title-accent">本物のデータ分析。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="1"><span class="hero-title-part">ひとことで。 </span><span class="hero-title-part hero-title-accent">発見は、まだ先にも。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="2"><span class="hero-title-part">ひとことで。 </span><span class="hero-title-part hero-title-accent">あとはRcoderに。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="3"><span class="hero-title-part">ひとことで。 </span><span class="hero-title-part hero-title-accent">探索を始めよう。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="4"><span class="hero-title-part">ひとことで。 </span><span class="hero-title-part hero-title-accent">頼れるデータ分析。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="5"><span class="hero-title-part">ひとことで</span><span class="hero-title-part hero-title-accent"> 始められる。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="6"><span class="hero-title-part">分析は </span><span class="hero-title-part hero-title-accent">会話から。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="7"><span class="hero-title-part">聞くだけ。 </span><span class="hero-title-part hero-title-accent">Rcoderが分析を実行。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="8"><span class="hero-title-part">考える。 </span><span class="hero-title-part hero-title-accent">聞く。 </span><span class="hero-title-part">分析する。</span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="9"><span class="hero-title-part">着想はあなた。コードはRcoder。 </span><span class="hero-title-part hero-title-accent">発見はあなたのもの。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="10"><span class="hero-title-part">データ分析を </span><span class="hero-title-part hero-title-accent">もっと身近に。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="11"><span class="hero-title-part">データと向き合う </span><span class="hero-title-part hero-title-accent">新しい方法。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="12"><span class="hero-title-part">コードは少なく。 </span><span class="hero-title-part hero-title-accent">発見はもっと。</span><span class="hero-title-part"></span></span>
+              <span class="hero-title-sizer" aria-hidden="true" data-hero-line="13"><span class="hero-title-part">思いついたら </span><span class="hero-title-part hero-title-accent">すぐに分析。</span><span class="hero-title-part"></span></span>
+          </h1>
+          <p class="hero-description">Rcoder Agentに分析したいことを伝えましょう。グラフと分析レポート、確認・編集できるRコードが手に入ります。</p>
+          <div class="actions">
+            <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">ワークスペースを開く</a>
+            <a class="button button-quiet" href="#agent-preview">デモを見る</a>
+          </div>
+          <button hidden type="button" class="hero-rotation" aria-label="見出しの切り替え" aria-pressed="false" data-hero-pause="見出しを一時停止" data-hero-play="見出しを再生"><span class="hero-rotation-icon" aria-hidden="true"></span><span data-hero-control>見出しを一時停止</span></button>
+        </div>
+        <section id="agent-preview" class="agent-preview" tabindex="-1" aria-labelledby="agent-preview-title">
+          <div class="agent-top">
+            <h2 id="agent-preview-title"><img src="../assets/rcoder.svg" alt="" width="25" height="25"> Rcoder Agent</h2>
+            <span class="agent-demo">体験デモ</span>
+          </div>
+          <form class="agent-form" aria-describedby="agent-privacy">
+            <label for="agent-input" class="sr-only">分析したいこと</label>
+            <div class="agent-box">
+              <textarea id="agent-input" rows="2" maxlength="400" placeholder="分析したいことを入力…">mtcarsで変速方式別に燃費を比べて。2つのグループをグラフにして、1ガロン当たりの平均走行距離も求めて。</textarea>
+              <div class="agent-box-tools">
+                <span class="agent-input-hint">設定不要</span>
+                <button type="submit" class="agent-send" disabled>
+                  <span data-example="サンプル結果を表示" data-custom="実行方法を見る">サンプル結果を表示</span> <svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"></path></svg>
+                </button>
+              </div>
+            </div>
+            <div class="agent-select">
+              <div class="agent-chips" role="group" aria-label="デモを選択">
+                <button type="button" data-scene="0" aria-pressed="true">変速方式別の燃費</button>
+                <button type="button" data-scene="1" aria-pressed="false">CSVを分析</button>
+                <button type="button" data-scene="2" aria-pressed="false">統計検定を実行</button>
+                <button type="button" data-scene="3" aria-pressed="false">データ品質を確認</button>
+              </div>
+              <button type="button" class="agent-cycle" aria-pressed="false" aria-label="入力例を自動で切り替え" data-pause="切り替えを停止" data-play="切り替えを再生">切り替えを停止</button>
+            </div>
+            <div class="agent-meta"><p id="agent-privacy">用意済みの結果を表示します。Rコードは実行されず、入力文も送信されません。</p><p class="agent-live" role="status"></p></div>
+          </form>
+          <noscript><p class="agent-noscript">デモを使うにはJavaScriptを有効にしてください。Rcoderのワークスペースを開いて始めることもできます。</p></noscript>
+          <div class="agent-result" hidden>
+            <div class="agent-result-head"><strong>Rcoder Agent · サンプル結果</strong><span class="agent-result-state"></span></div>
+            <p class="agent-sent"></p>
+            <div class="agent-artifacts" hidden>
+              <div class="agent-code"><div><span aria-hidden="true">R</span><code class="agent-filename"></code></div><pre tabindex="0" aria-label="Rコードの例"><code class="agent-code-content"></code></pre></div>
+              <div class="agent-output"><h3></h3><div class="agent-graphic"></div><p></p><a class="agent-chart-link" href="../assets/mtcars-transmission-ja.svg" target="_blank" rel="noopener" hidden>グラフを原寸で表示</a><a class="agent-chart-link agent-csv-link" href="../assets/my-sales.csv" download hidden>サンプルCSVをダウンロード</a></div>
+            </div>
+            <a class="agent-next" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer" hidden>Rcoderで分析を実行</a>
+          </div>
+          <template id="agent-scenes">
+            <div data-title="変速方式別の燃費" data-prompt="mtcarsで変速方式別に燃費を比べて。2つのグループをグラフにして、1ガロン当たりの平均走行距離も求めて。" data-note="変速方式別の燃費" data-detail="平均燃費：AT車（19台）は17.15 mpg、MT車（13台）は24.39 mpg。" data-labels=""></div>
+            <div data-title="CSVを分析" data-prompt="my-sales.csvの売上を地域別に集計し、合計のグラフを作って、集計結果をCSVに書き出して。" data-note="地域別の売上合計" data-detail="記録された売上の合計は450。西部は東部より50多くなっています。" data-labels="東部|西部"></div>
+            <div data-title="統計検定を実行" data-prompt="PlantGrowthの3グループで乾燥重量の平均を比べて。一元配置分散分析を行い、箱ひげ図を描いて。" data-note="PlantGrowth · 3グループ" data-detail="一元配置分散分析：F(2, 27) = 4.85、p = 0.0159。箱ひげ図は各グループの分布を示します。" data-labels="対照群|処置群1|処置群2"></div>
+            <div data-title="データ品質を確認" data-prompt="my-sales.csvに金額の欠損や注文の重複がないか調べて、該当する行番号を教えて。" data-note="売上ファイルのチェック" data-detail="問題のある行のみを表示しています。元のファイルは変更していません。" data-labels="金額の欠損|注文の重複"></div>
+            <div data-idle="" data-running="コードと実行手順を表示中…" data-done="サンプル結果を展開しました" data-custom="入力した内容です。このデモでは自由入力した分析は実行できません。実際に分析するにはRcoderを開いてください。" data-sent="送信：" data-chart-alt="32車種の燃費を変速方式別に示したドットプロット。印は各グループの平均値を表します。"></div>
+          </template>
+        </section>
+
+      </div>
+      <section class="capabilities" id="capabilities" aria-labelledby="capabilities-heading">
+        <h2 id="capabilities-heading">Rcoderでできること</h2>
+        <ul class="capability-grid" role="list">
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h5a4 4 0 0 1 4 4v11a4 4 0 0 0-4-4H3zm18 0h-5a4 4 0 0 0-4 4v11a4 4 0 0 1 4-4h5z"></path></svg></span><div><h3>あなた専用のRチューター</h3><p>自分のペースでRを学べます。レベルに合った解説や練習問題、すぐに得られるフィードバックを活用しましょう。</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18M7 15l4-5 4 2 5-6"></path><circle cx="11" cy="10" r="1"></circle><circle cx="20" cy="6" r="1"></circle></svg></span><div><h3>データを美しく可視化</h3><p>ggplot2で、論文や発表に使える見やすい図を作ります。</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2"></rect><path d="M7 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2M7 13l3-3 3 2"></path></svg></span><div><h3>参考図のスタイルを再現</h3><p>参考画像をもとに、Rで複雑な図も再現できます。</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M3 14h18M9 9v11M15 9v11"></path></svg></span><div><h3>普段の言葉でデータ分析</h3><p>知りたいことを伝えると、Rcoderがコードを書いて分析を実行します。</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"></path></svg></span><div><h3>分析レポートを作成</h3><p>発見、図、解釈を編集可能なWord文書にまとめます。</p></div></li>
+          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18m-1 0v12H4V4m8 12v5m-3 0h6M8 12l3-3 2 2 3-3"></path></svg></span><div><h3>発見をプレゼン資料に</h3><p>分析結果を、編集可能で伝わりやすいPowerPoint資料にまとめます。</p></div></li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+  <section class="section home-case-section" id="demo" aria-labelledby="demo-heading">
+    <div class="shell">
+      <div class="section-heading">
+        <div><p class="sub-kicker">おすすめの作例</p><h2 id="demo-heading">問いから結果へ</h2></div>
+        <p>グラフを見て、Rコードを確認し、データを持ち出しましょう。自分の課題に近い作例から始められます。</p>
+      </div>
+      <div class="sub-grid" id="workflow">
+        <a class="sub-card case-tile" href="examples/report/"><span class="case-kind">CSV分析</span><h3>CSVの確認から売上の報告まで</h3><p>サンプルCSVを確認し、推移を分析して、結果をレポートにまとめます。</p><span class="case-arrow" aria-hidden="true">作例を見る →</span></a>
+        <a class="sub-card case-tile" href="examples/mtcars/"><span class="case-kind">データ探索</span><h3>MT車とAT車、どちらが低燃費？</h3><p>mtcarsで車重、燃費、変速方式の関係を見てみます。</p><span class="case-arrow" aria-hidden="true">作例を見る →</span></a>
+        <a class="sub-card case-tile" href="examples/iris/"><span class="case-kind">データ可視化</span><h3>ggplot2でirisを可視化</h3><p>種ごとに色を変え、花弁の長さと幅の違いを見ます。</p><span class="case-arrow" aria-hidden="true">作例を見る →</span></a>
+      </div>
+      <div class="sub-actions"><a class="button button-quiet" href="examples/">すべての作例 <span aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+
+  <section class="models-band" id="models" aria-labelledby="models-heading">
+    <div class="shell">
+      <div class="models-panel">
+        <div class="models-intro">
+          <div>
+            <h2 id="models-heading">自分に合ったAIモデルを選べます。</h2>
+            <p>互換エンドポイントに対応しています。料金と利用上限は提供元によって異なります。</p>
+          </div>
+          <button type="button" class="models-toggle" aria-controls="models-list" data-play="カルーセルを再生" data-stop="停止してすべて表示" hidden>停止してすべて表示</button>
+        </div>
+        <div class="models-viewport">
+          <div class="models-track">
+            <ul class="models-list" id="models-list" role="list">
+          <li class="model-tile"><img src="../assets/models/deepseek.svg" width="32" height="32" alt=""> <span>DeepSeek</span></li>
+          <li class="model-tile"><img src="../assets/models/openai.svg" width="32" height="32" alt=""> <span>OpenAI</span></li>
+          <li class="model-tile"><img src="../assets/models/gemini.svg" width="32" height="32" alt=""> <span>Gemini</span></li>
+          <li class="model-tile"><img src="../assets/models/claude.svg" width="32" height="32" alt=""> <span>Claude</span></li>
+          <li class="model-tile"><img src="../assets/models/qwen.svg" width="32" height="32" alt=""> <span>Qwen</span></li>
+          <li class="model-tile"><img src="../assets/models/kimi.svg" width="32" height="32" alt=""> <span>Kimi</span></li>
+          <li class="model-tile"><img src="../assets/models/minimax.svg" width="32" height="32" alt=""> <span>MiniMax</span></li>
+          <li class="model-tile"><img src="../assets/models/zhipu.svg" width="32" height="32" alt=""> <span>智譜AI</span></li>
+          <li class="model-tile"><img src="../assets/models/siliconflow.svg" width="32" height="32" alt=""> <span>SiliconFlow</span></li>
+          <li class="model-tile"><img src="../assets/models/ollama.svg" width="32" height="32" alt=""> <span>Ollama</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq section" id="faq" aria-labelledby="faq-heading">
+    <div class="shell faq-grid">
+      <div><h2 id="faq-heading">よくある質問</h2></div>
+      <div class="faq-list">
+        <details open><summary>Rcoderとは何ですか？ APIキーは必要ですか？</summary><p>RcoderはRでデータ分析を行うAIエージェントです。自分でRを実行できるワークスペースもあります。体験デモとRコンソールはキー不要で、AIエージェントにデータ分析を頼む場合はモデル提供元のAPIキーを設定します。</p></details>
+        <details><summary>APIキーはどこに保存されますか？</summary><p>Rcoderでは、自分のAPIキーを使えます（BYOK）。キーは今使っているブラウザーに保存され、設定したモデル提供元への認証に使われます。Rcoder専用のキーを必要最小限の権限で作り、できれば有効期限を短く設定し、使わなくなったら失効させてください。</p></details>
+        <details><summary>Rの学習に使えますか？</summary><p>はい。知っていることと学びたいことをRcoderに伝えてください。レベルに合う練習を提案し、関心のあるデータで最初のグラフを作る手順や、エラーの対処を案内します。</p></details>
+        <details><summary>Rを知らなくても、手元のデータを分析できますか？</summary><p>はい。たとえばCSVを取り込み「月ごとに売上を集計して、推移をグラフにして」と頼めます。Rcoder AgentがRコードを書いて実行し、グラフを作ります。元のデータと照らし合わせて確認できます。</p></details>
+        <details><summary>結果が信頼できるか、どう確かめますか？</summary><p>エージェントが分析するとき、数値の計算やグラフの生成を行うのはRです。コードと出力を確認・編集し、再実行できます。ただし、AIが列や手法を選び間違えたり、結果を読み違えたりすることはあります。重要な結論は必ず再確認してください。</p></details>
+        <details><summary>DeepSeekに対応していますか？</summary><p>はい。OpenAI、Claude、Geminiなどにも対応します。AIエージェントを使うには提供元を設定してください。手動でRを実行するだけなら、モデルのAPIキーは不要です。</p></details>
+        <details><summary>RStudioと併用できますか？</summary><p>はい。RStudioのRスクリプトやデータをRcoderに読み込めます。逆に、RcoderからプロジェクトをZIPで書き出して解凍し、 <code>.Rproj</code> ファイルをRStudioで開けます。新しい環境では一部のRパッケージのインストールが必要になることがあります。</p></details>
+        <details><summary>プロジェクトはどこに保存されますか？ ブラウザーを変えられますか？</summary><p>プロジェクトファイルは既定で今使っているブラウザーに保存されます。ブラウザー、端末、ドメインを変更する前に、ZIPで書き出して新しい環境で開けることを確認してください。ZIPに含まれるのはプロジェクトファイルで、ワークスペース全体の状態ではありません。</p></details>
+        <details><summary>AIエージェントを使うと、データはどこに送られますか？</summary><p>リクエストは設定したモデル提供元に送られます。入力文や、リクエストに添付したファイル・プロジェクトの内容が含まれる場合があります。機密データを扱う前に、提供元の規約とご自身のデータ管理要件を確認してください。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing" aria-labelledby="closing-heading">
+    <div class="shell"><div class="closing-card">
+      <div><h2 id="closing-heading">次のデータ分析をRcoderで始めましょう。</h2></div>
+      <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">ワークスペースを開く</a>
+    </div></div>
+  </section>
+</main>
+<footer class="site-footer" id="footer">
+  <div class="shell footer-frame">
+    <div class="shell footer-grid">
+      <a class="brand" href="#top"><img src="../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
+      <nav class="footer-links" aria-label="フッター"><a href="examples/">作例</a><a href="about/">Rcoderについて</a><a href="#models">AIモデル</a><a href="https://www.youtube.com/watch?v=4WHwohzvpBI">YouTubeデモ</a></nav>
+
+    </div>
+  </div>
+</footer>
+</body>
+</html>

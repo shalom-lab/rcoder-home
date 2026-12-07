@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr" data-build="release" data-preview-close="Fermer l’aperçu" data-preview-chart-error="Le graphique n’a pas pu être chargé." data-preview-empty="Fichier vide" data-preview-opening="Ouverture…" data-preview-error="Impossible d’ouvrir l’aperçu. Fermez-le et réessayez.">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Comparez le poids, la boîte de vitesses et la consommation de 32 voitures dans mtcars.">
+<title>Quel lien entre le poids et la consommation des voitures ? | Rcoder</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/fr/examples/mtcars/">
+<link rel="alternate" hreflang="zh-CN" href="https://shalom-lab.github.io/rcoder-home/examples/mtcars/">
+<link rel="alternate" hreflang="en" href="https://shalom-lab.github.io/rcoder-home/en/examples/mtcars/">
+<link rel="alternate" hreflang="ja" href="https://shalom-lab.github.io/rcoder-home/ja/examples/mtcars/">
+<link rel="alternate" hreflang="es" href="https://shalom-lab.github.io/rcoder-home/es/examples/mtcars/">
+<link rel="alternate" hreflang="fr" href="https://shalom-lab.github.io/rcoder-home/fr/examples/mtcars/">
+<link rel="alternate" hreflang="de" href="https://shalom-lab.github.io/rcoder-home/de/examples/mtcars/">
+<link rel="alternate" hreflang="ru" href="https://shalom-lab.github.io/rcoder-home/ru/examples/mtcars/">
+<link rel="alternate" hreflang="pt" href="https://shalom-lab.github.io/rcoder-home/pt/examples/mtcars/">
+<link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/examples/mtcars/">
+<link rel="icon" href="../../../assets/rcoder.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../../subpages.css">
+<link rel="stylesheet" href="../../../assets/case-pages.css?v=4">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Rcoder">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/fr/examples/mtcars/">
+<meta property="og:title" content="Quel lien entre le poids et la consommation des voitures ? | Rcoder">
+<meta property="og:description" content="Comparez le poids, la boîte de vitesses et la consommation de 32 voitures dans mtcars.">
+<meta property="og:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
+<script src="../../../assets/case-chat.js?v=5" defer></script>
+<meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="pt_BR"><!-- rlocale-assets:start --><link rel="stylesheet" href="../../../assets/locales/language.css"><script src="../../../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
+</head>
+<body class="subpage case-page">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+ <div class="shell navbar">
+  <a class="brand" href="../../" aria-label="Accueil de Rcoder"><img src="../../../assets/rcoder.svg" width="34" height="34" alt=""><span>Rcoder</span></a>
+  <nav class="nav" aria-label="Navigation principale">
+   <a href="../../">Accueil</a><a href="../" aria-current="location">Exemples</a><a href="../../about/">À propos</a>
+  </nav>
+  <div class="nav-actions">
+<!-- rlocale:start --><details class="locale-picker" data-locale-anchors="main result downloads"><summary class="locale-link" aria-label="Langue: Français"><svg class="locale-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg><span lang="fr">Français</span><span class="locale-chevron" aria-hidden="true"></span></summary><ul class="locale-options"><li><a href="../../../examples/mtcars/" hreflang="zh-CN" lang="zh-CN">中文<span aria-hidden="true"></span></a></li><li><a href="../../../en/examples/mtcars/" hreflang="en" lang="en">English<span aria-hidden="true"></span></a></li><li><a href="../../../ja/examples/mtcars/" hreflang="ja" lang="ja">日本語<span aria-hidden="true"></span></a></li><li><a href="../../../es/examples/mtcars/" hreflang="es" lang="es">Español<span aria-hidden="true"></span></a></li><li><a href="./" hreflang="fr" lang="fr" aria-current="true">Français<span aria-hidden="true">✓</span></a></li><li><a href="../../../de/examples/mtcars/" hreflang="de" lang="de">Deutsch<span aria-hidden="true"></span></a></li><li><a href="../../../ru/examples/mtcars/" hreflang="ru" lang="ru">Русский<span aria-hidden="true"></span></a></li><li><a href="../../../pt/examples/mtcars/" hreflang="pt" lang="pt-BR">Português<span aria-hidden="true"></span></a></li></ul></details><!-- rlocale:end -->
+
+   <a class="button button-ink compact-button" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Ouvrir l’espace de travail</a>
+  </div>
+ </div>
+</header>
+<main id="main" class="case-chat-page">
+ <div class="shell case-chat-shell">
+  <header class="case-chat-title">
+   <a class="case-back" href="../"><span aria-hidden="true">←</span> Tous les exemples</a>
+   <h1 id="case-title">Quel lien entre le poids et la consommation des voitures ?</h1>
+   <p>Exemple simulé de conversation, et non enregistrement d’une session réelle.</p>
+  </header>
+  <section class="case-chat-window" aria-labelledby="case-title">
+   <div class="case-chat-bar"><img src="../../../assets/rcoder.svg" width="24" height="24" alt=""><strong>Rcoder Agent</strong></div>
+   <ol class="case-chat-thread">
+    <li class="case-chat-turn case-chat-user">
+     <div class="case-chat-person"><strong>Vous</strong></div>
+     <div class="case-chat-prompt"><p id="case-prompt">Trace le lien entre le poids et la consommation dans mtcars, puis résume les données par type de boîte de vitesses.</p><button type="button" class="case-chat-copy" data-case-copy data-success="Copié" data-failure="Sélectionnez la consigne pour la copier." title="Copier la consigne" aria-label="Copier la consigne" hidden><svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect class="case-copy-symbol" x="8" y="8" width="11" height="12" rx="2"></rect><path class="case-copy-symbol" d="M15 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path><path class="case-copy-check" d="m6 12 4 4 8-8"></path></svg></button></div><span class="sr-only" data-case-copy-status role="status"></span>
+
+    </li>
+    <li class="case-chat-turn case-chat-agent" id="result">
+     <div class="case-chat-person"><img src="../../../assets/rcoder.svg" width="22" height="22" alt=""><strong>Rcoder Agent</strong></div>
+     <p>Le graphique est prêt. J’ai coloré les points selon le type de boîte ; dans cet échantillon, les voitures les plus lourdes parcourent généralement moins de miles par gallon. J’ai ajouté un CSV avec les moyennes et l’effectif de chaque groupe, ainsi que le script R.</p>
+     <figure class="case-chat-plot"><img src="../../../assets/mtcars-chart-fr.svg" alt="Nuage de points du poids des véhicules et des miles parcourus par gallon américain, coloré selon le type de boîte de vitesses." width="960" height="680"></figure>
+     <div id="downloads" class="case-chat-deliverables">
+      <h2>Livrables</h2>
+      <ul class="case-file-list">
+       <li><a class="case-file" href="../../../assets/mtcars.R" data-file-preview="r"><span class="case-file-kind" aria-hidden="true">R</span><span class="case-file-name">mtcars.R</span><span class="case-file-action">Aperçu <span aria-hidden="true">↗</span></span></a></li>
+       <li><a class="case-file" href="../../../assets/mtcars_summary.csv" data-file-preview="csv"><span class="case-file-kind" aria-hidden="true">CSV</span><span class="case-file-name">mtcars_summary.csv</span><span class="case-file-action">Aperçu <span aria-hidden="true">↗</span></span></a></li>
+       <li><a class="case-file" href="../../../assets/mtcars-chart-fr.svg" data-file-preview="svg"><span class="case-file-kind" aria-hidden="true">SVG</span><span class="case-file-name">mtcars-chart.svg</span><span class="case-file-action">Aperçu <span aria-hidden="true">↗</span></span></a></li>
+      </ul>
+     </div>
+    </li>
+   </ol>
+  </section>
+  <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Ouvrir l’espace de travail</a></div>
+  <nav class="case-related" aria-label="Exemples associés"><strong>Plus d’exemples</strong><a href="../report/">Analyse des ventes trimestrielles <span aria-hidden="true">↗</span></a><a href="../iris/">Mesures des pétales d’iris <span aria-hidden="true">↗</span></a></nav>
+ </div>
+</main>
+<footer class="site-footer">
+ <div class="shell footer-grid">
+  <a class="brand" href="../../"><img src="../../../assets/rcoder.svg" width="30" height="30" alt="">Rcoder</a>
+  <nav class="footer-links" aria-label="Navigation de pied de page"><a href="../../">Accueil</a><a href="../">Exemples</a><a href="../../about/">À propos</a></nav>
+ </div>
+</footer>
+</body>
+</html>
