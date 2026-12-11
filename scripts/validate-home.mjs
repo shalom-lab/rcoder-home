@@ -45,7 +45,7 @@ for (const [region, total] of [['East', 200], ['West', 250]]) {
   assert.equal(salesRows.filter(row => row[1] === region).reduce((n, row) => n + Number(row[2]), 0), total);
 }
 const slugs = ['learn-r', 'r-quiz', 'ggplot-recreate', 'cox', 'report', 'mtcars', 'iris', 'word-report'];
-const paths = ['', 'en/', 'about/', 'en/about/', 'examples/', 'en/examples/',
+const paths = ['', 'en/', 'about/', 'en/about/', 'products/', 'en/products/', 'examples/', 'en/examples/',
   ...slugs.flatMap(slug => [`examples/${slug}/`, `en/examples/${slug}/`])];
 const origin = 'https://shalom-lab.github.io/rcoder-home/';
 const content = new Map(paths.map(path => [path, readFileSync(resolve('docs', path, 'index.html'), 'utf8')]));
@@ -123,7 +123,7 @@ console.log(`Verified ${paths.length} bilingual static pages: routes, assets, me
 const locales = ['zh-CN','en','ja','es','fr','de','ru','pt','zh-hant','ko'];
 const language = loc => ({pt:'pt-BR','zh-hant':'zh-Hant'})[loc] ?? loc;
 const hrefLang = loc => loc === 'pt' ? 'pt' : language(loc);
-for (const route of ['', 'about/', 'examples/', ...slugs.map(slug => `examples/${slug}/`)]) {
+for (const route of ['', 'about/', 'products/', 'examples/', ...slugs.map(slug => `examples/${slug}/`)]) {
   for (const loc of locales) {
     const at = (loc === 'zh-CN' ? '' : loc + '/') + route;
     const raw = readFileSync(resolve('docs', at, 'index.html'), 'utf8');
@@ -132,6 +132,12 @@ for (const route of ['', 'about/', 'examples/', ...slugs.map(slug => `examples/$
     assert.ok(raw.includes('content="noindex, follow"'), at);
     assert.ok(sitemap.includes(`<loc>${url}</loc>`), at);
     assert.ok(raw.includes(`<link rel="canonical" href="${url}">`), at);
+    if (route === 'products/') {
+      assert.equal((raw.match(/class="sub-card product-card"/g) ?? []).length, 2, at);
+      assert.match(raw, /href="https:\/\/rcoder\.top\/workplace"/);
+      assert.match(raw, /class="product-status"/);
+      assert.equal((raw.match(/<header\b[\s\S]*?<\/header>/)?.[0].match(/<a[^>]+aria-current="page"/g) ?? []).length, 1, at);
+    }
     const menu = raw.match(/<details class="locale-picker"[^>]*>([\s\S]+?)<\/details>/)?.[1];
     assert.ok(menu, at);
     assert.equal([...menu.matchAll(/aria-current="true"/g)].length, 1, at);
@@ -146,6 +152,6 @@ for (const route of ['', 'about/', 'examples/', ...slugs.map(slug => `examples/$
     }
   }
 }
-console.log(`Verified ${locales.length * (3 + slugs.length)} landing pages across ${locales.length} languages, with equivalent-page switching and valid local assets.`);
+console.log(`Verified ${locales.length * (4 + slugs.length)} landing pages across ${locales.length} languages, with equivalent-page switching and valid local assets.`);
 
 await import('./validate-language.mjs');
