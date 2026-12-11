@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/products/">
 <link rel="icon" href="../../assets/rcoder.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../styles.css">
-<link rel="stylesheet" href="../../subpages.css?v=5">
+<link rel="stylesheet" href="../../subpages.css?v=6">
 <script src="../../product-copy.js" defer></script>
 <!-- rlocale-assets:start --><link rel="stylesheet" href="../../assets/locales/language.css"><script src="../../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
 </head>
@@ -46,17 +46,10 @@
      <h2>Rcoder 網頁版</h2><p>用自然語言交代任務，Agent 撰寫 R 程式碼、執行分析、繪圖和產生報告。</p>
      <a class="button button-primary" href="https://rcoder.top/workplace">開啟工作區 <span aria-hidden="true">↗</span></a>
     </article>
-    <article class="sub-card product-card">
+    <article class="sub-card product-card" id="ggplot-details" aria-labelledby="ggplot-heading">
      <div class="product-icon product-icon-chart" aria-hidden="true"><svg width="30" height="30" viewbox="0 0 30 30" fill="none"><path d="M5 5v20h20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path><circle cx="10" cy="19" r="1.8" fill="currentColor"></circle><circle cx="15" cy="15" r="1.8" fill="currentColor"></circle><circle cx="20" cy="16" r="1.8" fill="currentColor"></circle><circle cx="24" cy="9" r="1.8" fill="currentColor"></circle></svg></div>
-     <h2>dsh-rcoder-ggplot</h2><p>用於重現 R 圖表的 DSH 外掛。</p>
-     <a class="button button-ink" href="#ggplot-details">查看外掛詳情 <span aria-hidden="true">↓</span></a>
-    </article>
-   </div>
-  </section>
-  <section class="sub-section product-details shell" id="ggplot-details" aria-labelledby="ggplot-heading" tabindex="-1">
-   <article class="sub-card product-detail-panel">
-    <p class="product-detail-label"><code>dsh-rcoder-ggplot</code></p>
-    <div class="product-detail-title"><h2 id="ggplot-heading">AI 幫您作圖</h2><span class="product-detail-badge">DSH 外掛</span></div>
+     <h2 id="ggplot-heading">dsh-rcoder-ggplot</h2>
+     <p class="product-plugin-description"><strong>AI 幫您作圖</strong> <span>DeepSeek Harness（DSH）外掛，可重現參考圖、製作 R 圖表。</span></p>
     <div class="product-install">
       <p id="plugin-install-prompt">幫我在 DSH 安裝 dsh-rcoder-ggplot 外掛，然後啟動它。</p>
       <button class="product-copy-button" id="copy-plugin-prompt" type="button" hidden><svg aria-hidden="true" width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>複製指令</span></button>
@@ -64,7 +57,8 @@
     <span id="plugin-copy-success" hidden>複製成功，傳送給 Agent 吧。</span>
     <span id="plugin-copy-error" hidden>無法複製，請選取指令並手動複製。</span>
     <p class="product-copy-toast" id="plugin-copy-toast" role="status" aria-live="polite" aria-atomic="true"></p>
-   </article>
+    </article>
+   </div>
   </section>
  </main>
 <footer class="site-footer">
