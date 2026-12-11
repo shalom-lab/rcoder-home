@@ -2241,7 +2241,7 @@
     ]
   },
   "346": {
-    "text": "Rcoder ggplot",
+    "text": "dsh-rcoder-ggplot",
     "context": [
       "en/products/index.html"
     ]
@@ -2253,50 +2253,68 @@
     ]
   },
   "348": {
-    "text": "DSH plugin",
+    "text": "View plugin details",
     "context": [
       "en/products/index.html"
     ]
   },
   "349": {
+    "text": "Recreate the look of an R chart",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "350": {
+    "text": "Use dsh-rcoder-ggplot when you already have a reference chart and want to recreate its visual style in R, rather than start an entire analysis from scratch.",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "351": {
+    "text": "For example, you might want to use the layout and colour palette of a paper’s figure with your own data. Recreating the style is not the same as recovering the original data.",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "352": {
     "text": "2025 Q4 sales briefing",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "350": {
+  "353": {
     "text": "RCODER · SAMPLE REPORT",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "351": {
+  "354": {
     "text": "Q4 sales rose 25.1% from Q3, and December contributed just over half of the increase.",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "352": {
+  "355": {
     "text": "Monthly trend",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "353": {
+  "356": {
     "text": "Monthly sales",
     "context": [
       "assets/case-report-en.html",
       "assets/case-sales-en.svg"
     ]
   },
-  "354": {
+  "357": {
     "text": "2025 synthetic monthly sales, from 3,090 in January to 6,850 in December.",
     "context": [
       "assets/case-report-en.html",
       "assets/case-sales-en.svg"
     ]
   },
-  "355": {
+  "358": {
     "text": "Sales (demo units)",
     "context": [
       "assets/case-report-en.html",
@@ -2304,350 +2322,350 @@
       "assets/case-word-sales-en.html"
     ]
   },
-  "356": {
+  "359": {
     "text": "Month · 2025",
     "context": [
       "assets/case-report-en.html",
       "assets/case-sales-en.svg"
     ]
   },
-  "357": {
+  "360": {
     "text": "Source: 24 synthetic orders from the sample CSV. Values use illustrative currency units.",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "358": {
+  "361": {
     "text": "Q4 versus Q3, month by month",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "359": {
+  "362": {
     "text": "Matched months",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "360": {
+  "363": {
     "text": "Change",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "361": {
+  "364": {
     "text": "First month: Jul → Oct",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "362": {
+  "365": {
     "text": "Second month: Aug → Nov",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "363": {
+  "366": {
     "text": "Third month: Sep → Dec",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "364": {
+  "367": {
     "text": "Quarter total",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "365": {
+  "368": {
     "text": "December accounted for 37.5% of Q4 sales. Its difference from September was 2,020, or 55.2% of the total quarter-on-quarter increase.",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "366": {
+  "369": {
     "text": "What this does not tell us",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "367": {
+  "370": {
     "text": "This sample shows when sales changed, not why. It contains no promotions, product mix or customer information, and the order values are synthetic.",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "368": {
+  "371": {
     "text": "2025 monthly sales trends",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "369": {
+  "372": {
     "text": "Sample report using simulated orders",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "370": {
+  "373": {
     "text": "Sales rose overall, from 3,090 in January to 6,850 in December, with a few dips. Q4 sales totalled 18,250, up 25.1% from Q3.",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "371": {
+  "374": {
     "text": "Figure 1. Monthly sales (demo units)",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "372": {
+  "375": {
     "text": "Quarterly totals",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "373": {
+  "376": {
     "text": "Quarter",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "374": {
+  "377": {
     "text": "Source: 24 simulated orders, grouped by transaction month. These figures describe the trend but do not establish what caused it.",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "375": {
+  "378": {
     "text": "Adjusted hazard ratio (95% CI)",
     "context": [
       "assets/case-cox-en.svg"
     ]
   },
-  "376": {
+  "379": {
     "text": "Guided vs self-service",
     "context": [
       "assets/case-cox-en.svg"
     ]
   },
-  "377": {
+  "380": {
     "text": "Prior usage +1",
     "context": [
       "assets/case-cox-en.svg"
     ]
   },
-  "378": {
+  "381": {
     "text": "Log scale",
     "context": [
       "assets/case-cox-en.svg"
     ]
   },
-  "379": {
+  "382": {
     "text": "Petal length and width for 150 flowers in three species.",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "380": {
+  "383": {
     "text": "Petal width (cm)",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "381": {
+  "384": {
     "text": "Petal length (cm)",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "382": {
+  "385": {
     "text": "setosa",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "383": {
+  "386": {
     "text": "versicolor",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "384": {
+  "387": {
     "text": "virginica",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "385": {
+  "388": {
     "text": "Paper-style reference",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "386": {
+  "389": {
     "text": "Four synthetic estimates with 95% intervals; vertical dashed line at zero.",
     "context": [
       "assets/case-recreate-reference-en.svg",
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "387": {
+  "390": {
     "text": "95% intervals",
     "context": [
       "assets/case-recreate-reference-en.svg",
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "388": {
+  "391": {
     "text": "I",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "389": {
+  "392": {
     "text": "II",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "390": {
+  "393": {
     "text": "III",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "391": {
+  "394": {
     "text": "IV",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "392": {
+  "395": {
     "text": "Difference vs. control (percentage points)",
     "context": [
       "assets/case-recreate-reference-en.svg",
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "393": {
+  "396": {
     "text": "Recreated plot with demo data",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "394": {
+  "397": {
     "text": "A",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "395": {
+  "398": {
     "text": "B",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "396": {
+  "399": {
     "text": "C",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "397": {
+  "400": {
     "text": "D",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "398": {
+  "401": {
     "text": "Motor Trend cars: vehicle weight and fuel economy by transmission",
     "context": [
       "assets/mtcars-chart.svg"
     ]
   },
-  "399": {
+  "402": {
     "text": "Weight and fuel economy",
     "context": [
       "assets/mtcars-chart.svg"
     ]
   },
-  "400": {
+  "403": {
     "text": "mtcars · 32 models",
     "context": [
       "assets/mtcars-chart.svg"
     ]
   },
-  "401": {
+  "404": {
     "text": "Weight (1,000 lb)",
     "context": [
       "assets/mtcars-chart.svg"
     ]
   },
-  "402": {
+  "405": {
     "text": "Fuel economy (US mpg)",
     "context": [
       "assets/mtcars-chart.svg",
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "403": {
+  "406": {
     "text": "Automatic",
     "context": [
       "assets/mtcars-chart.svg",
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "404": {
+  "407": {
     "text": "Manual",
     "context": [
       "assets/mtcars-chart.svg",
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "405": {
+  "408": {
     "text": "Fuel economy by transmission · mtcars",
     "context": [
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "406": {
+  "409": {
     "text": "Group mean",
     "context": [
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "407": {
+  "410": {
     "text": "Language",
     "context": [
       "shared UI"
     ]
   },
-  "408": {
+  "411": {
     "text": "Close preview",
     "context": [
       "shared UI"
     ]
   },
-  "409": {
+  "412": {
     "text": "The chart could not load.",
     "context": [
       "shared UI"
     ]
   },
-  "410": {
+  "413": {
     "text": "Empty file",
     "context": [
       "shared UI"
     ]
   },
-  "411": {
+  "414": {
     "text": "Opening…",
     "context": [
       "shared UI"
     ]
   },
-  "412": {
+  "415": {
     "text": "The preview could not open. Close it and try again.",
     "context": [
       "shared UI"

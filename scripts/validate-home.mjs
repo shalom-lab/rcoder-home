@@ -135,7 +135,9 @@ for (const route of ['', 'about/', 'products/', 'examples/', ...slugs.map(slug =
     if (route === 'products/') {
       assert.equal((raw.match(/class="sub-card product-card"/g) ?? []).length, 2, at);
       assert.match(raw, /href="https:\/\/rcoder\.top\/workplace"/);
-      assert.match(raw, /class="product-status"/);
+      assert.match(raw, /href="#ggplot-details"/, at);
+      assert.match(raw, /id="ggplot-details" aria-labelledby="ggplot-heading"/, at);
+      assert.ok(raw.includes("<h2>dsh-rcoder-ggplot</h2>"), at);
       assert.equal((raw.match(/<header\b[\s\S]*?<\/header>/)?.[0].match(/<a[^>]+aria-current="page"/g) ?? []).length, 1, at);
     }
     const menu = raw.match(/<details class="locale-picker"[^>]*>([\s\S]+?)<\/details>/)?.[1];
