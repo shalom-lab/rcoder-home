@@ -20,7 +20,8 @@
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/products/">
 <link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../styles.css">
-<link rel="stylesheet" href="../subpages.css?v=4">
+<link rel="stylesheet" href="../subpages.css?v=5">
+<script src="../product-copy.js" defer></script>
 <!-- rlocale-assets:start --><link rel="stylesheet" href="../assets/locales/language.css"><script src="../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
 </head>
 <body class="subpage product-page">
@@ -54,8 +55,14 @@
   <section class="sub-section product-details shell" id="ggplot-details" aria-labelledby="ggplot-heading" tabindex="-1">
    <article class="sub-card product-detail-panel">
     <p class="product-detail-label"><code>dsh-rcoder-ggplot</code></p>
-    <h2 id="ggplot-heading">AI 帮您作图</h2>
-    <p class="product-detail-example">帮我在 DSH 安装 dsh-rcoder-ggplot 插件，然后启动它。</p>
+    <div class="product-detail-title"><h2 id="ggplot-heading">AI 帮您作图</h2><span class="product-detail-badge">DSH 插件</span></div>
+    <div class="product-install">
+      <p id="plugin-install-prompt">帮我在 DSH 安装 dsh-rcoder-ggplot 插件，然后启动它。</p>
+      <button class="product-copy-button" id="copy-plugin-prompt" type="button" hidden><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>复制指令</span></button>
+    </div>
+    <span id="plugin-copy-success" hidden>复制成功，发送给 Agent 吧</span>
+    <span id="plugin-copy-error" hidden>复制失败，请选中指令手动复制。</span>
+    <p class="product-copy-toast" id="plugin-copy-toast" role="status" aria-live="polite" aria-atomic="true"></p>
    </article>
   </section>
  </main>
