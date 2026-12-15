@@ -18,14 +18,15 @@
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/">
 <meta name="color-scheme" content="light">
 <title>Rcoder | AI Data Analysis Agent That Runs R</title>
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" href="../assets/screenshots/previews/surface-en.webp">
 <link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css?v=home-6">
-<script src="../app.js?v=home-5" defer></script>
+<link rel="stylesheet" href="../styles.css?v=home-9">
+<script src="../app.js?v=home-6" defer></script>
 <script src="../composer.js?v=5" defer></script>
 <script src="../hero-typing.js?v=3" defer></script>
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="../models.css?v=3">
-<script src="../models.js?v=2" defer></script>
+<link rel="stylesheet" href="../models.css?v=4">
+<script src="../models.js?v=3" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rcoder">
 <meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/en/">
@@ -43,7 +44,6 @@
 <meta name="twitter:description" content="Rcoder is an AI agent for data analysis with R. Describe a task in plain language and get charts, reports, and code you can inspect, edit, and rerun.">
 <meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
 <meta name="twitter:image:alt" content="Rcoder: One prompt. Real data analysis. The scatterplot shows weight and fuel economy for 32 cars in mtcars.">
-<link rel="stylesheet" href="../subpages.css?v=1">
 <!-- rlocale-assets:start --><link rel="stylesheet" href="../assets/locales/language.css"><script src="../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
 </head>
 <body>
@@ -81,7 +81,7 @@
               <span class="hero-title-sizer" aria-hidden="true" data-hero-line="13"><span class="hero-title-part">Data analysis </span><span class="hero-title-part hero-title-accent">at the speed of thought.</span><span class="hero-title-part"></span></span>
           </h1>
           <div class="hero-intro">
-            <p class="hero-description">Write and run R in your browser. Check the data beside the plot, or connect your AI model to draft scripts and reports.</p>
+            <p class="hero-description">Run R in your browser and see the plots. Connect your AI model to write scripts and reports.</p>
             <div class="actions">
               <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a>
               <a class="button button-quiet" href="#agent-preview">See the demo</a>
@@ -102,7 +102,7 @@
           <div class="gallery-stage" aria-live="polite">
             <figure id="shot-surface">
               <a class="shot-link" href="../assets/screenshots/surface-en.png" aria-label="Enlarge · Terrain">
-                <img src="../assets/screenshots/surface-en.png" width="2112" height="1140" fetchpriority="high" alt="Rcoder in dark mode with the elevation script and its 3D surface plot side by side.">
+                <img src="../assets/screenshots/previews/surface-en.webp" width="1232" height="665" fetchpriority="high" alt="Rcoder in dark mode with the elevation script and its 3D surface plot side by side.">
               </a>
               <figcaption>
                 <div><code>volcano</code> Map 5,307 elevations on Maunga Whau, ranging from 94 to 195 metres.</div>
@@ -111,7 +111,7 @@
             </figure>
             <figure id="shot-iris" hidden>
               <a class="shot-link" href="../assets/screenshots/iris-en.png" aria-label="Enlarge · Species">
-                <img src="../assets/screenshots/iris-en.png" width="2112" height="1140" loading="lazy" alt="Rcoder showing petal length versus width in three species and group means in the console.">
+                <img src="../assets/screenshots/previews/iris-en.webp" width="1232" height="665" loading="lazy" alt="Rcoder showing petal length versus width in three species and group means in the console.">
               </a>
               <figcaption>
                 <div><code>iris</code> Compare petal measurements for 150 flowers. Setosa petals are shorter and narrower in this sample.</div>
@@ -120,7 +120,7 @@
             </figure>
             <figure id="shot-cars" hidden>
               <a class="shot-link" href="../assets/screenshots/cars-en.png" aria-label="Enlarge · Data table">
-                <img src="../assets/screenshots/cars-en.png" width="2112" height="1140" loading="lazy" alt="A CSV table of car models alongside a plot of weight and fuel economy with a fitted line.">
+                <img src="../assets/screenshots/previews/cars-en.webp" width="1232" height="665" loading="lazy" alt="A CSV table of car models alongside a plot of weight and fuel economy with a fitted line.">
               </a>
               <figcaption>
                 <div><code>mtcars</code> Check 32 car models against the CSV. Heavier cars in this sample tend to travel fewer miles per gallon.</div>
@@ -129,7 +129,7 @@
             </figure>
             <figure id="shot-season" hidden>
               <a class="shot-link" href="../assets/screenshots/season-en.png" aria-label="Enlarge · Time series">
-                <img src="../assets/screenshots/season-en.png" width="2112" height="1140" loading="lazy" alt="Monthly passenger totals from 1949 to 1960 in Rcoder, with 1960 highlighted in orange.">
+                <img src="../assets/screenshots/previews/season-en.webp" width="1232" height="665" loading="lazy" alt="Monthly passenger totals from 1949 to 1960 in Rcoder, with 1960 highlighted in orange.">
               </a>
               <figcaption>
                 <div><code>AirPassengers</code> Overlay 12 years of monthly air traffic. The series peaks in July 1960 at 622,000 passengers.</div>
@@ -138,7 +138,7 @@
             </figure>
             <figure id="shot-report" hidden>
               <a class="shot-link" href="../assets/screenshots/report-en.png" aria-label="Enlarge · Report">
-                <img src="../assets/screenshots/report-en.png" width="2112" height="1140" loading="lazy" alt="Markdown report and waiting time histogram generated in Rcoder from Old Faithful eruption records.">
+                <img src="../assets/screenshots/previews/report-en.webp" width="1232" height="665" loading="lazy" alt="Markdown report and waiting time histogram generated in Rcoder from Old Faithful eruption records.">
               </a>
               <figcaption>
                 <div><code>faithful</code> Across 272 records, the average wait was 25.5 minutes longer after eruptions lasting at least three minutes.</div>
@@ -162,22 +162,28 @@
 
   <section class="practice shell" aria-labelledby="practice-heading">
     <div class="practice-grid">
-      <div class="practice-copy">
-        <p class="eyebrow"><span class="eye-line"></span>INTERACTIVE DEMO</p>
-        <h2 id="practice-heading">Try an analysis with the Agent</h2>
-        <p>Pick an example to explore the prompt, R code and results. The demo uses prepared examples.</p>
+      <div class="capabilities" id="capabilities">
+        <h2 id="practice-heading">What can Rcoder help you do?</h2>
+        <ul role="list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h5a4 4 0 0 1 4 4v11a4 4 0 0 0-4-4H3zm18 0h-5a4 4 0 0 0-4 4v11a4 4 0 0 1 4-4h5z"/></svg><h3>Learn R</h3><p>Practice with feedback on errors.</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 9v11M15 9v11"/></svg><h3>Analyze data</h3><p>Ask a question and get R code.</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18M7 15l4-5 4 2 5-6"/><circle cx="11" cy="10" r="1"/><circle cx="20" cy="6" r="1"/></svg><h3>Plot data</h3><p>Build and style plots with ggplot2.</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M7 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2M7 13l3-3 3 2"/></svg><h3>Recreate a chart</h3><p>Apply a reference style to your data.</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg><h3>Write Word reports</h3><p>Combine charts and conclusions.</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18m-1 0v12H4V4m8 12v5m-3 0h6M8 12l3-3 2 2 3-3"/></svg><h3>Create slides</h3><p>Turn results into editable PowerPoint slides.</p></li>
+        </ul>
       </div>
         <section id="agent-preview" class="agent-preview" tabindex="-1" aria-labelledby="agent-preview-title">
           <div class="agent-top">
             <h2 id="agent-preview-title"><img src="../assets/rcoder.svg" alt="" width="25" height="25"> Rcoder Agent</h2>
             <span class="agent-demo">Interactive demo</span>
           </div>
+          <p class="agent-intro">Choose a prompt to see the R code, chart and explanation.</p>
           <form class="agent-form" aria-describedby="agent-privacy">
             <label for="agent-input" class="sr-only">Analysis prompt</label>
             <div class="agent-box">
               <textarea id="agent-input" rows="2" maxlength="400" placeholder="Describe your analysis…">Compare fuel economy by transmission in mtcars. Plot the two groups and calculate their average miles per gallon.</textarea>
               <div class="agent-box-tools">
-                <span class="agent-input-hint">No setup needed</span>
                 <button type="submit" class="agent-send" disabled>
                   <span data-example="Show sample result" data-custom="See how to run">Show sample result</span> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
                 </button>
@@ -214,31 +220,20 @@
         </section>
 
       </div>
-      <section class="capabilities" id="capabilities" aria-labelledby="capabilities-heading">
-        <h2 id="capabilities-heading">What can Rcoder help you do?</h2>
-        <ul class="capability-grid" role="list">
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h5a4 4 0 0 1 4 4v11a4 4 0 0 0-4-4H3zm18 0h-5a4 4 0 0 0-4 4v11a4 4 0 0 1 4-4h5z"/></svg></span><div><h3>Your Personal R Tutor</h3><p>Learn R at your own pace with personalised guidance, hands-on practice, and instant feedback.</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18M7 15l4-5 4 2 5-6"/><circle cx="11" cy="10" r="1"/><circle cx="20" cy="6" r="1"/></svg></span><div><h3>Beautiful Data Visualisations</h3><p>Turn your data into polished, publication-ready visualisations with ggplot2.</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M7 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2M7 13l3-3 3 2"/></svg></span><div><h3>Recreate Any Chart Style</h3><p>Start with a reference image and recreate sophisticated visualisations with R.</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 9v11M15 9v11"/></svg></span><div><h3>Analyse Data in Plain Language</h3><p>Describe what you want to discover. Let Rcoder write the code and run the analysis.</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg></span><div><h3>Generate Professional Reports</h3><p>Bring your findings, figures, and interpretations together in editable Word documents.</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18m-1 0v12H4V4m8 12v5m-3 0h6M8 12l3-3 2 2 3-3"/></svg></span><div><h3>Turn Insights into Presentations</h3><p>Transform analytical results into compelling, editable PowerPoint presentations.</p></div></li>
-        </ul>
-      </section>
   </section>
 
-  <section class="section home-case-section" id="demo" aria-labelledby="demo-heading">
+  <section class="featured" id="demo" aria-labelledby="demo-heading">
     <div class="shell">
-      <div class="section-heading">
-        <div><p class="sub-kicker">Selected examples</p><h2 id="demo-heading">From a question to a result</h2></div>
-        <p>See the chart, inspect the R code, and take the data with you. Start with a task that looks like yours.</p>
+      <div class="featured-heading">
+        <h2 id="demo-heading">Selected examples</h2>
+        <a class="all-examples" href="examples/">All examples <span aria-hidden="true">→</span></a>
       </div>
-      <div class="sub-grid" id="workflow">
-        <a class="sub-card case-tile" href="examples/report/"><span class="case-kind">CSV analysis</span><h3>From CSV checks to a sales briefing</h3><p>Check a sample CSV, analyse the trend, and turn the findings into a report.</p><span class="case-arrow" aria-hidden="true">View example →</span></a>
-        <a class="sub-card case-tile" href="examples/mtcars/"><span class="case-kind">Data exploration</span><h3>Manual or automatic: which cars get better mileage?</h3><p>Explore weight, fuel economy, and transmission type in mtcars.</p><span class="case-arrow" aria-hidden="true">View example →</span></a>
-        <a class="sub-card case-tile" href="examples/iris/"><span class="case-kind">Data visualisation</span><h3>Explore iris with ggplot2</h3><p>Map species to colour to see how petal length and width differ.</p><span class="case-arrow" aria-hidden="true">View example →</span></a>
+      <div class="featured-grid" id="workflow">
+        <a href="examples/report/"><h3>From CSV checks to a quarterly report</h3><p>Check the orders, plot the trend, compare quarters, then assemble a briefing.</p></a>
+        <a href="examples/cox/"><h3>Fit a Cox regression model</h3><p>Use example time-to-event data to fit a model and check its assumptions.</p></a>
+        <a href="examples/ggplot-recreate/"><h3>Recreate a figure in ggplot2</h3><p>Borrow the visual style of a paper-like figure and recreate it with your own data.</p></a>
+        <a href="examples/word-report/"><h3>Turn a sales trend into Word</h3><p>Ask about the trend, then turn the results into an editable Word report.</p></a>
       </div>
-      <div class="sub-actions"><a class="button button-quiet" href="examples/">All examples <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
@@ -255,16 +250,16 @@
         <div class="models-viewport">
           <div class="models-track">
             <ul class="models-list" id="models-list" role="list">
-          <li class="model-tile"><img src="../assets/models/deepseek.svg" width="32" height="32" alt=""> <span>DeepSeek</span></li>
-          <li class="model-tile"><img src="../assets/models/openai.svg" width="32" height="32" alt=""> <span>OpenAI</span></li>
-          <li class="model-tile"><img src="../assets/models/gemini.svg" width="32" height="32" alt=""> <span>Gemini</span></li>
-          <li class="model-tile"><img src="../assets/models/claude.svg" width="32" height="32" alt=""> <span>Claude</span></li>
-          <li class="model-tile"><img src="../assets/models/qwen.svg" width="32" height="32" alt=""> <span>Qwen</span></li>
-          <li class="model-tile"><img src="../assets/models/kimi.svg" width="32" height="32" alt=""> <span>Kimi</span></li>
-          <li class="model-tile"><img src="../assets/models/minimax.svg" width="32" height="32" alt=""> <span>MiniMax</span></li>
-          <li class="model-tile"><img src="../assets/models/zhipu.svg" width="32" height="32" alt=""> <span>Zhipu AI</span></li>
-          <li class="model-tile"><img src="../assets/models/siliconflow.svg" width="32" height="32" alt=""> <span>SiliconFlow</span></li>
-          <li class="model-tile"><img src="../assets/models/ollama.svg" width="32" height="32" alt=""> <span>Ollama</span></li>
+          <li class="model-tile"><img src="../assets/models/deepseek.svg" loading="lazy" width="32" height="32" alt=""> <span>DeepSeek</span></li>
+          <li class="model-tile"><img src="../assets/models/openai.svg" loading="lazy" width="32" height="32" alt=""> <span>OpenAI</span></li>
+          <li class="model-tile"><img src="../assets/models/gemini.svg" loading="lazy" width="32" height="32" alt=""> <span>Gemini</span></li>
+          <li class="model-tile"><img src="../assets/models/claude.svg" loading="lazy" width="32" height="32" alt=""> <span>Claude</span></li>
+          <li class="model-tile"><img src="../assets/models/qwen.svg" loading="lazy" width="32" height="32" alt=""> <span>Qwen</span></li>
+          <li class="model-tile"><img src="../assets/models/kimi.svg" loading="lazy" width="32" height="32" alt=""> <span>Kimi</span></li>
+          <li class="model-tile"><img src="../assets/models/minimax.svg" loading="lazy" width="32" height="32" alt=""> <span>MiniMax</span></li>
+          <li class="model-tile"><img src="../assets/models/zhipu.svg" loading="lazy" width="32" height="32" alt=""> <span>Zhipu AI</span></li>
+          <li class="model-tile"><img src="../assets/models/siliconflow.svg" loading="lazy" width="32" height="32" alt=""> <span>SiliconFlow</span></li>
+          <li class="model-tile"><img src="../assets/models/ollama.svg" loading="lazy" width="32" height="32" alt=""> <span>Ollama</span></li>
             </ul>
           </div>
         </div>
@@ -277,21 +272,18 @@
       <div><h2 id="faq-heading">FAQ</h2></div>
       <div class="faq-list">
         <details open><summary>What is Rcoder? Do I need an API key?</summary><p>Rcoder is an AI agent for data analysis with R. It also offers a workspace where you can run R yourself. The interactive demo and the R console don’t need a key. To analyze your data with the AI Agent, configure an API key for your model provider.</p></details>
-        <details><summary>Where is my API key stored?</summary><p>Rcoder lets you bring your own API key (BYOK). Your key is stored in your current browser and used to authenticate requests to the model service you configure. Use a separate key for Rcoder with only the permissions it needs. Set a short expiry if your provider supports it, and revoke the key when you no longer need it.</p></details>
-        <details><summary>Can Rcoder help me learn R?</summary><p>Yes. Tell Rcoder what you already know and what you want to learn. It can suggest exercises at your level, walk you through your first chart with data you care about, and help you work through errors.</p></details>
         <details><summary>Can I analyze my own reports without knowing R?</summary><p>Yes. Import a CSV and ask in plain language, for example: “Summarize sales by month and plot the trend.” Rcoder Agent can write and run the R code and make the chart. You can check it against your data.</p></details>
         <details><summary>How can I tell if the results are reliable?</summary><p>When Agent runs an analysis, R computes the numbers and generates the charts. You can inspect the code and output, make changes, and rerun it. AI can still misread a column, choose the wrong method, or misinterpret the output. Double-check important conclusions.</p></details>
-        <details><summary>Does Rcoder support DeepSeek?</summary><p>Yes. Rcoder also supports providers such as OpenAI, Claude, and Gemini. Set up a provider to use Agent. No model API key is needed to run R manually.</p></details>
-        <details><summary>Can I use Rcoder with RStudio?</summary><p>Yes. Import R scripts and data files from RStudio into Rcoder, or export a project ZIP from Rcoder, unzip it, and open the <code>.Rproj</code> file in RStudio. Some R packages may need to be installed in the new environment.</p></details>
-        <details><summary>Where are projects saved? Can I switch browsers?</summary><p>Project files are stored in your current browser by default. Before switching browsers, devices, or domains, export a ZIP and check that you can open it in the new environment. The ZIP contains project files, not the entire workspace state.</p></details>
-        <details><summary>Where does my data go when I use Agent?</summary><p>Agent sends requests to the model provider you configure. This can include your prompt and any attachments or project content included in the request. Check the provider’s policies and your data requirements before using sensitive data.</p></details>
+        <details><summary>Where is my key stored and who receives my data?</summary><p>The web app stores your API key in this browser. Agent sends prompts and any included files or project content to your model provider. Check its policies and your permissions before using sensitive data.</p></details>
+        <details><summary>How do I back up a project or open it in RStudio?</summary><p>Web projects stay in this browser. Export a project ZIP before changing browsers, devices or domains. Unzip it and open the .Rproj file in RStudio. Install any missing packages.</p></details>
+        <details><summary>Should I use Rcoder Web or the DSH plugin?</summary><p>Use Rcoder Web to analyze tables, make charts or write reports in your browser. If you already use DeepSeek Harness and want to recreate charts with local R, choose the Rcoder Charts plugin.</p></details>
       </div>
     </div>
   </section>
 
   <section class="closing" aria-labelledby="closing-heading">
     <div class="shell"><div class="closing-card">
-      <div><h2 id="closing-heading">Start your next data analysis project with Rcoder.</h2></div>
+      <div><h2 id="closing-heading">Start with a question</h2></div>
       <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">Open workspace</a>
     </div></div>
   </section>

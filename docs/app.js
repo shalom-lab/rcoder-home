@@ -19,6 +19,7 @@
 
   function select(i) {
     index = (i + figures.length) % figures.length;
+    figures[index].querySelector('img').loading = 'eager';
     figures.forEach((figure, n) => {
       figure.hidden = n !== index;
       if (n === index) choices[n].setAttribute('aria-current', 'true');
@@ -28,8 +29,9 @@
   }
 
   function renderViewer() {
-    const image = figures[index].querySelector('img').cloneNode();
-    image.loading = 'eager';
+    const image = new Image(2112, 1140);
+    image.alt = figures[index].querySelector('img').alt;
+    image.src = choices[index].href;
     zoom.replaceChildren(image);
     setZoom(false);
     viewer.querySelector('.viewer-tools span').textContent =
@@ -46,6 +48,27 @@
       select(i);
     });
   });
+  const stage = gallery.querySelector('.gallery-stage');
+  let start;
+  stage.addEventListener('touchstart', event => {
+    start = event.touches.length === 1 && event.target.closest('.shot-link') ? event.touches[0] : null;
+  }, { passive: true });
+  stage.addEventListener('touchcancel', () => { start = null; });
+  stage.addEventListener('touchend', event => {
+    if (!start) return;
+    const dx = event.changedTouches[0].clientX - start.clientX;
+    const dy = event.changedTouches[0].clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) > Math.max(48, Math.abs(dy) * 1.5)) {
+      if (event.cancelable) event.preventDefault();
+      select(index + (dx < 0 ? 1 : -1));
+    } else if (Math.hypot(dx, dy) < 8 && viewer.showModal && event.cancelable) {
+      // Handle a tap once, including when the browser suppresses clicks after a swipe.
+      event.preventDefault();
+      openViewer();
+    }
+  }, { passive: false });
+
   if (!viewer.showModal) return;
   expand.hidden = false;
   expand.addEventListener('click', openViewer);
@@ -53,7 +76,7 @@
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
       event.preventDefault();
-      openViewer();
+      if (!viewer.open) openViewer();
     });
   });
   viewer.querySelector('[data-close]').addEventListener('click', () => viewer.close());

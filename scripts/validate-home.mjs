@@ -1,6 +1,26 @@
 import assert from 'node:assert/strict';
-import { readFileSync, statSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
+
+// Only the two localized product demos belong in the public Pages artifact.
+const demos = ['web-zh', 'web-en', 'charts-zh', 'charts-en'];
+const publishedMedia = readdirSync('docs', { recursive: true })
+  .map(path => path.replaceAll('\\', '/'))
+  .filter(path => /\.(mp4|gif|vtt|webm|mov|exe)$/i.test(path));
+assert.deepEqual(publishedMedia.sort(),
+  demos.flatMap(name => ['mp4', 'vtt'].map(ext => `assets/products/${name}.${ext}`)).sort());
+for (const name of demos) {
+  const path = 'docs/assets/products/' + name;
+  const video = readFileSync(path + '.mp4');
+  assert.ok(video.length < 3 * 1024 * 1024, name + ' exceeds 3 MiB');
+  assert.equal(video.toString('ascii', 4, 8), 'ftyp', name);
+  assert.ok(video.indexOf('moov') > 0 && video.indexOf('moov') < video.indexOf('mdat'), name);
+  assert.ok(statSync(path + '.webp').size < 100 * 1024, name + ' cover exceeds 100 KiB');
+  const captions = readFileSync(path + '.vtt', 'utf8');
+  assert.match(captions, /^WEBVTT/);
+  assert.equal(captions.match(/ --> /g)?.length, 10, name);
+}
+console.log('Checked product media, cover sizes, MP4 fast start and captions.');
 
 const expected = ['deepseek','openai','gemini','claude','qwen','kimi','minimax','zhipu','siliconflow','ollama'];
 for (const page of ['docs/index.html', 'docs/en/index.html']) {
@@ -28,12 +48,8 @@ for (const page of ['docs/index.html', 'docs/en/index.html']) {
   assert.equal(image.pathname.split('/').at(-1),page.includes('/en/') ? 'share-mtcars-en.jpg' : 'share-mtcars-zh.jpg',page);
   assert.ok(statSync(resolve('docs/assets',image.pathname.split('/').at(-1))).size > 0,page);
   assert.ok(meta.description && meta['og:title'] && meta['og:description'] && meta['og:image:alt'],page);
-  const titles = [...html.matchAll(/data-hero-line="(\d+)"[^>]*>(.*?)<\/span>\s*(?:\r?\n|$)/g)];
-  assert.deepEqual(titles.map(m => Number(m[1])), Array.from({length:14}, (_,i) => i), page);
-  const full = titles.map(m => m[2].replace(/<[^>]+>/g, '').trim());
-  assert.equal(new Set(full).size, 14, page);
 }
-console.log('Both locales: share metadata and artwork, ten named model brands, and 14 unique hero lines.');
+console.log('Both locales: share metadata and artwork, ten named model brands.');
 
 const sampleChart = readFileSync('docs/assets/mtcars-chart.svg', 'utf8');
 assert.equal([...sampleChart.matchAll(/fill-opacity="\.86"/g)].length, 32);
@@ -109,7 +125,6 @@ for (const path of ['examples/', 'en/examples/']) {
 }
 for (const path of ['', 'en/']) {
   const html = content.get(path);
-  for (const slug of ['mtcars','report','iris']) assert.ok(html.includes(`href="examples/${slug}/"`), slug);
   assert.match(html, /id="agent-preview"/);
   assert.equal([...html.matchAll(/data-scene="\d+"/g)].length, 4);
   assert.ok(html.indexOf('id="demo"') < html.indexOf('id="models"'), path);
@@ -127,7 +142,18 @@ for (const route of ['', 'about/', 'products/', 'examples/', ...slugs.map(slug =
   for (const loc of locales) {
     const at = (loc === 'zh-CN' ? '' : loc + '/') + route;
     const raw = readFileSync(resolve('docs', at, 'index.html'), 'utf8');
-    if (!route) validateGallery(raw, loc, at);
+    if (!route) validateHomepage(raw, loc, at);
+    if (slugs.some(slug => route === `examples/${slug}/`)) {
+      const index = readFileSync(resolve('docs', at, '../index.html'), 'utf8');
+      const entries = [...index.matchAll(/class="case-card-link" href="([^"]+)"[\s\S]*?<h2>(.*?)<\/h2>/g)];
+      const directory = raw.match(/<ol id="case-list">([\s\S]*?)<\/ol>/)?.[1];
+      assert.ok(directory, at);
+      const items = [...directory.matchAll(/<a href="\.\.\/([^"]+)"( aria-current="page")?>([^<]+)<\/a>/g)];
+      assert.deepEqual(items.map(m => m[1]), slugs.map(slug => slug + '/'), at);
+      assert.deepEqual(items.map(m => m[3]), entries.map(m => m[2]), at);
+      assert.deepEqual(items.filter(m => m[2]).map(m => 'examples/' + m[1]), [route], at);
+      assert.doesNotMatch(raw, /class="case-related"/);
+    }
     const url = new URL(at, origin);
     assert.equal(raw.match(/<html lang="([^"]+)"/)?.[1], language(loc), at);
     assert.ok(raw.includes('content="noindex, follow"'), at);
@@ -139,7 +165,19 @@ for (const route of ['', 'about/', 'products/', 'examples/', ...slugs.map(slug =
       assert.ok(!raw.includes('href="#ggplot-details"'), at);
       assert.match(raw, /<article class="sub-card product-card" id="ggplot-details" aria-labelledby="ggplot-heading">[\s\S]*?id="copy-plugin-prompt"[\s\S]*?<\/article>/, at);
       assert.ok(raw.includes("DeepSeek Harness"), at);
-      assert.ok(raw.includes('<h2 id="ggplot-heading">dsh-rcoder-ggplot</h2>'), at);
+      assert.match(raw, /<h2 id="ggplot-heading">Rcoder[^<]+<span>[^<]*DSH[^<]*<\/span><\/h2>/, at);
+      assert.match(raw, /id="plugin-install-prompt">[^<]*dsh-rcoder-ggplot[^<]*<\/p>/, at);
+      assert.ok(raw.includes('<code>dsh-rcoder-ggplot</code>'), at);
+      const film = ['zh-CN','zh-hant'].includes(loc) ? 'zh' : 'en';
+      const videos = [...raw.matchAll(/class="product-media" href="[^"]*assets\/products\/([^"]+)\.mp4" type="video\/mp4"/g)];
+      assert.deepEqual(videos.map(m => m[1]), ['web-' + film, 'charts-' + film], at);
+      assert.deepEqual([...raw.matchAll(/<time datetime="PT(\d+)S"/g)].map(m => +m[1]), [film === 'zh' ? 50 : 46, 29], at);
+      for (const [, name] of videos) {
+        assert.ok(raw.includes('assets/products/' + name + '.webp"'), at);
+      }
+      assert.ok(raw.includes('assets/screenshots/surface-' + (loc === 'zh-CN' ? 'zh' : loc) + '.png"'), at);
+      assert.doesNotMatch(raw, /Rcoder PC|\.exe\b|\/series\//i, at);
+      assert.doesNotMatch(raw, /<video\b|src="[^"]+\.mp4"/i, at);
       assert.equal((raw.match(/<header\b[\s\S]*?<\/header>/)?.[0].match(/<a[^>]+aria-current="page"/g) ?? []).length, 1, at);
     }
     const menu = raw.match(/<details class="locale-picker"[^>]*>([\s\S]+?)<\/details>/)?.[1];
@@ -160,7 +198,19 @@ console.log(`Verified ${locales.length * (4 + slugs.length)} landing pages acros
 
 await import('./validate-language.mjs');
 
-function validateGallery(html, locale, path) {
+function validateHomepage(html, locale, path) {
+  const titles = [...html.matchAll(/data-hero-line="(\d+)"[^>]*>(.*?)<\/span>\s*(?:\r?\n|$)/g)];
+  assert.deepEqual(titles.map(m => Number(m[1])), Array.from({length:14}, (_,i) => i), locale);
+  const full = titles.map(m => m[2].replace(/<[^>]+>/g, '').trim());
+  assert.equal(new Set(full).size, 14, locale);
+  const overview = html.match(/<div class="capabilities" id="capabilities">([\s\S]*?)<\/div>/)?.[1];
+  assert.ok(overview, locale);
+  assert.equal([...overview.matchAll(/<li><svg[^>]*>[\s\S]*?<\/svg><h3>[^<]+<\/h3><p>[^<]+<\/p><\/li>/g)].length, 6, locale);
+  assert.doesNotMatch(overview, /<(?:a|button)\b|\b(?:href|tabindex|onclick)=/i, locale);
+  const featured = html.match(/id="workflow">([\s\S]*?)<\/div>/)[1];
+  assert.deepEqual([...featured.matchAll(/href="examples\/([^/]+)\/"/g)].map(m => m[1]),
+    ['report', 'cox', 'ggplot-recreate', 'word-report'], locale);
+  assert.equal([...html.matchAll(/<details[^>]*><summary>/g)].length, 6, locale);
   const lang = locale === 'zh-CN' ? 'zh' : locale;
   const root = (path ? '../' : '') + 'assets/screenshots/';
   const shots = [...html.matchAll(/<figure id="shot-([a-z]+)"[^>]*>([\s\S]*?)<\/figure>/g)];
@@ -170,7 +220,14 @@ function validateGallery(html, locale, path) {
     const image = root + id + '-' + lang + '.png';
     const script = root + (id === 'report' ? 'report-' + lang : id) + '.R';
     assert.ok(html.includes('href="' + image + '" aria-controls="shot-' + id + '"'), image);
-    assert.ok(figure.includes('src="' + image + '"') && figure.includes('href="' + image + '"'), image);
+    const preview = root + 'previews/' + id + '-' + lang + '.webp';
+    const webp = readFileSync(resolve('docs', path, preview));
+    assert.equal(webp.toString('ascii', 8, 12), 'WEBP', preview);
+    assert.equal(webp.toString('ascii', 12, 16), 'VP8 ', preview);
+    assert.deepEqual([webp.readUInt16LE(26) & 0x3fff, webp.readUInt16LE(28) & 0x3fff], [1232, 665], preview);
+    assert.ok(webp.length < 150 * 1024, preview);
+    if (!i) assert.ok(html.includes('fetchpriority="high" href="' + preview + '"'), preview);
+    assert.ok(figure.includes('src="' + preview + '" width="1232" height="665"') && figure.includes('href="' + image + '"'), image);
     assert.match(figure, /alt="[^"]+"/);
     assert.ok(figure.includes(i ? 'loading="lazy"' : 'fetchpriority="high"'), image);
     const png = readFileSync(resolve('docs', path, image));
@@ -180,4 +237,4 @@ function validateGallery(html, locale, path) {
     assert.match(readFileSync(resolve('docs', path, script), 'utf8'), /datasets::/);
   }
 }
-console.log('Workspace gallery: 5 original captures and runnable script links in each of 10 locales.');
+console.log('All 10 homepages: 14 unique titles, 6 static capabilities, 4 examples, 6 FAQs and 5 WebP previews with PNG originals and R scripts.');

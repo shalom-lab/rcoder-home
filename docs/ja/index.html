@@ -18,14 +18,15 @@
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/">
 <meta name="color-scheme" content="light">
 <title>Rcoder｜Rを動かすデータ分析AIエージェント</title>
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" href="../assets/screenshots/previews/surface-ja.webp">
 <link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css?v=home-6">
-<script src="../app.js?v=home-5" defer></script>
+<link rel="stylesheet" href="../styles.css?v=home-9">
+<script src="../app.js?v=home-6" defer></script>
 <script src="../composer.js?v=5" defer></script>
 <script src="../hero-typing.js?v=3" defer></script>
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="../models.css?v=3">
-<script src="../models.js?v=2" defer></script>
+<link rel="stylesheet" href="../models.css?v=4">
+<script src="../models.js?v=3" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rcoder">
 <meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/ja/">
@@ -42,7 +43,6 @@
 <meta name="twitter:description" content="RcoderはRでデータ分析を行うAIエージェントです。やりたいことを普段の言葉で伝えるだけで、グラフ、レポート、確認・編集・再実行できるコードが手に入ります。">
 <meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-en.jpg">
 <meta name="twitter:image:alt" content="Rcoder：ひとことで、本物のデータ分析。散布図はmtcarsの32車種の車重と燃費を示します。">
-<link rel="stylesheet" href="../subpages.css?v=1">
 <meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="zh_TW"><meta property="og:locale:alternate" content="ko_KR"><!-- rlocale-assets:start --><link rel="stylesheet" href="../assets/locales/language.css"><script src="../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
 </head>
 <body>
@@ -81,7 +81,7 @@
               <span class="hero-title-sizer" aria-hidden="true" data-hero-line="13"><span class="hero-title-part">思いついたら </span><span class="hero-title-part hero-title-accent">すぐに分析。</span><span class="hero-title-part"></span></span>
           </h1>
           <div class="hero-intro">
-            <p class="hero-description">ブラウザで R を実行し、データとグラフを並べて確認。お使いの AI モデルと接続すれば、スクリプトやレポートの作成も支援します。</p>
+            <p class="hero-description">ブラウザで R を実行し、グラフを確認。お使いの AI モデルを接続して、スクリプトやレポートを作成できます。</p>
             <div class="actions">
               <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">ワークスペースを開く</a>
               <a class="button button-quiet" href="#agent-preview">デモを見る</a>
@@ -102,7 +102,7 @@
           <div class="gallery-stage" aria-live="polite">
             <figure id="shot-surface">
               <a class="shot-link" href="../assets/screenshots/surface-ja.png" aria-label="地形を拡大">
-                <img src="../assets/screenshots/surface-ja.png" width="2112" height="1140" fetchpriority="high" alt="ダークモードの Rcoder に標高データのスクリプトと三次元の地形図を並べて表示。">
+                <img src="../assets/screenshots/previews/surface-ja.webp" width="1232" height="665" fetchpriority="high" alt="ダークモードの Rcoder に標高データのスクリプトと三次元の地形図を並べて表示。">
               </a>
               <figcaption>
                 <div><code>volcano</code> 標高 94～195 m の測定点 5,307 個からマウンガファウの地形を再現しました。</div>
@@ -111,7 +111,7 @@
             </figure>
             <figure id="shot-iris" hidden>
               <a class="shot-link" href="../assets/screenshots/iris-ja.png" aria-label="種の比較を拡大">
-                <img src="../assets/screenshots/iris-ja.png" width="2112" height="1140" loading="lazy" alt="アヤメ 3 種の花弁の長さと幅を示す散布図と、コンソール上の種別平均。">
+                <img src="../assets/screenshots/previews/iris-ja.webp" width="1232" height="665" loading="lazy" alt="アヤメ 3 種の花弁の長さと幅を示す散布図と、コンソール上の種別平均。">
               </a>
               <figcaption>
                 <div><code>iris</code> 150 個の花を比較すると、この標本ではセトサの花弁が短く、幅も狭いことがわかります。</div>
@@ -120,7 +120,7 @@
             </figure>
             <figure id="shot-cars" hidden>
               <a class="shot-link" href="../assets/screenshots/cars-ja.png" aria-label="データ表を拡大">
-                <img src="../assets/screenshots/cars-ja.png" width="2112" height="1140" loading="lazy" alt="車種別の CSV と、車重と燃費の関係を回帰直線付きで示した散布図。">
+                <img src="../assets/screenshots/previews/cars-ja.webp" width="1232" height="665" loading="lazy" alt="車種別の CSV と、車重と燃費の関係を回帰直線付きで示した散布図。">
               </a>
               <figcaption>
                 <div><code>mtcars</code> 32 車種の CSV と照合すると、重い車ほど 1 ガロンで走れる距離が短い傾向にあります。</div>
@@ -129,7 +129,7 @@
             </figure>
             <figure id="shot-season" hidden>
               <a class="shot-link" href="../assets/screenshots/season-ja.png" aria-label="時系列を拡大">
-                <img src="../assets/screenshots/season-ja.png" width="2112" height="1140" loading="lazy" alt="1949～1960 年の月別旅客数。1960 年をオレンジ色で強調。">
+                <img src="../assets/screenshots/previews/season-ja.webp" width="1232" height="665" loading="lazy" alt="1949～1960 年の月別旅客数。1960 年をオレンジ色で強調。">
               </a>
               <figcaption>
                 <div><code>AirPassengers</code> 12 年分の月別旅客数を重ねて表示。ピークは 1960 年 7 月の 62 万 2 千人です。</div>
@@ -138,7 +138,7 @@
             </figure>
             <figure id="shot-report" hidden>
               <a class="shot-link" href="../assets/screenshots/report-ja.png" aria-label="レポートを拡大">
-                <img src="../assets/screenshots/report-ja.png" width="2112" height="1140" loading="lazy" alt="オールド・フェイスフル間欠泉の噴出記録から作成した Markdown レポートと待ち時間のヒストグラム。">
+                <img src="../assets/screenshots/previews/report-ja.webp" width="1232" height="665" loading="lazy" alt="オールド・フェイスフル間欠泉の噴出記録から作成した Markdown レポートと待ち時間のヒストグラム。">
               </a>
               <figcaption>
                 <div><code>faithful</code> 272 件の記録では、噴出が 3 分以上続いた場合、次の噴出までの待ち時間は 3 分未満のときより平均 25.5 分長くなりました。</div>
@@ -162,22 +162,28 @@
 
   <section class="practice shell" aria-labelledby="practice-heading">
     <div class="practice-grid">
-      <div class="practice-copy">
-        <p class="eyebrow"><span class="eye-line"></span>体験デモ</p>
-        <h2 id="practice-heading">エージェントで分析を体験</h2>
-        <p>例を選んで、指示文、R コード、分析結果を確認できます。デモには事前に用意した結果を使っています。</p>
+      <div class="capabilities" id="capabilities">
+        <h2 id="practice-heading">Rcoder でできること</h2>
+        <ul role="list">
+          <li><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h5a4 4 0 0 1 4 4v11a4 4 0 0 0-4-4H3zm18 0h-5a4 4 0 0 0-4 4v11a4 4 0 0 1 4-4h5z"></path></svg><h3>Rを学ぶ</h3><p>練習しながらエラーの原因を理解。</p></li>
+          <li><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M3 14h18M9 9v11M15 9v11"></path></svg><h3>データ分析</h3><p>質問から R コードを生成。</p></li>
+          <li><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18M7 15l4-5 4 2 5-6"></path><circle cx="11" cy="10" r="1"></circle><circle cx="20" cy="6" r="1"></circle></svg><h3>グラフ作成</h3><p>ggplot2 で描画し、書式を調整。</p></li>
+          <li><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2"></rect><path d="M7 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2M7 13l3-3 3 2"></path></svg><h3>グラフの再現</h3><p>手本のスタイルを自分のデータに適用。</p></li>
+          <li><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"></path></svg><h3>Word レポート</h3><p>図表と結論を文書にまとめる。</p></li>
+          <li><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18m-1 0v12H4V4m8 12v5m-3 0h6M8 12l3-3 2 2 3-3"></path></svg><h3>スライド作成</h3><p>結果を編集可能な PowerPoint 資料に。</p></li>
+        </ul>
       </div>
         <section id="agent-preview" class="agent-preview" tabindex="-1" aria-labelledby="agent-preview-title">
           <div class="agent-top">
             <h2 id="agent-preview-title"><img src="../assets/rcoder.svg" alt="" width="25" height="25"> Rcoder Agent</h2>
             <span class="agent-demo">体験デモ</span>
           </div>
+          <p class="agent-intro">例を選ぶと、R コード、グラフ、解説を確認できます。</p>
           <form class="agent-form" aria-describedby="agent-privacy">
             <label for="agent-input" class="sr-only">分析したいこと</label>
             <div class="agent-box">
               <textarea id="agent-input" rows="2" maxlength="400" placeholder="分析したいことを入力…">mtcarsで変速方式別に燃費を比べて。2つのグループをグラフにして、1ガロン当たりの平均走行距離も求めて。</textarea>
               <div class="agent-box-tools">
-                <span class="agent-input-hint">設定不要</span>
                 <button type="submit" class="agent-send" disabled>
                   <span data-example="サンプル結果を表示" data-custom="実行方法を見る">サンプル結果を表示</span> <svg aria-hidden="true" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"></path></svg>
                 </button>
@@ -214,31 +220,20 @@
         </section>
 
       </div>
-      <section class="capabilities" id="capabilities" aria-labelledby="capabilities-heading">
-        <h2 id="capabilities-heading">Rcoderでできること</h2>
-        <ul class="capability-grid" role="list">
-          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h5a4 4 0 0 1 4 4v11a4 4 0 0 0-4-4H3zm18 0h-5a4 4 0 0 0-4 4v11a4 4 0 0 1 4-4h5z"></path></svg></span><div><h3>あなた専用のRチューター</h3><p>自分のペースでRを学べます。レベルに合った解説や練習問題、すぐに得られるフィードバックを活用しましょう。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18M7 15l4-5 4 2 5-6"></path><circle cx="11" cy="10" r="1"></circle><circle cx="20" cy="6" r="1"></circle></svg></span><div><h3>データを美しく可視化</h3><p>ggplot2で、論文や発表に使える見やすい図を作ります。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2"></rect><path d="M7 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2M7 13l3-3 3 2"></path></svg></span><div><h3>参考図のスタイルを再現</h3><p>参考画像をもとに、Rで複雑な図も再現できます。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M3 14h18M9 9v11M15 9v11"></path></svg></span><div><h3>普段の言葉でデータ分析</h3><p>知りたいことを伝えると、Rcoderがコードを書いて分析を実行します。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"></path></svg></span><div><h3>分析レポートを作成</h3><p>発見、図、解釈を編集可能なWord文書にまとめます。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18m-1 0v12H4V4m8 12v5m-3 0h6M8 12l3-3 2 2 3-3"></path></svg></span><div><h3>発見をプレゼン資料に</h3><p>分析結果を、編集可能で伝わりやすいPowerPoint資料にまとめます。</p></div></li>
-        </ul>
-      </section>
   </section>
 
-  <section class="section home-case-section" id="demo" aria-labelledby="demo-heading">
+  <section class="featured" id="demo" aria-labelledby="demo-heading">
     <div class="shell">
-      <div class="section-heading">
-        <div><p class="sub-kicker">おすすめの作例</p><h2 id="demo-heading">問いから結果へ</h2></div>
-        <p>グラフを見て、Rコードを確認し、データを持ち出しましょう。自分の課題に近い作例から始められます。</p>
+      <div class="featured-heading">
+        <h2 id="demo-heading">おすすめの作例</h2>
+        <a class="all-examples" href="examples/">すべての作例 <span aria-hidden="true">→</span></a>
       </div>
-      <div class="sub-grid" id="workflow">
-        <a class="sub-card case-tile" href="examples/report/"><span class="case-kind">CSV分析</span><h3>CSVの確認から売上の報告まで</h3><p>サンプルCSVを確認し、推移を分析して、結果をレポートにまとめます。</p><span class="case-arrow" aria-hidden="true">作例を見る →</span></a>
-        <a class="sub-card case-tile" href="examples/mtcars/"><span class="case-kind">データ探索</span><h3>MT車とAT車、どちらが低燃費？</h3><p>mtcarsで車重、燃費、変速方式の関係を見てみます。</p><span class="case-arrow" aria-hidden="true">作例を見る →</span></a>
-        <a class="sub-card case-tile" href="examples/iris/"><span class="case-kind">データ可視化</span><h3>ggplot2でirisを可視化</h3><p>種ごとに色を変え、花弁の長さと幅の違いを見ます。</p><span class="case-arrow" aria-hidden="true">作例を見る →</span></a>
+      <div class="featured-grid" id="workflow">
+        <a href="examples/report/"><h3>CSVの確認から四半期レポートまで</h3><p>注文データを確認し、推移の可視化、四半期の比較、要点の整理まで進めます。</p></a>
+        <a href="examples/cox/"><h3>Cox回帰モデルを当てはめる</h3><p>サンプルの生存時間データを使い、モデルを当てはめて仮定を確認します。</p></a>
+        <a href="examples/ggplot-recreate/"><h3>ggplot2で図を再現する</h3><p>論文風の図を参考に、手持ちのデータで同じ見せ方を再現します。</p></a>
+        <a href="examples/word-report/"><h3>売上推移をWordにまとめる</h3><p>売上の傾向を調べ、結果を編集できるWordレポートにします。</p></a>
       </div>
-      <div class="sub-actions"><a class="button button-quiet" href="examples/">すべての作例 <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
@@ -255,16 +250,16 @@
         <div class="models-viewport">
           <div class="models-track">
             <ul class="models-list" id="models-list" role="list">
-          <li class="model-tile"><img src="../assets/models/deepseek.svg" width="32" height="32" alt=""> <span>DeepSeek</span></li>
-          <li class="model-tile"><img src="../assets/models/openai.svg" width="32" height="32" alt=""> <span>OpenAI</span></li>
-          <li class="model-tile"><img src="../assets/models/gemini.svg" width="32" height="32" alt=""> <span>Gemini</span></li>
-          <li class="model-tile"><img src="../assets/models/claude.svg" width="32" height="32" alt=""> <span>Claude</span></li>
-          <li class="model-tile"><img src="../assets/models/qwen.svg" width="32" height="32" alt=""> <span>Qwen</span></li>
-          <li class="model-tile"><img src="../assets/models/kimi.svg" width="32" height="32" alt=""> <span>Kimi</span></li>
-          <li class="model-tile"><img src="../assets/models/minimax.svg" width="32" height="32" alt=""> <span>MiniMax</span></li>
-          <li class="model-tile"><img src="../assets/models/zhipu.svg" width="32" height="32" alt=""> <span>智譜AI</span></li>
-          <li class="model-tile"><img src="../assets/models/siliconflow.svg" width="32" height="32" alt=""> <span>SiliconFlow</span></li>
-          <li class="model-tile"><img src="../assets/models/ollama.svg" width="32" height="32" alt=""> <span>Ollama</span></li>
+          <li class="model-tile"><img src="../assets/models/deepseek.svg" loading="lazy" width="32" height="32" alt=""> <span>DeepSeek</span></li>
+          <li class="model-tile"><img src="../assets/models/openai.svg" loading="lazy" width="32" height="32" alt=""> <span>OpenAI</span></li>
+          <li class="model-tile"><img src="../assets/models/gemini.svg" loading="lazy" width="32" height="32" alt=""> <span>Gemini</span></li>
+          <li class="model-tile"><img src="../assets/models/claude.svg" loading="lazy" width="32" height="32" alt=""> <span>Claude</span></li>
+          <li class="model-tile"><img src="../assets/models/qwen.svg" loading="lazy" width="32" height="32" alt=""> <span>Qwen</span></li>
+          <li class="model-tile"><img src="../assets/models/kimi.svg" loading="lazy" width="32" height="32" alt=""> <span>Kimi</span></li>
+          <li class="model-tile"><img src="../assets/models/minimax.svg" loading="lazy" width="32" height="32" alt=""> <span>MiniMax</span></li>
+          <li class="model-tile"><img src="../assets/models/zhipu.svg" loading="lazy" width="32" height="32" alt=""> <span>智譜AI</span></li>
+          <li class="model-tile"><img src="../assets/models/siliconflow.svg" loading="lazy" width="32" height="32" alt=""> <span>SiliconFlow</span></li>
+          <li class="model-tile"><img src="../assets/models/ollama.svg" loading="lazy" width="32" height="32" alt=""> <span>Ollama</span></li>
             </ul>
           </div>
         </div>
@@ -277,21 +272,18 @@
       <div><h2 id="faq-heading">よくある質問</h2></div>
       <div class="faq-list">
         <details open><summary>Rcoderとは何ですか？ APIキーは必要ですか？</summary><p>RcoderはRでデータ分析を行うAIエージェントです。自分でRを実行できるワークスペースもあります。体験デモとRコンソールはキー不要で、AIエージェントにデータ分析を頼む場合はモデル提供元のAPIキーを設定します。</p></details>
-        <details><summary>APIキーはどこに保存されますか？</summary><p>Rcoderでは、自分のAPIキーを使えます（BYOK）。キーは今使っているブラウザーに保存され、設定したモデル提供元への認証に使われます。Rcoder専用のキーを必要最小限の権限で作り、できれば有効期限を短く設定し、使わなくなったら失効させてください。</p></details>
-        <details><summary>Rの学習に使えますか？</summary><p>はい。知っていることと学びたいことをRcoderに伝えてください。レベルに合う練習を提案し、関心のあるデータで最初のグラフを作る手順や、エラーの対処を案内します。</p></details>
         <details><summary>Rを知らなくても、手元のデータを分析できますか？</summary><p>はい。たとえばCSVを取り込み「月ごとに売上を集計して、推移をグラフにして」と頼めます。Rcoder AgentがRコードを書いて実行し、グラフを作ります。元のデータと照らし合わせて確認できます。</p></details>
         <details><summary>結果が信頼できるか、どう確かめますか？</summary><p>エージェントが分析するとき、数値の計算やグラフの生成を行うのはRです。コードと出力を確認・編集し、再実行できます。ただし、AIが列や手法を選び間違えたり、結果を読み違えたりすることはあります。重要な結論は必ず再確認してください。</p></details>
-        <details><summary>DeepSeekに対応していますか？</summary><p>はい。OpenAI、Claude、Geminiなどにも対応します。AIエージェントを使うには提供元を設定してください。手動でRを実行するだけなら、モデルのAPIキーは不要です。</p></details>
-        <details><summary>RStudioと併用できますか？</summary><p>はい。RStudioのRスクリプトやデータをRcoderに読み込めます。逆に、RcoderからプロジェクトをZIPで書き出して解凍し、 <code>.Rproj</code> ファイルをRStudioで開けます。新しい環境では一部のRパッケージのインストールが必要になることがあります。</p></details>
-        <details><summary>プロジェクトはどこに保存されますか？ ブラウザーを変えられますか？</summary><p>プロジェクトファイルは既定で今使っているブラウザーに保存されます。ブラウザー、端末、ドメインを変更する前に、ZIPで書き出して新しい環境で開けることを確認してください。ZIPに含まれるのはプロジェクトファイルで、ワークスペース全体の状態ではありません。</p></details>
-        <details><summary>AIエージェントを使うと、データはどこに送られますか？</summary><p>リクエストは設定したモデル提供元に送られます。入力文や、リクエストに添付したファイル・プロジェクトの内容が含まれる場合があります。機密データを扱う前に、提供元の規約とご自身のデータ管理要件を確認してください。</p></details>
+        <details><summary>キーの保存先とデータの送信先は？</summary><p>Web 版では API キーをこのブラウザに保存します。Agent はプロンプトと、リクエストに含まれるファイルやプロジェクトの内容を設定したモデル提供元に送信します。機密データを扱う前に利用規約と権限をご確認ください。</p></details>
+        <details><summary>プロジェクトをバックアップしたり RStudio で開いたりするには？</summary><p>Web 版のプロジェクトはこのブラウザに保存されます。ブラウザ、端末、ドメインを変更する前に ZIP でエクスポートしてください。解凍後、RStudio で .Rproj ファイルを開き、不足しているパッケージをインストールします。</p></details>
+        <details><summary>Web 版と DSH プラグイン、どちらを選べばよいですか？</summary><p>表の分析やグラフ、レポートの作成にはブラウザで使える Rcoder Web が便利です。DeepSeek Harness でローカルの R を使ってグラフを再現するには Rcoder グラフをお選びください。</p></details>
       </div>
     </div>
   </section>
 
   <section class="closing" aria-labelledby="closing-heading">
     <div class="shell"><div class="closing-card">
-      <div><h2 id="closing-heading">次のデータ分析をRcoderで始めましょう。</h2></div>
+      <div><h2 id="closing-heading">質問から始めましょう</h2></div>
       <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">ワークスペースを開く</a>
     </div></div>
   </section>

@@ -21,7 +21,7 @@
 <link rel="icon" href="../../../assets/rcoder.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../../styles.css">
 <link rel="stylesheet" href="../../../subpages.css">
-<link rel="stylesheet" href="../../../assets/case-pages.css?v=4">
+<link rel="stylesheet" href="../../../assets/case-pages.css?v=5">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rcoder">
 <meta property="og:locale" content="zh_TW">
@@ -35,7 +35,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-en.jpg">
-<script src="../../../assets/case-chat.js?v=5" defer></script>
+<script src="../../../assets/case-chat.js?v=6" defer></script>
 <meta property="og:locale:alternate" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="ru_RU"><meta property="og:locale:alternate" content="pt_BR"><meta property="og:locale:alternate" content="ko_KR"><!-- rlocale-assets:start --><link rel="stylesheet" href="../../../assets/locales/language.css"><script src="../../../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
 </head>
 <body class="subpage case-page">
@@ -55,8 +55,24 @@
 </header>
 <main id="main" class="case-chat-page">
  <div class="shell case-chat-shell">
+  <nav class="case-directory" aria-labelledby="case-index">
+   <div class="case-directory-head">
+    <a id="case-index" class="case-back" href="../"><span aria-hidden="true">←</span> 全部案例</a>
+    <button type="button" aria-controls="case-list" aria-expanded="false" hidden>切換案例</button>
+   </div>
+   <ol id="case-list">
+    <li><a href="../learn-r/">從零學 R</a></li>
+    <li><a href="../r-quiz/" aria-current="page">考考你的 R 知識</a></li>
+    <li><a href="../ggplot-recreate/">用 ggplot2 重製參考圖</a></li>
+    <li><a href="../cox/">做一次 Cox 迴歸分析</a></li>
+    <li><a href="../report/">從檢查 CSV 到季度報告</a></li>
+    <li><a href="../mtcars/">探索資料，分組比較</a></li>
+    <li><a href="../iris/">用資料畫第一張 ggplot2 圖</a></li>
+    <li><a href="../word-report/">把銷售分析整理成 Word</a></li>
+   </ol>
+  </nav>
+  <div class="case-content">
   <header class="case-chat-title">
-   <a class="case-back" href="../"><span aria-hidden="true">←</span> 全部案例</a>
    <h1 id="case-title">做一道 R 向量篩選題</h1>
    <p>範例對話，非即時執行記錄。</p>
   </header>
@@ -90,7 +106,7 @@ x[x &gt;= 20]
    </ol>
   </section>
   <div class="case-chat-next"><a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">開啟工作區</a></div>
-  <nav class="case-related" aria-label="相關案例"><strong>繼續看案例</strong><a href="../learn-r/">用 R 算出第一個平均值 <span aria-hidden="true">↗</span></a></nav>
+  </div>
  </div>
 </main>
 <footer class="site-footer">

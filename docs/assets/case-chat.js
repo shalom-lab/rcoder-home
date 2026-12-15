@@ -1,3 +1,36 @@
+const directory = document.querySelector('.case-directory');
+if (directory) {
+  const toggle = directory.querySelector('button');
+  const list = directory.querySelector('ol');
+  const current = list.querySelector('[aria-current="page"]');
+  const narrow = matchMedia('(max-width: 900px)');
+
+  function showList(open) {
+    list.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    // Adjust only the list so links to results and downloads keep their position.
+    if (open && current) {
+      const row = current.parentElement;
+      if (row.offsetTop < list.scrollTop || row.offsetTop + row.offsetHeight > list.scrollTop + list.clientHeight) {
+        list.scrollTop = row.offsetTop - (list.clientHeight - row.offsetHeight) / 2;
+      }
+    }
+  }
+  function setLayout() {
+    toggle.hidden = !narrow.matches;
+    showList(!narrow.matches);
+  }
+  toggle.addEventListener('click', () => showList(list.hidden));
+  directory.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && narrow.matches && !list.hidden) {
+      showList(false);
+      toggle.focus();
+    }
+  });
+  narrow.addEventListener?.('change', setLayout);
+  setLayout();
+}
+
 for (const copy of document.querySelectorAll('[data-case-copy]')) {
   const turn = copy.closest('.case-chat-turn');
   const promptText = turn?.querySelector('.case-chat-prompt p');

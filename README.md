@@ -33,7 +33,13 @@ before committing changes. Keep the previews noindex.
 
 ## Workspace screenshots
 
-The gallery in all ten language editions uses real Rcoder Web sessions with built-in R datasets. Files in [docs/assets/screenshots](docs/assets/screenshots/) include five 2112 × 1140 PNGs per language and the R scripts used to produce them. Each edition uses the corresponding Rcoder interface. The four prepared Agent prompts remain separate from these live R runs.
+The gallery in all ten language editions uses real Rcoder Web sessions with built-in R datasets. Files in [docs/assets/screenshots](docs/assets/screenshots/) include five 2112 × 1140 PNGs per language and the R scripts used to produce them. Each edition uses the corresponding Rcoder interface. The gallery loads a 1232 × 665 WebP preview first and links to the full PNG for zooming. After replacing a screenshot, regenerate its preview from the repository root with ImageMagick, for example:
+
+```sh
+magick docs/assets/screenshots/surface-zh.png -resize 1232x -strip -quality 94 docs/assets/screenshots/previews/surface-zh.webp
+```
+
+The four prepared Agent prompts remain separate from these live R runs.
 
 | Example | Run in a fresh project | Capture |
 | --- | --- | --- |
@@ -44,3 +50,9 @@ The gallery in all ten language editions uses real Rcoder Web sessions with buil
 | Old Faithful | `report-<locale>.R` | Open `report.md` beside the histogram with the console collapsed |
 
 For matching captures, use a 1408 × 760 viewport at 1.5× device scale with the Agent panel collapsed. Set Files to 250 px and Plots to 620 px. Use a fresh browser profile without account or model credentials. Run `node scripts/validate-home.mjs` after updating the gallery.
+
+## Product media
+
+The product page lists Rcoder Web and the DSH chart plugin. Each card has one narrated demo. Web uses the sales overview from webr-online/promo and Charts uses the DSH promo. The Chinese pages share the Simplified Chinese recordings and other locales use the English recordings. Keep the matching WebP cover, fast-start H.264/AAC video and WebVTT captions together under docs/assets/products, using web-zh, web-en, charts-zh and charts-en as base names.
+
+Only the two covers load with the page. Clicking a cover loads the video. Captions are available in the player. The Web screenshot remains available at full resolution. Keep social cuts, desktop previews and source assets out of docs.

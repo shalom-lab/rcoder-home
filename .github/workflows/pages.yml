@@ -31,15 +31,12 @@ jobs:
             grep -q 'id="agent-preview"' "$page"
             grep -q 'noindex' "$page"
           done
-          node --check docs/app.js
-          node --check docs/composer.js
-          node --check docs/hero-typing.js
-          node --check docs/models.js
+          for file in docs/*.js docs/assets/case-chat.js docs/assets/locales/language.js; do node --check "$file"; done
+          # Includes the exact product media list and size limits.
           node scripts/validate-home.mjs
           test -s docs/assets/anscombe-chart.webp
           test -s docs/assets/rcoder.svg
           test -z "$(find docs -type l -print -quit)"
-          test -z "$(find docs -type f -iregex '.*\.\(mp4\|gif\|vtt\)' -print -quit)"
       - name: Package static site
         uses: actions/upload-pages-artifact@v4
         with:

@@ -18,14 +18,15 @@
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/">
 <meta name="color-scheme" content="light">
 <title>Rcoder｜用 R 运行数据分析的 AI Agent</title>
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/screenshots/previews/surface-zh.webp">
 <link rel="icon" href="assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=home-6">
-<script src="app.js?v=home-5" defer></script>
+<link rel="stylesheet" href="styles.css?v=home-9">
+<script src="app.js?v=home-6" defer></script>
 <script src="composer.js?v=5" defer></script>
 <script src="hero-typing.js?v=3" defer></script>
 <meta name="robots" content="noindex, follow">
-<link rel="stylesheet" href="models.css?v=3">
-<script src="models.js?v=2" defer></script>
+<link rel="stylesheet" href="models.css?v=4">
+<script src="models.js?v=3" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Rcoder">
 <meta property="og:url" content="https://shalom-lab.github.io/rcoder-home/">
@@ -43,7 +44,6 @@
 <meta name="twitter:description" content="Rcoder 是用 R 做数据分析的 AI Agent。用自然语言交代任务，生成图表和报告，代码可查看、修改和重跑。">
 <meta name="twitter:image" content="https://shalom-lab.github.io/rcoder-home/assets/share-mtcars-zh.jpg">
 <meta name="twitter:image:alt" content="Rcoder：一句话，开始数据分析。右侧散点图展示 mtcars 中 32 款车型的车重与油耗表现。">
-<link rel="stylesheet" href="subpages.css?v=1">
 <!-- rlocale-assets:start --><link rel="stylesheet" href="assets/locales/language.css"><script src="assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
 </head>
 <body>
@@ -81,7 +81,7 @@
               <span class="hero-title-sizer" aria-hidden="true" data-hero-line="13"><span class="hero-title-part">让数据分析</span><span class="hero-title-part hero-title-accent">跟上思考的速度。</span><span class="hero-title-part"></span></span>
           </h1>
           <div class="hero-intro">
-            <p class="hero-description">在浏览器里写 R、运行代码，直接对照数据和图表。连接自己的 AI 模型，还能让 Agent 帮你写脚本、生成报告。</p>
+            <p class="hero-description">在浏览器里运行 R，直接看数据和图表。接入自己的 AI 模型，让 Agent 写脚本、出报告。</p>
             <div class="actions">
               <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a>
               <a class="button button-quiet" href="#agent-preview">看互动演示</a>
@@ -102,7 +102,7 @@
           <div class="gallery-stage" aria-live="polite">
             <figure id="shot-surface">
               <a class="shot-link" href="assets/screenshots/surface-zh.png" aria-label="放大查看 · 三维地形">
-                <img src="assets/screenshots/surface-zh.png" width="2112" height="1140" fetchpriority="high" alt="深色 Rcoder 工作区中，左侧是 R 脚本，右侧是运行 persp 得到的彩色三维火山地形。">
+                <img src="assets/screenshots/previews/surface-zh.webp" width="1232" height="665" fetchpriority="high" alt="深色 Rcoder 工作区中，左侧是 R 脚本，右侧是运行 persp 得到的彩色三维火山地形。">
               </a>
               <figcaption>
                 <div><code>volcano</code> 用 5,307 个高程点重建火山地形，海拔从 94 米到 195 米。</div>
@@ -111,7 +111,7 @@
             </figure>
             <figure id="shot-iris" hidden>
               <a class="shot-link" href="assets/screenshots/iris-zh.png" aria-label="放大查看 · 物种比较">
-                <img src="assets/screenshots/iris-zh.png" width="2112" height="1140" loading="lazy" alt="Rcoder 中按三种鸢尾花着色的花瓣长宽散点图和分组均值。">
+                <img src="assets/screenshots/previews/iris-zh.webp" width="1232" height="665" loading="lazy" alt="Rcoder 中按三种鸢尾花着色的花瓣长宽散点图和分组均值。">
               </a>
               <figcaption>
                 <div><code>iris</code> 比较 150 朵鸢尾花的花瓣长宽。山鸢尾的花瓣明显更短、更窄。</div>
@@ -120,7 +120,7 @@
             </figure>
             <figure id="shot-cars" hidden>
               <a class="shot-link" href="assets/screenshots/cars-zh.png" aria-label="放大查看 · 表格核对">
-                <img src="assets/screenshots/cars-zh.png" width="2112" height="1140" loading="lazy" alt="在 Rcoder 中并排核对车型、变速箱、车重、油耗数据表和拟合趋势线。">
+                <img src="assets/screenshots/previews/cars-zh.webp" width="1232" height="665" loading="lazy" alt="在 Rcoder 中并排核对车型、变速箱、车重、油耗数据表和拟合趋势线。">
               </a>
               <figcaption>
                 <div><code>mtcars</code> 对照 32 款车型的 CSV 和散点图。样本中，较重的车每加仑行驶的里程通常更短。</div>
@@ -129,7 +129,7 @@
             </figure>
             <figure id="shot-season" hidden>
               <a class="shot-link" href="assets/screenshots/season-zh.png" aria-label="放大查看 · 时间序列">
-                <img src="assets/screenshots/season-zh.png" width="2112" height="1140" loading="lazy" alt="Rcoder 显示 1949 至 1960 年每年的客流曲线，橙色突出显示 1960 年。">
+                <img src="assets/screenshots/previews/season-zh.webp" width="1232" height="665" loading="lazy" alt="Rcoder 显示 1949 至 1960 年每年的客流曲线，橙色突出显示 1960 年。">
               </a>
               <figcaption>
                 <div><code>AirPassengers</code> 对比 12 年的月度航空客流，峰值出现在 1960 年 7 月，达 62.2 万人次。</div>
@@ -138,7 +138,7 @@
             </figure>
             <figure id="shot-report" hidden>
               <a class="shot-link" href="assets/screenshots/report-zh.png" aria-label="放大查看 · 分析报告">
-                <img src="assets/screenshots/report-zh.png" width="2112" height="1140" loading="lazy" alt="Rcoder 预览 R 脚本生成的间歇泉分析报告和按喷发时长分组的等待时间分布图。">
+                <img src="assets/screenshots/previews/report-zh.webp" width="1232" height="665" loading="lazy" alt="Rcoder 预览 R 脚本生成的间歇泉分析报告和按喷发时长分组的等待时间分布图。">
               </a>
               <figcaption>
                 <div><code>faithful</code> 对比 272 条喷发记录。喷发持续至少 3 分钟时，到下一次喷发的平均等待时间比短时组长 25.5 分钟。</div>
@@ -162,22 +162,28 @@
 
   <section class="practice shell" aria-labelledby="practice-heading">
     <div class="practice-grid">
-      <div class="practice-copy">
-        <p class="eyebrow"><span class="eye-line"></span>交互演示</p>
-        <h2 id="practice-heading">给 Agent 一道分析题</h2>
-        <p>选一个示例，看看问题如何变成 R 代码、图表和解读。演示使用预先准备的结果。</p>
+      <div class="capabilities" id="capabilities">
+        <h2 id="practice-heading">Rcoder 能帮你做什么？</h2>
+        <ul role="list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h5a4 4 0 0 1 4 4v11a4 4 0 0 0-4-4H3zm18 0h-5a4 4 0 0 0-4 4v11a4 4 0 0 1 4-4h5z"/></svg><h3>学 R</h3><p>跟着示例写代码、查报错。</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 9v11M15 9v11"/></svg><h3>分析数据</h3><p>描述需求，生成 R 代码。</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18M7 15l4-5 4 2 5-6"/><circle cx="11" cy="10" r="1"/><circle cx="20" cy="6" r="1"/></svg><h3>绘制图表</h3><p>用 ggplot2 画图、调样式。</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M7 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2M7 13l3-3 3 2"/></svg><h3>复刻图表</h3><p>用自己的数据复现参考图。</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg><h3>生成 Word 报告</h3><p>把图表和结论写进文档。</p></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18m-1 0v12H4V4m8 12v5m-3 0h6M8 12l3-3 2 2 3-3"/></svg><h3>制作 PPT</h3><p>把结果做成可编辑的幻灯片。</p></li>
+        </ul>
       </div>
         <section id="agent-preview" class="agent-preview" tabindex="-1" aria-labelledby="agent-preview-title">
           <div class="agent-top">
             <h2 id="agent-preview-title"><img src="assets/rcoder.svg" alt="" width="25" height="25"> Rcoder Agent</h2>
             <span class="agent-demo">互动演示</span>
           </div>
+          <p class="agent-intro">选个示例，看看 Agent 如何把问题变成代码、图表和解读。</p>
           <form class="agent-form" aria-describedby="agent-privacy">
             <label for="agent-input" class="sr-only">分析提示词</label>
             <div class="agent-box">
               <textarea id="agent-input" rows="2" maxlength="400" placeholder="输入你想做的分析…">用 mtcars 比较自动挡和手动挡的燃油经济性，画出两组车型的分布，并计算平均每加仑行驶里程。</textarea>
               <div class="agent-box-tools">
-                <span class="agent-input-hint">无需配置</span>
                 <button type="submit" class="agent-send" disabled>
                   <span data-example="查看示例结果" data-custom="查看如何运行">查看示例结果</span> <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
                 </button>
@@ -214,31 +220,20 @@
         </section>
 
       </div>
-      <section class="capabilities" id="capabilities" aria-labelledby="capabilities-heading">
-        <h2 id="capabilities-heading">Rcoder 能帮你做什么？</h2>
-        <ul class="capability-grid" role="list">
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h5a4 4 0 0 1 4 4v11a4 4 0 0 0-4-4H3zm18 0h-5a4 4 0 0 0-4 4v11a4 4 0 0 1 4-4h5z"/></svg></span><div><h3>你的专属 R 导师</h3><p>从零基础到进阶应用，循序渐进地学习 R，随时提问，边学边练。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4v16h18M7 15l4-5 4 2 5-6"/><circle cx="11" cy="10" r="1"/><circle cx="20" cy="6" r="1"/></svg></span><div><h3>让数据可视化更简单</h3><p>借助 ggplot2，将数据转化为精美、专业且可自定义的图表。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="2"/><path d="M7 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2M7 13l3-3 3 2"/></svg></span><div><h3>轻松复刻图表</h3><p>上传参考图，使用 R 复现图表样式，让复杂的科研绘图不再困难。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 9v11M15 9v11"/></svg></span><div><h3>用自然语言分析数据</h3><p>无需精通 R，只需描述你的分析需求，剩下的交给 Rcoder。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></svg></span><div><h3>生成专业分析报告</h3><p>将分析结果、数据图表与文字解读整合为可编辑的 Word 报告。</p></div></li>
-          <li class="capability-card"><span class="capability-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h18m-1 0v12H4V4m8 12v5m-3 0h6M8 12l3-3 2 2 3-3"/></svg></span><div><h3>让分析成果精彩呈现</h3><p>从数据洞察到可视化表达，轻松生成可编辑的 PowerPoint 演示文稿。</p></div></li>
-        </ul>
-      </section>
   </section>
 
-  <section class="section home-case-section" id="demo" aria-labelledby="demo-heading">
+  <section class="featured" id="demo" aria-labelledby="demo-heading">
     <div class="shell">
-      <div class="section-heading">
-        <div><p class="sub-kicker">精选案例</p><h2 id="demo-heading">看看一句需求如何变成结果</h2></div>
-        <p>图表、代码和数据一起看。选一个与你现在要做的分析最像的例子。</p>
+      <div class="featured-heading">
+        <h2 id="demo-heading">精选案例</h2>
+        <a class="all-examples" href="examples/">全部案例 <span aria-hidden="true">→</span></a>
       </div>
-      <div class="sub-grid" id="workflow">
-        <a class="sub-card case-tile" href="examples/report/"><span class="case-kind">CSV 数据</span><h3>从检查 CSV 到销售简报</h3><p>检查订单、分析月度趋势，再把结果整理成报告。</p><span class="case-arrow" aria-hidden="true">查看案例 →</span></a>
-        <a class="sub-card case-tile" href="examples/mtcars/"><span class="case-kind">探索数据</span><h3>自动挡和手动挡，哪种车更省油？</h3><p>用 mtcars 看车重、燃油经济性和变速箱类型。</p><span class="case-arrow" aria-hidden="true">查看案例 →</span></a>
-        <a class="sub-card case-tile" href="examples/iris/"><span class="case-kind">图表入门</span><h3>用 ggplot2 探索鸢尾花</h3><p>把品种映射成颜色，看看花瓣的长度和宽度。</p><span class="case-arrow" aria-hidden="true">查看案例 →</span></a>
+      <div class="featured-grid" id="workflow">
+        <a href="examples/report/"><h3>从检查 CSV 到季度报告</h3><p>查订单、画趋势、追问季度变化，最后整理成一页简报。</p></a>
+        <a href="examples/cox/"><h3>做一次 Cox 回归分析</h3><p>用示例随访数据拟合模型、解读 HR，再检查假设。</p></a>
+        <a href="examples/ggplot-recreate/"><h3>用 ggplot2 复刻参考图</h3><p>把参考图的版式和风格迁移到自己的数据。</p></a>
+        <a href="examples/word-report/"><h3>把销售分析整理成 Word</h3><p>先看销售走势，再把图、表和结论放进可编辑的 Word。</p></a>
       </div>
-      <div class="sub-actions"><a class="button button-quiet" href="examples/">全部案例 <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
@@ -255,16 +250,16 @@
         <div class="models-viewport">
           <div class="models-track">
             <ul class="models-list" id="models-list" role="list">
-          <li class="model-tile"><img src="assets/models/deepseek.svg" width="32" height="32" alt=""> <span>DeepSeek</span></li>
-          <li class="model-tile"><img src="assets/models/openai.svg" width="32" height="32" alt=""> <span>OpenAI</span></li>
-          <li class="model-tile"><img src="assets/models/gemini.svg" width="32" height="32" alt=""> <span>Gemini</span></li>
-          <li class="model-tile"><img src="assets/models/claude.svg" width="32" height="32" alt=""> <span>Claude</span></li>
-          <li class="model-tile"><img src="assets/models/qwen.svg" width="32" height="32" alt=""> <span>通义千问</span></li>
-          <li class="model-tile"><img src="assets/models/kimi.svg" width="32" height="32" alt=""> <span>Kimi</span></li>
-          <li class="model-tile"><img src="assets/models/minimax.svg" width="32" height="32" alt=""> <span>MiniMax</span></li>
-          <li class="model-tile"><img src="assets/models/zhipu.svg" width="32" height="32" alt=""> <span>智谱 AI</span></li>
-          <li class="model-tile"><img src="assets/models/siliconflow.svg" width="32" height="32" alt=""> <span>硅基流动</span></li>
-          <li class="model-tile"><img src="assets/models/ollama.svg" width="32" height="32" alt=""> <span>Ollama</span></li>
+          <li class="model-tile"><img src="assets/models/deepseek.svg" loading="lazy" width="32" height="32" alt=""> <span>DeepSeek</span></li>
+          <li class="model-tile"><img src="assets/models/openai.svg" loading="lazy" width="32" height="32" alt=""> <span>OpenAI</span></li>
+          <li class="model-tile"><img src="assets/models/gemini.svg" loading="lazy" width="32" height="32" alt=""> <span>Gemini</span></li>
+          <li class="model-tile"><img src="assets/models/claude.svg" loading="lazy" width="32" height="32" alt=""> <span>Claude</span></li>
+          <li class="model-tile"><img src="assets/models/qwen.svg" loading="lazy" width="32" height="32" alt=""> <span>通义千问</span></li>
+          <li class="model-tile"><img src="assets/models/kimi.svg" loading="lazy" width="32" height="32" alt=""> <span>Kimi</span></li>
+          <li class="model-tile"><img src="assets/models/minimax.svg" loading="lazy" width="32" height="32" alt=""> <span>MiniMax</span></li>
+          <li class="model-tile"><img src="assets/models/zhipu.svg" loading="lazy" width="32" height="32" alt=""> <span>智谱 AI</span></li>
+          <li class="model-tile"><img src="assets/models/siliconflow.svg" loading="lazy" width="32" height="32" alt=""> <span>硅基流动</span></li>
+          <li class="model-tile"><img src="assets/models/ollama.svg" loading="lazy" width="32" height="32" alt=""> <span>Ollama</span></li>
             </ul>
           </div>
         </div>
@@ -277,21 +272,18 @@
       <div><h2 id="faq-heading">常见问题</h2></div>
       <div class="faq-list">
         <details open><summary>Rcoder 是什么？需要 API Key 吗？</summary><p>Rcoder 是用 R 做数据分析的 AI Agent，也提供可以手动运行 R 的工作区。互动演示和手动运行 R 都不需要 API Key；使用 AI Agent 分析自己的数据时，需要配置模型服务商的 API Key。</p></details>
-        <details><summary>我的 API Key 存在哪里？</summary><p>Rcoder 支持自带密钥（BYOK）。你的 API Key 保存在当前浏览器中，用于向你配置的模型服务发起请求。建议为 Rcoder 单独创建一把密钥，只授予所需权限。如果服务商支持设置有效期，可以选较短的期限；不用了，可在服务商后台撤销。</p></details>
-        <details><summary>我想学 R，Rcoder 能帮我吗？</summary><p>可以。告诉 Rcoder 你现在会什么、想学什么，它可以按你的程度安排练习。比如用你关心的数据画第一张图，边跑代码边解释；遇到报错，也可以接着问。</p></details>
         <details><summary>不会 R，也能分析自己的报表吗？</summary><p>可以。导入 CSV，用平常说话的方式交代任务，比如「按月份汇总销售额，画出趋势」。Rcoder Agent 会写 R 代码、运行分析并生成图表，你可以拿原表核对。</p></details>
         <details><summary>分析结果靠谱吗？AI 会不会编数字？</summary><p>用 Agent 跑分析时，图表和统计数值来自实际执行的 R 代码。代码和输出都能打开核对，改完也可以再跑。AI 仍可能读错字段、选错方法或解读有误，重要结论要复核。</p></details>
-        <details><summary>支持 DeepSeek 吗？</summary><p>支持，也可以配置 OpenAI、Claude、Gemini 等主流模型。使用 Agent 需要配置所选服务；只想手动运行 R，不需要模型 API Key。</p></details>
-        <details><summary>能和 RStudio 一起用吗？</summary><p>可以。把 RStudio 里的 R 脚本和数据文件导入 Rcoder，或从 Rcoder 导出项目 ZIP，解压后用 RStudio 打开其中的 <code>.Rproj</code> 文件。换环境后，部分 R 包可能需要重新安装。</p></details>
-        <details><summary>项目保存在哪里？换浏览器怎么办？</summary><p>项目文件默认保存在当前浏览器。换浏览器、设备或域名前，先导出 ZIP，并在新环境确认能打开。ZIP 保存的是项目文件，不是整个工作区状态。</p></details>
-        <details><summary>用 Agent 分析时，数据会发给谁？</summary><p>Agent 会向你配置的模型服务发送请求，提示词和纳入请求的附件或项目内容也可能随请求发送。处理敏感数据前，请先确认服务政策和数据使用要求。</p></details>
+        <details><summary>密钥存在哪？谁能看到我的数据？</summary><p>网页版把 API Key 保存在当前浏览器。使用 Agent 时，提示词和随请求附带的文件或项目内容会发送给你配置的模型服务。处理敏感数据前，请先核对服务条款和数据权限。</p></details>
+        <details><summary>项目怎么备份？能用 RStudio 打开吗？</summary><p>网页版默认把项目存在当前浏览器。换设备、浏览器或域名前，先导出项目 ZIP。解压后可用 RStudio 打开 .Rproj，按需安装缺少的包。</p></details>
+        <details><summary>网页版和 DSH 插件怎么选？</summary><p>想从表格开始做分析、画图或写报告，可以直接打开网页版。已经在用 DeepSeek Harness，想用本机 R 复刻图表，可以选 Rcoder 作图插件。</p></details>
       </div>
     </div>
   </section>
 
   <section class="closing" aria-labelledby="closing-heading">
     <div class="shell"><div class="closing-card">
-      <div><h2 id="closing-heading">在 Rcoder 开始您的下一个数据分析项目。</h2></div>
+      <div><h2 id="closing-heading">从一个问题开始</h2></div>
       <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a>
     </div></div>
   </section>

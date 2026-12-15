@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Découvrez les outils du projet Rcoder.">
+<meta name="description" content="Analysez vos données en ligne ou reproduisez des graphiques en R avec DeepSeek Harness. Découvrez l’interface, la démo et le guide d’installation.">
 <title>Produits Rcoder | Rcoder</title>
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/fr/products/">
@@ -20,8 +20,8 @@
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/products/">
 <link rel="icon" href="../../assets/rcoder.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../styles.css">
-<link rel="stylesheet" href="../../subpages.css?v=6">
-<script src="../../product-copy.js" defer></script>
+<link rel="stylesheet" href="../../subpages.css?v=8">
+<script src="../../product-copy.js?v=3" defer></script>
 <!-- rlocale-assets:start --><link rel="stylesheet" href="../../assets/locales/language.css"><script src="../../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
 </head>
 <body class="subpage product-page">
@@ -38,28 +38,52 @@
     </div>
   </header>
 <main id="main">
-  <section class="sub-hero product-intro"><div class="shell"><h1>Deux façons d’utiliser Rcoder</h1><p>Choisissez l’outil adapté à votre tâche.</p></div></section>
-  <section class="sub-section product-list" aria-label="Produits">
+  <header class="shell product-intro"><h1>Deux façons d’utiliser Rcoder</h1></header>
+  <section class="product-list" aria-label="Produits">
    <div class="shell product-grid">
     <article class="sub-card product-card">
-     <div class="product-icon"><img src="../../assets/rcoder.svg" width="34" height="34" alt=""></div>
-     <h2>Rcoder Web</h2><p>Un agent IA qui écrit et exécute du code R pour analyser des données, créer des graphiques et préparer des rapports.</p>
-     <a class="button button-primary" href="https://rcoder.top/workplace">Ouvrir l’espace de travail <span aria-hidden="true">↗</span></a>
+     <a class="product-media" href="../../assets/products/web-en.mp4" type="video/mp4">
+      <img src="../../assets/products/web-en.webp" width="1088" height="612" alt="">
+      <span><svg aria-hidden="true" width="14" height="14" viewbox="0 0 16 16" fill="currentColor"><path d="M3 1l12 7-12 7z"></path></svg>Démo en anglais <time datetime="PT46S">0:46</time></span>
+     </a>
+     <h2>Rcoder Web</h2><p>Posez une question. L’IA analyse vos données et crée des graphiques, un rapport Word ou des diapositives PowerPoint.</p>
+     <p class="product-requirements">Aucune installation de R requise. Connectez un modèle pour utiliser l’IA.</p>
+     <div class="product-actions">
+      <a class="button button-primary" href="https://rcoder.top/workplace">Ouvrir l’espace de travail <span aria-hidden="true">↗</span></a>
+      <a class="workspace-image" href="../../assets/screenshots/surface-fr.png">Capture d’écran</a>
+      <a href="../examples/">Tous les exemples <span aria-hidden="true">→</span></a>
+     </div>
     </article>
     <article class="sub-card product-card" id="ggplot-details" aria-labelledby="ggplot-heading">
-     <div class="product-icon product-icon-chart" aria-hidden="true"><svg width="30" height="30" viewbox="0 0 30 30" fill="none"><path d="M5 5v20h20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path><circle cx="10" cy="19" r="1.8" fill="currentColor"></circle><circle cx="15" cy="15" r="1.8" fill="currentColor"></circle><circle cx="20" cy="16" r="1.8" fill="currentColor"></circle><circle cx="24" cy="9" r="1.8" fill="currentColor"></circle></svg></div>
-     <h2 id="ggplot-heading">dsh-rcoder-ggplot</h2>
-     <p class="product-plugin-description"><strong>Créez vos graphiques avec l’IA</strong> <span>Une extension pour DeepSeek Harness (DSH) qui recrée des figures de référence et produit des graphiques R.</span></p>
-    <div class="product-install">
-      <p id="plugin-install-prompt">Installe le plugin dsh-rcoder-ggplot dans DSH, puis lance-le.</p>
-      <button class="product-copy-button" id="copy-plugin-prompt" type="button" hidden><svg aria-hidden="true" width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copier la consigne</span></button>
-    </div>
+     <a class="product-media" href="../../assets/products/charts-en.mp4" type="video/mp4">
+      <img src="../../assets/products/charts-en.webp" width="1152" height="648" alt="">
+      <span><svg aria-hidden="true" width="14" height="14" viewbox="0 0 16 16" fill="currentColor"><path d="M3 1l12 7-12 7z"></path></svg>Démo en anglais <time datetime="PT29S">0:29</time></span>
+     </a>
+     <h2 id="ggplot-heading">Rcoder Charts <span>Extension DSH</span></h2>
+     <p>Importez un graphique pour obtenir du code R modifiable. Ajustez les couleurs et la mise en page par chat.</p>
+     <p class="product-requirements">Nécessite DeepSeek Harness et R en local. Pour reproduire une image, choisissez un modèle qui accepte les images.</p>
+     <div class="product-actions">
+      <button class="button button-primary" id="copy-plugin-prompt" type="button" hidden><svg aria-hidden="true" width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>Copier la demande</span></button>
+      <button class="setup-toggle" type="button" aria-controls="plugin-setup" aria-expanded="false" hidden>Installation</button>
+     </div>
+     <div id="plugin-setup">
+      <h3>Envoyez cette demande à l’agent DSH</h3>
+      <p id="plugin-install-prompt">Installe l’extension dsh-rcoder-ggplot dans DSH et explique-moi comment configurer R en local.</p>
+      <h3>Installation manuelle</h3>
+      <p>Dans DSH, ouvrez Extensions → Ajouter une extension → npm et saisissez ce nom de paquet.</p>
+      <code>dsh-rcoder-ggplot</code>
+      <p>Rechargez DSH à l’invite. Dans Paramètres → Paramètres Rcoder, détectez et testez R.</p>
+     </div>
     <span id="plugin-copy-success" hidden>Copiée. Envoyez-la à votre agent.</span>
     <span id="plugin-copy-error" hidden>Impossible de copier. Sélectionnez la consigne et copiez-la manuellement.</span>
     <p class="product-copy-toast" id="plugin-copy-toast" role="status" aria-live="polite" aria-atomic="true"></p>
     </article>
    </div>
   </section>
+  <dialog class="product-viewer">
+   <button type="button" aria-label="Fermer l’aperçu">×</button>
+   <div></div>
+  </dialog>
  </main>
 <footer class="site-footer">
     <div class="shell footer-grid">

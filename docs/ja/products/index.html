@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Rcoder のツールをご覧ください。">
+<meta name="description" content="ブラウザでのデータ分析と DeepSeek Harness での R グラフ再現を紹介します。画面例、デモ、導入方法をご覧ください。">
 <title>Rcoder の製品 | Rcoder</title>
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://shalom-lab.github.io/rcoder-home/ja/products/">
@@ -20,8 +20,8 @@
 <link rel="alternate" hreflang="x-default" href="https://shalom-lab.github.io/rcoder-home/products/">
 <link rel="icon" href="../../assets/rcoder.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../styles.css">
-<link rel="stylesheet" href="../../subpages.css?v=6">
-<script src="../../product-copy.js" defer></script>
+<link rel="stylesheet" href="../../subpages.css?v=8">
+<script src="../../product-copy.js?v=3" defer></script>
 <!-- rlocale-assets:start --><link rel="stylesheet" href="../../assets/locales/language.css"><script src="../../assets/locales/language.js" defer></script><!-- rlocale-assets:end -->
 </head>
 <body class="subpage product-page">
@@ -38,28 +38,52 @@
     </div>
   </header>
 <main id="main">
-  <section class="sub-hero product-intro"><div class="shell"><h1>Rcoder の2つの使い方</h1><p>用途に合ったツールを選べます。</p></div></section>
-  <section class="sub-section product-list" aria-label="製品">
+  <header class="shell product-intro"><h1>Rcoder の2つの使い方</h1></header>
+  <section class="product-list" aria-label="製品">
    <div class="shell product-grid">
     <article class="sub-card product-card">
-     <div class="product-icon"><img src="../../assets/rcoder.svg" width="34" height="34" alt=""></div>
-     <h2>Rcoder ウェブ版</h2><p>R コードを書いて実行し、データ分析、作図、レポート作成を行う AI エージェントです。</p>
-     <a class="button button-primary" href="https://rcoder.top/workplace">ワークスペースを開く <span aria-hidden="true">↗</span></a>
+     <a class="product-media" href="../../assets/products/web-en.mp4" type="video/mp4">
+      <img src="../../assets/products/web-en.webp" width="1088" height="612" alt="">
+      <span><svg aria-hidden="true" width="14" height="14" viewbox="0 0 16 16" fill="currentColor"><path d="M3 1l12 7-12 7z"></path></svg>デモを見る（英語） <time datetime="PT46S">0:46</time></span>
+     </a>
+     <h2>Rcoder ウェブ版</h2><p>普段の言葉で質問するだけで、AI が表を分析し、グラフや Word レポート、PowerPoint 資料を作成します。</p>
+     <p class="product-requirements">R のインストールは不要です。AI を使うにはモデルを接続します。</p>
+     <div class="product-actions">
+      <a class="button button-primary" href="https://rcoder.top/workplace">ワークスペースを開く <span aria-hidden="true">↗</span></a>
+      <a class="workspace-image" href="../../assets/screenshots/surface-ja.png">画面例</a>
+      <a href="../examples/">すべての作例 <span aria-hidden="true">→</span></a>
+     </div>
     </article>
     <article class="sub-card product-card" id="ggplot-details" aria-labelledby="ggplot-heading">
-     <div class="product-icon product-icon-chart" aria-hidden="true"><svg width="30" height="30" viewbox="0 0 30 30" fill="none"><path d="M5 5v20h20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path><circle cx="10" cy="19" r="1.8" fill="currentColor"></circle><circle cx="15" cy="15" r="1.8" fill="currentColor"></circle><circle cx="20" cy="16" r="1.8" fill="currentColor"></circle><circle cx="24" cy="9" r="1.8" fill="currentColor"></circle></svg></div>
-     <h2 id="ggplot-heading">dsh-rcoder-ggplot</h2>
-     <p class="product-plugin-description"><strong>AI でグラフを作成</strong> <span>参考図の再現や R グラフの作成に使える DeepSeek Harness（DSH）プラグインです。</span></p>
-    <div class="product-install">
-      <p id="plugin-install-prompt">DSH に dsh-rcoder-ggplot プラグインをインストールして、起動してください。</p>
-      <button class="product-copy-button" id="copy-plugin-prompt" type="button" hidden><svg aria-hidden="true" width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>指示をコピー</span></button>
-    </div>
+     <a class="product-media" href="../../assets/products/charts-en.mp4" type="video/mp4">
+      <img src="../../assets/products/charts-en.webp" width="1152" height="648" alt="">
+      <span><svg aria-hidden="true" width="14" height="14" viewbox="0 0 16 16" fill="currentColor"><path d="M3 1l12 7-12 7z"></path></svg>デモを見る（英語） <time datetime="PT29S">0:29</time></span>
+     </a>
+     <h2 id="ggplot-heading">Rcoder グラフ <span>DSH プラグイン</span></h2>
+     <p>参考画像から編集可能な R コードを生成。配色やレイアウトも会話で調整できます。</p>
+     <p class="product-requirements">DeepSeek Harness とローカルの R が必要です。画像の再現には画像入力対応のモデルを選んでください。</p>
+     <div class="product-actions">
+      <button class="button button-primary" id="copy-plugin-prompt" type="button" hidden><svg aria-hidden="true" width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"></path></svg><span>導入用の指示をコピー</span></button>
+      <button class="setup-toggle" type="button" aria-controls="plugin-setup" aria-expanded="false" hidden>導入方法</button>
+     </div>
+     <div id="plugin-setup">
+      <h3>この指示を DSH のエージェントに送信</h3>
+      <p id="plugin-install-prompt">DSH に dsh-rcoder-ggplot プラグインをインストールし、ローカルの R の設定方法を教えてください。</p>
+      <h3>手動インストール</h3>
+      <p>DSH の「プラグイン管理 → プラグインを追加 → npm」で次のパッケージ名を入力します。</p>
+      <code>dsh-rcoder-ggplot</code>
+      <p>指示に従い DSH を再読み込みし、「設定 → Rcoder 設定」で R を検出してテストします。</p>
+     </div>
     <span id="plugin-copy-success" hidden>コピーしました。エージェントに送信してください。</span>
     <span id="plugin-copy-error" hidden>コピーできませんでした。指示を選択して手動でコピーしてください。</span>
     <p class="product-copy-toast" id="plugin-copy-toast" role="status" aria-live="polite" aria-atomic="true"></p>
     </article>
    </div>
   </section>
+  <dialog class="product-viewer">
+   <button type="button" aria-label="プレビューを閉じる">×</button>
+   <div></div>
+  </dialog>
  </main>
 <footer class="site-footer">
     <div class="shell footer-grid">

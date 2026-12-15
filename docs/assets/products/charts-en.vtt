@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00.220 --> 00:01.735
+From image to R chart.
+
+00:03.830 --> 00:07.748
+Upload a chart. Ask a vision model to recreate it.
+
+00:08.370 --> 00:09.782
+AI writes R code.
+
+00:10.480 --> 00:12.126
+Run and edit it locally.
+
+00:13.760 --> 00:15.980
+New colors? Just ask.
+
+00:16.020 --> 00:17.736
+Make the bars blue and purple.
+
+00:18.840 --> 00:23.085
+Find a chart in the community gallery. Open it to see the code.
+
+00:24.120 --> 00:25.162
+Copy the name.
+
+00:25.620 --> 00:27.393
+Paste it into npm.
+
+00:27.520 --> 00:28.589
+Click Install.

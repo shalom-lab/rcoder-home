@@ -27,10 +27,13 @@ def slots(tree):
    if a in ATTRS and key(e.attrib[a]):yield e,'attr',a
    if a=='content' and e.tag=='meta' and (e.get('name') in {'description','twitter:title','twitter:description','twitter:image:alt'} or e.get('property') in {'og:title','og:description','og:image:alt'}) and key(e.attrib[a]):yield e,'attr',a
 def value(e,ty,a):return e.attrib[a] if ty=='attr' else getattr(e,ty)
+def clear_case_list(s):
+ # The localized index supplies these links after translation.
+ return re.sub(r'(<ol id="case-list">)[\s\S]*?</ol>',r'\1</ol>',s)
 def parse(p):
  s=p.read_text(encoding='utf-8')
  s=re.sub(r'<!-- rlocale:start -->[\s\S]*?<!-- rlocale:end -->','',s)
- return html.document_fromstring(s)
+ return html.document_fromstring(clear_case_list(s))
 def svg_templates():
  paths=[]
  for p in sorted((DOCS/'assets').glob('*.svg')):

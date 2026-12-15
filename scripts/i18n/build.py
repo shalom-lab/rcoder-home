@@ -9,7 +9,7 @@ from html import escape
 from urllib.parse import urlsplit, urljoin
 import argparse, json, posixpath, re
 from lxml import html, etree
-from catalogue import DOCS, ROOT, LOCALES, build, template_paths, slots, parse, value, key, svg_templates, svg_slots
+from catalogue import clear_case_list, DOCS, ROOT, LOCALES, build, template_paths, slots, parse, value, key, svg_templates, svg_slots
 
 ORIGIN='https://shalom-lab.github.io/rcoder-home/'
 LABELS={'zh-CN':'简体中文','en':'English','ja':'日本語','es':'Español','fr':'Français','de':'Deutsch','ru':'Русский','pt':'Português','zh-hant':'繁體中文','ko':'한국어'}
@@ -43,8 +43,10 @@ def relto(page,target):
 def esc(s):return escape(s,quote=True)
 def local_asset(path,lang,localizable):
  if lang in {'en','zh-CN'}:return path
- if re.fullmatch(r'assets/screenshots/[a-z]+-en\.(?:png|R)',path):
+ if re.fullmatch(r'assets/screenshots/(?:previews/)?[a-z]+-en\.(?:png|R|webp)',path):
   return path.replace('-en.',f'-{lang}.')
+ if lang=='zh-hant' and re.fullmatch(r'assets/products/(?:charts|web)-en\.(?:mp4|webp)',path):
+  return path.replace('-en.', '-zh.')
  if path in localizable:
   return path[:-7]+f'-{lang}.svg' if path.endswith('-en.svg') else path[:-4]+f'-{lang}.svg'
  if re.fullmatch(r'assets/case-(?:report|word-sales)-en\.html',path):
@@ -72,6 +74,22 @@ def make_menu(path,content_path,lang,language):
   now=' aria-current="true"' if x==lang else ''
   options.append(f'<li><a href="{addr}" hreflang="{HREFLANG[x]}" lang="{LANG_TAG[x]}"{now}>{LABELS[x]}<span aria-hidden="true">{"✓" if x==lang else ""}</span></a></li>')
  return MENU_START+f'<details class="locale-picker" data-locale-anchors="{" ".join(suffixes)}"><summary class="locale-link" aria-label="{esc(language)}: {LABELS[lang]}"><svg class="locale-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18m0-18a15 15 0 0 0 0 18"/></svg><span lang="{LANG_TAG[lang]}">{LABELS[lang]}</span><span class="locale-chevron" aria-hidden="true"></span></summary><ul class="locale-options">{"".join(options)}</ul></details>'+MENU_END
+def add_case_directories(lang):
+ root=DOCS/prefix(lang)/'examples'
+ index=html.document_fromstring(OUTFILES[root/'index.html'])
+ cases=[(a.get('href'),a.find('.//h2').text_content().strip())
+        for a in index.xpath('//a[@class="case-card-link"]')]
+ for active,_ in cases:
+  path=root/active/'index.html'
+  items=[]
+  for href,title in cases:
+   current=' aria-current="page"' if href==active else ''
+   items.append(f'    <li><a href="../{href}"{current}>{esc(title)}</a></li>')
+  menu='<ol id="case-list">\n'+'\n'.join(items)+'\n   </ol>'
+  page=clear_case_list(OUTFILES[path])
+  if '<ol id="case-list"></ol>' not in page:raise ValueError(f'Missing case directory: {path}')
+  write(path,page.replace('<ol id="case-list"></ol>',menu))
+
 def apply_shared(s,lang,content_path,tr):
  p=prefix(lang)+content_path
  s=re.sub(ALT_REGEX,'',s)
@@ -138,10 +156,16 @@ def generate(allowed):
     target_title=tr.get('From CSV checks to a quarterly report','Rcoder')
     page=f'''<!doctype html><html lang="{LANG_TAG[lang]}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(target_title)} | Rcoder</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="{ORIGIN}{prefix(lang)}examples/report/"><meta http-equiv="refresh" content="0; url=../report/"></head><body><main><a href="../report/">{esc(target_title)}</a></main></body></html>\n'''
     write(DOCS/target,page);continue
-   raw=re.sub(MENU_REGEX,'',text,count=1)
+   raw=re.sub(MENU_REGEX,'',clear_case_list(text),count=1)
    raw=re.sub(HEAD_REGEX,'',raw)
    t=html.document_fromstring(raw);translate(t,slots(t))
    t.set('lang',LANG_TAG[lang])
+   if lang=='zh-hant' and content=='products/index.html':
+    # Use the time badges of the Chinese cuts, whose narration lengths differ.
+    cn=html.document_fromstring(OUTFILES[DOCS/content])
+    for badge,source in zip(t.xpath('//time'),cn.xpath('//time'),strict=True):
+     badge.set('datetime',source.get('datetime'))
+     badge.text=source.text
    if sourcefile.startswith('en/'):
     for k,en in FIELDS.items():
      if en!='language':t.set('data-'+en,tr[k])
@@ -168,6 +192,7 @@ def generate(allowed):
  # Marketing routes only. Legacy redirects are not indexed for any language.
  routes=[route(p[3:]) for p in original if p.startswith('en/') and p!='en/examples/sales/index.html']
  langs=[lc for lc in LOCALES if lc in {'zh-CN','en'} or lc in allowed]
+ for lang in langs:add_case_directories(lang)
  sitemap=['<?xml version="1.0" encoding="utf-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
  for r in routes:
   for lc in langs:

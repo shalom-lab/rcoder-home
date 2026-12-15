@@ -247,7 +247,8 @@
   "029": {
     "text": "Learn R",
     "context": [
-      "en/about/index.html"
+      "en/about/index.html",
+      "en/index.html"
     ]
   },
   "030": {
@@ -452,16 +453,30 @@
       "en/examples/r-quiz/index.html",
       "en/examples/report/index.html",
       "en/examples/word-report/index.html",
-      "en/index.html"
+      "en/index.html",
+      "en/products/index.html"
     ]
   },
   "061": {
+    "text": "Switch examples",
+    "context": [
+      "en/examples/cox/index.html",
+      "en/examples/ggplot-recreate/index.html",
+      "en/examples/iris/index.html",
+      "en/examples/learn-r/index.html",
+      "en/examples/mtcars/index.html",
+      "en/examples/r-quiz/index.html",
+      "en/examples/report/index.html",
+      "en/examples/word-report/index.html"
+    ]
+  },
+  "062": {
     "text": "Cox regression for subscription churn",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "062": {
+  "063": {
     "text": "Example conversation. The messages are illustrative, not a recording of a live run.",
     "context": [
       "en/examples/cox/index.html",
@@ -469,7 +484,7 @@
       "en/examples/mtcars/index.html"
     ]
   },
-  "063": {
+  "064": {
     "text": "You",
     "context": [
       "en/examples/cox/index.html",
@@ -482,13 +497,13 @@
       "en/examples/word-report/index.html"
     ]
   },
-  "064": {
+  "065": {
     "text": "Run a Cox regression on this subscription dataset.",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "065": {
+  "066": {
     "text": "Copy prompt",
     "context": [
       "en/examples/cox/index.html",
@@ -501,7 +516,7 @@
       "en/examples/word-report/index.html"
     ]
   },
-  "066": {
+  "067": {
     "text": "Select the prompt to copy it.",
     "context": [
       "en/examples/cox/index.html",
@@ -514,7 +529,7 @@
       "en/examples/word-report/index.html"
     ]
   },
-  "067": {
+  "068": {
     "text": "Copied",
     "context": [
       "en/examples/cox/index.html",
@@ -527,56 +542,56 @@
       "en/examples/word-report/index.html"
     ]
   },
-  "068": {
+  "069": {
     "text": "Of 180 simulated subscribers, 117 cancelled. I used days since signup as follow-up, counted cancellation as the event, and treated accounts still subscribed at the end of observation as right-censored.",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "069": {
+  "070": {
     "text": "After adjusting for prior usage, guided onboarding had a hazard ratio of",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "070": {
+  "071": {
     "text": "0.56 (95% CI 0.39–0.81)",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "071": {
+  "072": {
     "text": "versus self-service. That compares the cancellation rate at a given time among accounts still subscribed; it doesn’t tell us how many fewer accounts cancelled.",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "072": {
+  "073": {
     "text": "Before interpreting the model, use",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "073": {
+  "074": {
     "text": "and inspect the Schoenfeld residual plots for systematic trends over time. A non-significant test alone doesn’t confirm proportional hazards.",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "074": {
+  "075": {
     "text": "Forest plot: guided onboarding 0.56 (0.39–0.81); prior usage per additional count 0.87 (0.82–0.92).",
     "context": [
       "assets/case-cox-en.svg",
       "en/examples/cox/index.html"
     ]
   },
-  "075": {
+  "076": {
     "text": "Output files",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "076": {
+  "077": {
     "text": "Preview",
     "context": [
       "en/examples/cox/index.html",
@@ -587,57 +602,13 @@
       "en/examples/word-report/index.html"
     ]
   },
-  "077": {
+  "078": {
     "text": "R survival diagnostic reference",
     "context": [
       "en/examples/cox/index.html"
     ]
   },
-  "078": {
-    "text": "Related examples",
-    "context": [
-      "en/examples/cox/index.html",
-      "en/examples/ggplot-recreate/index.html",
-      "en/examples/iris/index.html",
-      "en/examples/learn-r/index.html",
-      "en/examples/mtcars/index.html",
-      "en/examples/r-quiz/index.html",
-      "en/examples/report/index.html",
-      "en/examples/word-report/index.html"
-    ]
-  },
   "079": {
-    "text": "More examples",
-    "context": [
-      "en/examples/cox/index.html",
-      "en/examples/ggplot-recreate/index.html",
-      "en/examples/iris/index.html",
-      "en/examples/mtcars/index.html",
-      "en/examples/report/index.html",
-      "en/examples/word-report/index.html"
-    ]
-  },
-  "080": {
-    "text": "Quarterly sales analysis",
-    "context": [
-      "en/examples/cox/index.html",
-      "en/examples/iris/index.html",
-      "en/examples/mtcars/index.html",
-      "en/examples/word-report/index.html"
-    ]
-  },
-  "081": {
-    "text": "Iris petal measurements",
-    "context": [
-      "assets/case-iris-en.svg",
-      "en/examples/cox/index.html",
-      "en/examples/ggplot-recreate/index.html",
-      "en/examples/mtcars/index.html",
-      "en/examples/report/index.html",
-      "en/examples/word-report/index.html"
-    ]
-  },
-  "082": {
     "text": "Footer navigation",
     "context": [
       "en/examples/cox/index.html",
@@ -651,1898 +622,1801 @@
       "en/examples/word-report/index.html"
     ]
   },
-  "083": {
+  "080": {
     "text": "Reproduce the style of a reference figure with your own data: compare the reference, the result, and the editable R code.",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "084": {
+  "081": {
     "text": "Recreate a paper figure with ggplot2 | Rcoder",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "085": {
+  "082": {
     "text": "Recreate a paper figure with ggplot2",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "086": {
+  "083": {
     "text": "Illustrative conversation with simulated data and a self-made reference figure, not a live-run recording.",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "087": {
+  "084": {
     "text": "I like this figure from the paper. Can you use ggplot2 to recreate it with my CSV? Keep the dots, whiskers and dashed zero line, but don’t reuse any of the paper’s numbers.",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "088": {
+  "085": {
     "text": "A self-made paper-style dot-and-whisker chart with fictional values.",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "089": {
+  "086": {
     "text": "Reference: self-made, not a published figure.",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "090": {
+  "087": {
     "text": "I used the reference for its layout, not its data. This version draws the estimates and interval limits from your CSV. In the demo data, A’s interval is above zero and C’s is below zero; B and D both cross zero.",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "091": {
+  "088": {
     "text": "Recreated chart of four simulated variants, with dots for estimates, bars for intervals, and a dashed zero line.",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "092": {
+  "089": {
     "text": "Recreated style, using the supplied demo data.",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "093": {
+  "090": {
     "text": "Files",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "094": {
+  "091": {
     "text": "The displayed SVG is a prepared preview generated from the CSV. The R script reproduces the same data and design in ggplot2.",
     "context": [
       "en/examples/ggplot-recreate/index.html"
     ]
   },
-  "095": {
-    "text": "Car weight and fuel economy",
-    "context": [
-      "en/examples/ggplot-recreate/index.html",
-      "en/examples/iris/index.html"
-    ]
-  },
-  "096": {
+  "092": {
     "text": "See what users ask, how Rcoder Agent responds, and preview the outputs.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "097": {
+  "093": {
     "text": "Rcoder examples | Rcoder",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "098": {
+  "094": {
     "text": "Start a conversation.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "099": {
+  "095": {
     "text": "Analyse data with AI.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "100": {
+  "096": {
     "text": "From the first question to the final report, see how an analysis comes together.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "101": {
+  "097": {
     "text": "Browse eight examples",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "102": {
+  "098": {
     "text": "Can you compare Q3 and Q4 sales?",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "103": {
+  "099": {
     "text": "Q4 was 25.1% higher. Here are the chart and briefing.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "104": {
+  "100": {
     "text": "Sales trend",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "105": {
+  "101": {
     "text": "Quarterly briefing",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "106": {
+  "102": {
     "text": "View the conversation",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "107": {
+  "103": {
     "text": "Learn R from scratch",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "108": {
+  "104": {
     "text": "Start with a vector and a mean, then ask what happens when a value is missing.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "109": {
+  "105": {
     "text": "View example",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "110": {
+  "106": {
     "text": "Test your R knowledge",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "111": {
+  "107": {
     "text": "Answer a question, get immediate feedback, and learn why.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "112": {
+  "108": {
     "text": "Recreate a figure in ggplot2",
     "context": [
-      "en/examples/index.html"
+      "en/examples/index.html",
+      "en/index.html"
     ]
   },
-  "113": {
+  "109": {
     "text": "Borrow the visual style of a paper-like figure and recreate it with your own data.",
     "context": [
-      "en/examples/index.html"
+      "en/examples/index.html",
+      "en/index.html"
     ]
   },
-  "114": {
+  "110": {
     "text": "Fit a Cox regression model",
     "context": [
-      "en/examples/index.html"
+      "en/examples/index.html",
+      "en/index.html"
     ]
   },
-  "115": {
+  "111": {
     "text": "Use example time-to-event data to fit a model and check its assumptions.",
     "context": [
-      "en/examples/index.html"
+      "en/examples/index.html",
+      "en/index.html"
     ]
   },
-  "116": {
+  "112": {
     "text": "Quarterly sales",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "117": {
+  "113": {
     "text": "vs Q3",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "118": {
+  "114": {
     "text": "From CSV checks to a quarterly report",
     "context": [
       "en/examples/index.html",
       "en/examples/report/index.html",
-      "en/examples/sales/index.html"
+      "en/examples/sales/index.html",
+      "en/index.html"
     ]
   },
-  "119": {
+  "115": {
     "text": "Check the orders, plot the trend, compare quarters, then assemble a briefing.",
     "context": [
-      "en/examples/index.html"
+      "en/examples/index.html",
+      "en/index.html"
     ]
   },
-  "120": {
+  "116": {
     "text": "Explore and compare groups",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "121": {
+  "117": {
     "text": "Compare weight and fuel economy across transmission groups in mtcars.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "122": {
+  "118": {
     "text": "Make your first ggplot2 chart",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "123": {
+  "119": {
     "text": "Start with iris data and choose the axes, colours and point shapes yourself.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "124": {
+  "120": {
     "text": "Sales trends",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "125": {
+  "121": {
     "text": ".docx",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "126": {
+  "122": {
     "text": "Turn a sales trend into Word",
     "context": [
-      "en/examples/index.html"
+      "en/examples/index.html",
+      "en/index.html"
     ]
   },
-  "127": {
+  "123": {
     "text": "Ask about the trend, then turn the results into an editable Word report.",
     "context": [
-      "en/examples/index.html"
+      "en/examples/index.html",
+      "en/index.html"
     ]
   },
-  "128": {
+  "124": {
     "text": "Ready to work with your data?",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "129": {
+  "125": {
     "text": "Open the workspace to run R yourself or ask Agent to help.",
     "context": [
       "en/examples/index.html"
     ]
   },
-  "130": {
+  "126": {
     "text": "Plot petal length and width, using colour and shape to distinguish three species.",
     "context": [
       "en/examples/iris/index.html"
     ]
   },
-  "131": {
+  "127": {
     "text": "Explore iris petal shapes with ggplot2 | Rcoder",
     "context": [
       "en/examples/iris/index.html"
     ]
   },
-  "132": {
+  "128": {
     "text": "Explore iris petal shapes with ggplot2",
     "context": [
       "en/examples/iris/index.html"
     ]
   },
-  "133": {
+  "129": {
     "text": "Plot iris petal length and width in ggplot2, with a different colour and shape for each species.",
     "context": [
       "en/examples/iris/index.html"
     ]
   },
-  "134": {
+  "130": {
     "text": "The chart is ready. Both axes are labelled in centimetres, each species has its own colour and point shape, and the legend is below the plot. I’ve included the ggplot2 script so you can adjust the styling.",
     "context": [
       "en/examples/iris/index.html"
     ]
   },
-  "135": {
+  "131": {
     "text": "Scatterplot of petal length and width for 150 irises, with three species distinguished by colour and marker shape.",
     "context": [
       "en/examples/iris/index.html"
     ]
   },
-  "136": {
+  "132": {
     "text": "Deliverables",
     "context": [
       "en/examples/iris/index.html",
       "en/examples/mtcars/index.html"
     ]
   },
-  "137": {
+  "133": {
     "text": "Find the mean of three values, then learn what changes when one value is missing.",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "138": {
+  "134": {
     "text": "Calculate your first average in R | Rcoder",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "139": {
+  "135": {
     "text": "Calculate your first average in R",
     "context": [
-      "en/examples/learn-r/index.html",
-      "en/examples/r-quiz/index.html"
+      "en/examples/learn-r/index.html"
     ]
   },
-  "140": {
+  "136": {
     "text": "Example conversation, not a live session recording.",
     "context": [
       "en/examples/learn-r/index.html",
       "en/examples/r-quiz/index.html"
     ]
   },
-  "141": {
+  "137": {
     "text": "I’m new to R. How do I find the average of 18, 20, and 22?",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "142": {
+  "138": {
     "text": "Use",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "143": {
+  "139": {
     "text": "to put the three values in a vector, then pass that vector to",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "144": {
+  "140": {
     "text": ". Try these two lines in the R console:",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "145": {
+  "141": {
     "text": "is the name you gave the vector. R prints",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "146": {
+  "142": {
     "text": "as a position marker. The answer itself is",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "147": {
+  "143": {
     "text": "Got it. What if I didn’t record the middle value?",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "148": {
+  "144": {
     "text": "for a missing value, not zero. By default,",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "149": {
+  "145": {
     "text": "returns",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "150": {
+  "146": {
     "text": "if a value is missing. With",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "151": {
+  "147": {
     "text": ", it averages just the recorded values.",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "152": {
+  "148": {
     "text": "The average happens to still be",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "153": {
+  "149": {
     "text": ", but it now describes just two readings. Try replacing",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "154": {
+  "150": {
     "text": "with",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "155": {
+  "151": {
     "text": "and see what changes.",
     "context": [
       "en/examples/learn-r/index.html"
     ]
   },
-  "156": {
-    "text": "Continue exploring",
-    "context": [
-      "en/examples/learn-r/index.html",
-      "en/examples/r-quiz/index.html"
-    ]
-  },
-  "157": {
-    "text": "Try an R quiz: filter a vector",
-    "context": [
-      "en/examples/learn-r/index.html",
-      "en/examples/r-quiz/index.html"
-    ]
-  },
-  "158": {
+  "152": {
     "text": "Compare weight, transmission and fuel economy across 32 cars in mtcars.",
     "context": [
       "en/examples/mtcars/index.html"
     ]
   },
-  "159": {
+  "153": {
     "text": "How does car weight relate to fuel economy? | Rcoder",
     "context": [
       "en/examples/mtcars/index.html"
     ]
   },
-  "160": {
+  "154": {
     "text": "How does car weight relate to fuel economy?",
     "context": [
       "en/examples/mtcars/index.html"
     ]
   },
-  "161": {
+  "155": {
     "text": "Plot car weight versus fuel economy in mtcars, and summarise the data by transmission.",
     "context": [
       "en/examples/mtcars/index.html"
     ]
   },
-  "162": {
+  "156": {
     "text": "The plot is ready. I coloured the points by transmission type; heavier cars in this sample generally get fewer miles per gallon. I’ve included a CSV with both group averages and car counts, plus the R script.",
     "context": [
       "en/examples/mtcars/index.html"
     ]
   },
-  "163": {
+  "157": {
     "text": "Scatterplot of vehicle weight versus miles per US gallon, coloured by transmission type.",
     "context": [
       "en/examples/mtcars/index.html"
     ]
   },
-  "164": {
+  "158": {
     "text": "Predict what a line of R returns, then see how logical indexing selects values.",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "165": {
+  "159": {
     "text": "Try an R quiz: filter a vector | Rcoder",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "166": {
+  "160": {
+    "text": "Try an R quiz: filter a vector",
+    "context": [
+      "en/examples/r-quiz/index.html"
+    ]
+  },
+  "161": {
     "text": "Give me an easy R quiz. Don’t tell me the answer yet.",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "167": {
+  "162": {
     "text": "Here’s a vector question. Before you run the code, what do you think the last line returns?",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "168": {
+  "163": {
     "text": "A.",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "169": {
+  "164": {
     "text": "B.",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "170": {
+  "165": {
     "text": "C.",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "171": {
+  "166": {
     "text": "I’d pick A. Doesn’t the comparison give TRUE or FALSE?",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "172": {
+  "167": {
     "text": "You’re right about the comparison:",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "173": {
+  "168": {
     "text": "gives",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "174": {
+  "169": {
     "text": ". But the outer",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "175": {
+  "170": {
     "text": "uses those flags to pick values from the original vector. The answer is",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "176": {
+  "171": {
     "text": "B: 20 and 30",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "177": {
+  "172": {
     "text": "To get the positions instead, as in option C, use",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "178": {
+  "173": {
     "text": ". It returns",
     "context": [
       "en/examples/r-quiz/index.html"
     ]
   },
-  "179": {
+  "174": {
     "text": "See how a four-turn analysis turns a sample sales CSV into a one-page report with a trend chart and quarter-on-quarter comparison.",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "180": {
+  "175": {
     "text": "From CSV checks to a quarterly report | Rcoder",
     "context": [
       "en/examples/report/index.html",
       "en/examples/sales/index.html"
     ]
   },
-  "181": {
+  "176": {
     "text": "Example conversation using synthetic orders, not a live session recording.",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "182": {
+  "177": {
     "text": "Check this order CSV and show me the monthly trend.",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "183": {
+  "178": {
     "text": "The file has 24 sample orders across 12 months, with no missing dates or amounts and no repeated order IDs. Sales trend upward overall, with some dips. January totals 3,090 and December totals 6,850.",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "184": {
+  "179": {
     "text": "Line chart for twelve monthly totals, January 3,090 and December 6,850.",
     "context": [
       "en/examples/report/index.html",
       "en/examples/word-report/index.html"
     ]
   },
-  "185": {
+  "180": {
     "text": "Monthly analysis files",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "186": {
+  "181": {
     "text": "How much higher was Q4 than Q3, in sales and percentage terms?",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "187": {
+  "182": {
     "text": "Q3 totals",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "188": {
+  "183": {
     "text": "and Q4 totals",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "189": {
+  "184": {
     "text": ". Q4 was",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "190": {
+  "185": {
     "text": "3,660 higher (+25.1%)",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "191": {
+  "186": {
     "text": ". The percentage uses Q3 as the baseline.",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "192": {
+  "187": {
     "text": "Did December account for most of the increase?",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "193": {
+  "188": {
     "text": "All three Q4 months exceeded the corresponding position within Q3 (October vs July, November vs August, December vs September). December was the biggest contributor:",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "194": {
+  "189": {
     "text": "6,850 in sales",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "195": {
+  "190": {
     "text": ", or 37.5% of Q4. The December–September difference of",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "196": {
+  "191": {
     "text": "accounts for 55.2% of the total increase. So sales were higher in all three matched months, but December contributed the most.",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "197": {
+  "192": {
     "text": "Make it a one-page briefing: the takeaway, a chart, and a table. No code.",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "198": {
+  "193": {
     "text": "The one-page briefing is ready. It leads with the 25.1% quarter-on-quarter increase, explains December’s contribution, and notes that the order totals alone cannot explain why sales changed.",
     "context": [
       "en/examples/report/index.html"
     ]
   },
-  "199": {
+  "194": {
     "text": "Deliverable",
     "context": [
       "en/examples/report/index.html",
       "en/examples/word-report/index.html"
     ]
   },
-  "200": {
-    "text": "Sales analysis in Word",
-    "context": [
-      "en/examples/report/index.html"
-    ]
-  },
-  "201": {
+  "195": {
     "text": "Follow a two-turn conversation from a sales trend to an editable Word report with a chart and a table.",
     "context": [
       "en/examples/word-report/index.html"
     ]
   },
-  "202": {
+  "196": {
     "text": "Turn a sales analysis into a Word report | Rcoder",
     "context": [
       "en/examples/word-report/index.html"
     ]
   },
-  "203": {
+  "197": {
     "text": "Turn a sales analysis into a Word report",
     "context": [
       "en/examples/word-report/index.html"
     ]
   },
-  "204": {
+  "198": {
     "text": "Example conversation using simulated orders, not a live session recording.",
     "context": [
       "en/examples/word-report/index.html"
     ]
   },
-  "205": {
+  "199": {
     "text": "Here are our recent sales. Can you check the trend?",
     "context": [
       "en/examples/word-report/index.html"
     ]
   },
-  "206": {
+  "200": {
     "text": "Sales rose overall, with a few dips. January totalled 3,090 and December reached 6,850, the highest of the 12 months. Here’s the trend chart.",
     "context": [
       "en/examples/word-report/index.html"
     ]
   },
-  "207": {
+  "201": {
     "text": "Put this into a Word document with the chart and quarterly totals.",
     "context": [
       "en/examples/word-report/index.html"
     ]
   },
-  "208": {
+  "202": {
     "text": "The Word report is ready. It includes the takeaway, the monthly chart, and a quarterly summary table. The text and table are editable.",
     "context": [
       "en/examples/word-report/index.html"
     ]
   },
-  "209": {
+  "203": {
     "text": "Rcoder is an AI agent for data analysis with R. Describe a task in plain language and get charts, reports, and code you can inspect, edit, and rerun.",
     "context": [
       "en/index.html"
     ]
   },
-  "210": {
+  "204": {
     "text": "Rcoder | AI Data Analysis Agent That Runs R",
     "context": [
       "en/index.html"
     ]
   },
-  "211": {
+  "205": {
     "text": "Rcoder | One prompt. Real data analysis.",
     "context": [
       "en/index.html"
     ]
   },
-  "212": {
+  "206": {
     "text": "Rcoder: One prompt. Real data analysis. The scatterplot shows weight and fuel economy for 32 cars in mtcars.",
     "context": [
       "en/index.html"
     ]
   },
-  "213": {
+  "207": {
     "text": "Rcoder home",
     "context": [
       "en/index.html"
     ]
   },
-  "214": {
+  "208": {
     "text": "R WORKSPACE  /  AI ANALYSIS",
     "context": [
       "en/index.html"
     ]
   },
-  "215": {
+  "209": {
     "text": "Headline rotation",
     "context": [
       "en/index.html"
     ]
   },
-  "216": {
+  "210": {
     "text": "Pause headline",
     "context": [
       "en/index.html"
     ]
   },
-  "217": {
+  "211": {
     "text": "Play headline",
     "context": [
       "en/index.html"
     ]
   },
-  "218": {
+  "212": {
     "text": "One prompt. Real data analysis.",
     "context": [
       "en/index.html"
     ]
   },
-  "219": {
+  "213": {
     "text": "One prompt.",
     "context": [
       "en/index.html"
     ]
   },
-  "220": {
+  "214": {
     "text": "Real data analysis.",
     "context": [
       "en/index.html"
     ]
   },
-  "221": {
+  "215": {
     "text": "Endless insights.",
     "context": [
       "en/index.html"
     ]
   },
-  "222": {
+  "216": {
     "text": "Rcoder takes it from there.",
     "context": [
       "en/index.html"
     ]
   },
-  "223": {
+  "217": {
     "text": "Start exploring.",
     "context": [
       "en/index.html"
     ]
   },
-  "224": {
+  "218": {
     "text": "Powerful data analysis.",
     "context": [
       "en/index.html"
     ]
   },
-  "225": {
+  "219": {
     "text": "One prompt",
     "context": [
       "en/index.html"
     ]
   },
-  "226": {
+  "220": {
     "text": "is all it takes.",
     "context": [
       "en/index.html"
     ]
   },
-  "227": {
+  "221": {
     "text": "Analysis begins with",
     "context": [
       "en/index.html"
     ]
   },
-  "228": {
+  "222": {
     "text": "a conversation.",
     "context": [
       "en/index.html"
     ]
   },
-  "229": {
+  "223": {
     "text": "Just ask.",
     "context": [
       "en/index.html"
     ]
   },
-  "230": {
+  "224": {
     "text": "Rcoder runs the analysis.",
     "context": [
       "en/index.html"
     ]
   },
-  "231": {
+  "225": {
     "text": "Think.",
     "context": [
       "en/index.html"
     ]
   },
-  "232": {
+  "226": {
     "text": "Ask.",
     "context": [
       "en/index.html"
     ]
   },
-  "233": {
+  "227": {
     "text": "Analyze.",
     "context": [
       "en/index.html"
     ]
   },
-  "234": {
+  "228": {
     "text": "Your ideas. Our code.",
     "context": [
       "en/index.html"
     ]
   },
-  "235": {
+  "229": {
     "text": "Your insights.",
     "context": [
       "en/index.html"
     ]
   },
-  "236": {
+  "230": {
     "text": "Data analysis,",
     "context": [
       "en/index.html"
     ]
   },
-  "237": {
+  "231": {
     "text": "reimagined.",
     "context": [
       "en/index.html"
     ]
   },
-  "238": {
+  "232": {
     "text": "A new way to",
     "context": [
       "en/index.html"
     ]
   },
-  "239": {
+  "233": {
     "text": "work with data.",
     "context": [
       "en/index.html"
     ]
   },
-  "240": {
+  "234": {
     "text": "Less coding.",
     "context": [
       "en/index.html"
     ]
   },
-  "241": {
+  "235": {
     "text": "More discovery.",
     "context": [
       "en/index.html"
     ]
   },
-  "242": {
+  "236": {
     "text": "Data analysis",
     "context": [
       "en/index.html"
     ]
   },
-  "243": {
+  "237": {
     "text": "at the speed of thought.",
     "context": [
       "en/index.html"
     ]
   },
-  "244": {
-    "text": "Write and run R in your browser. Check the data beside the plot, or connect your AI model to draft scripts and reports.",
+  "238": {
+    "text": "Run R in your browser and see the plots. Connect your AI model to write scripts and reports.",
     "context": [
       "en/index.html"
     ]
   },
-  "245": {
+  "239": {
     "text": "See the demo",
     "context": [
       "en/index.html"
     ]
   },
-  "246": {
+  "240": {
     "text": "Workspace screenshots",
     "context": [
       "en/index.html"
     ]
   },
-  "247": {
+  "241": {
     "text": "Choose an analysis",
     "context": [
       "en/index.html"
     ]
   },
-  "248": {
+  "242": {
     "text": "Terrain",
     "context": [
       "en/index.html"
     ]
   },
-  "249": {
+  "243": {
     "text": "Species",
     "context": [
       "en/index.html"
     ]
   },
-  "250": {
+  "244": {
     "text": "Iris",
     "context": [
       "en/index.html"
     ]
   },
-  "251": {
+  "245": {
     "text": "Data table",
     "context": [
       "en/index.html"
     ]
   },
-  "252": {
+  "246": {
     "text": "Cars",
     "context": [
       "en/index.html"
     ]
   },
-  "253": {
+  "247": {
     "text": "Time series",
     "context": [
       "en/index.html"
     ]
   },
-  "254": {
+  "248": {
     "text": "Flights",
     "context": [
       "en/index.html"
     ]
   },
-  "255": {
+  "249": {
     "text": "Report",
     "context": [
       "en/index.html"
     ]
   },
-  "256": {
+  "250": {
     "text": "Enlarge screenshot",
     "context": [
       "en/index.html"
     ]
   },
-  "257": {
+  "251": {
     "text": "View full size",
     "context": [
       "en/index.html"
     ]
   },
-  "258": {
+  "252": {
     "text": "Enlarge · Terrain",
     "context": [
       "en/index.html"
     ]
   },
-  "259": {
+  "253": {
     "text": "Rcoder in dark mode with the elevation script and its 3D surface plot side by side.",
     "context": [
       "en/index.html"
     ]
   },
-  "260": {
+  "254": {
     "text": "Map 5,307 elevations on Maunga Whau, ranging from 94 to 195 metres.",
     "context": [
       "en/index.html"
     ]
   },
-  "261": {
+  "255": {
     "text": "Download R script",
     "context": [
       "en/index.html"
     ]
   },
-  "262": {
+  "256": {
     "text": "Enlarge · Species",
     "context": [
       "en/index.html"
     ]
   },
-  "263": {
+  "257": {
     "text": "Rcoder showing petal length versus width in three species and group means in the console.",
     "context": [
       "en/index.html"
     ]
   },
-  "264": {
+  "258": {
     "text": "Compare petal measurements for 150 flowers. Setosa petals are shorter and narrower in this sample.",
     "context": [
       "en/index.html"
     ]
   },
-  "265": {
+  "259": {
     "text": "Enlarge · Data table",
     "context": [
       "en/index.html"
     ]
   },
-  "266": {
+  "260": {
     "text": "A CSV table of car models alongside a plot of weight and fuel economy with a fitted line.",
     "context": [
       "en/index.html"
     ]
   },
-  "267": {
+  "261": {
     "text": "Check 32 car models against the CSV. Heavier cars in this sample tend to travel fewer miles per gallon.",
     "context": [
       "en/index.html"
     ]
   },
-  "268": {
+  "262": {
     "text": "Enlarge · Time series",
     "context": [
       "en/index.html"
     ]
   },
-  "269": {
+  "263": {
     "text": "Monthly passenger totals from 1949 to 1960 in Rcoder, with 1960 highlighted in orange.",
     "context": [
       "en/index.html"
     ]
   },
-  "270": {
+  "264": {
     "text": "Overlay 12 years of monthly air traffic. The series peaks in July 1960 at 622,000 passengers.",
     "context": [
       "en/index.html"
     ]
   },
-  "271": {
+  "265": {
     "text": "Enlarge · Report",
     "context": [
       "en/index.html"
     ]
   },
-  "272": {
+  "266": {
     "text": "Markdown report and waiting time histogram generated in Rcoder from Old Faithful eruption records.",
     "context": [
       "en/index.html"
     ]
   },
-  "273": {
+  "267": {
     "text": "Across 272 records, the average wait was 25.5 minutes longer after eruptions lasting at least three minutes.",
     "context": [
       "en/index.html"
     ]
   },
-  "274": {
+  "268": {
     "text": "Full workspace screenshot",
     "context": [
       "en/index.html"
     ]
   },
-  "275": {
+  "269": {
     "text": "Previous",
     "context": [
       "en/index.html"
     ]
   },
-  "276": {
+  "270": {
     "text": "Next",
     "context": [
       "en/index.html"
     ]
   },
-  "277": {
+  "271": {
     "text": "Toggle original size",
     "context": [
       "en/index.html"
     ]
   },
-  "278": {
+  "272": {
     "text": "Fit",
     "context": [
       "en/index.html"
     ]
   },
-  "279": {
+  "273": {
     "text": "Close viewer",
     "context": [
       "en/index.html"
     ]
   },
-  "280": {
-    "text": "INTERACTIVE DEMO",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "281": {
-    "text": "Try an analysis with the Agent",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "282": {
-    "text": "Pick an example to explore the prompt, R code and results. The demo uses prepared examples.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "283": {
-    "text": "Interactive demo",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "284": {
-    "text": "Analysis prompt",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "285": {
-    "text": "Compare fuel economy by transmission in mtcars. Plot the two groups and calculate their average miles per gallon.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "286": {
-    "text": "Describe your analysis…",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "287": {
-    "text": "No setup needed",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "288": {
-    "text": "Show sample result",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "289": {
-    "text": "See how to run",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "290": {
-    "text": "Choose a demo scenario",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "291": {
-    "text": "Fuel economy by transmission",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "292": {
-    "text": "Analyze a CSV",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "293": {
-    "text": "Run a statistical test",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "294": {
-    "text": "Check data quality",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "295": {
-    "text": "Pause rotation",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "296": {
-    "text": "Automatic prompt rotation",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "297": {
-    "text": "Play rotation",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "298": {
-    "text": "Shows preset results. No R code is run, and no prompts are uploaded.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "299": {
-    "text": "Enable JavaScript for the demo, or open the Rcoder workspace to get started.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "300": {
-    "text": "Rcoder Agent · Sample output",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "301": {
-    "text": "Sample R code",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "302": {
-    "text": "View full-size chart",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "303": {
-    "text": "Download sample CSV",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "304": {
-    "text": "Run your task in Rcoder",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "305": {
-    "text": "Average: 17.15 mpg for automatics (19 cars) and 24.39 mpg for manuals (13 cars).",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "306": {
-    "text": "Recorded sales total 450. West is 50 higher than East.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "307": {
-    "text": "East|West",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "308": {
-    "text": "Total sales by region",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "309": {
-    "text": "Summarize my sales by region from my-sales.csv, plot the totals, and export a summary CSV.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "310": {
-    "text": "One-way ANOVA: F(2, 27) = 4.85, p = 0.0159. The boxplots show each group’s distribution.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "311": {
-    "text": "Control|Treatment 1|Treatment 2",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "312": {
-    "text": "PlantGrowth · Three groups",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "313": {
-    "text": "Compare mean dried weight across the three PlantGrowth groups with a one-way ANOVA and a boxplot.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "314": {
-    "text": "Flagged rows only. The source file is unchanged.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "315": {
-    "text": "Missing amount|Duplicate order",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "316": {
-    "text": "Sales file checks",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "317": {
-    "text": "Check my-sales.csv for missing amounts and duplicate orders, and list the row numbers.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "318": {
-    "text": "Dot plot of fuel economy for 32 cars, grouped by transmission, with a mark for each group mean.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "319": {
-    "text": "This is your prompt. The demo does not run custom prompts. Open Rcoder to run your task.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "320": {
-    "text": "Sample result expanded",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "321": {
-    "text": "Showing the code and run steps…",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "322": {
-    "text": "Sent:",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "323": {
+  "274": {
     "text": "What can Rcoder help you do?",
     "context": [
       "en/index.html"
     ]
   },
+  "275": {
+    "text": "Practice with feedback on errors.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "276": {
+    "text": "Analyze data",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "277": {
+    "text": "Ask a question and get R code.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "278": {
+    "text": "Plot data",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "279": {
+    "text": "Build and style plots with ggplot2.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "280": {
+    "text": "Recreate a chart",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "281": {
+    "text": "Apply a reference style to your data.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "282": {
+    "text": "Write Word reports",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "283": {
+    "text": "Combine charts and conclusions.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "284": {
+    "text": "Create slides",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "285": {
+    "text": "Turn results into editable PowerPoint slides.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "286": {
+    "text": "Interactive demo",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "287": {
+    "text": "Choose a prompt to see the R code, chart and explanation.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "288": {
+    "text": "Analysis prompt",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "289": {
+    "text": "Compare fuel economy by transmission in mtcars. Plot the two groups and calculate their average miles per gallon.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "290": {
+    "text": "Describe your analysis…",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "291": {
+    "text": "Show sample result",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "292": {
+    "text": "See how to run",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "293": {
+    "text": "Choose a demo scenario",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "294": {
+    "text": "Fuel economy by transmission",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "295": {
+    "text": "Analyze a CSV",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "296": {
+    "text": "Run a statistical test",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "297": {
+    "text": "Check data quality",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "298": {
+    "text": "Pause rotation",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "299": {
+    "text": "Automatic prompt rotation",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "300": {
+    "text": "Play rotation",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "301": {
+    "text": "Shows preset results. No R code is run, and no prompts are uploaded.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "302": {
+    "text": "Enable JavaScript for the demo, or open the Rcoder workspace to get started.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "303": {
+    "text": "Rcoder Agent · Sample output",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "304": {
+    "text": "Sample R code",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "305": {
+    "text": "View full-size chart",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "306": {
+    "text": "Download sample CSV",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "307": {
+    "text": "Run your task in Rcoder",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "308": {
+    "text": "Average: 17.15 mpg for automatics (19 cars) and 24.39 mpg for manuals (13 cars).",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "309": {
+    "text": "Recorded sales total 450. West is 50 higher than East.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "310": {
+    "text": "East|West",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "311": {
+    "text": "Total sales by region",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "312": {
+    "text": "Summarize my sales by region from my-sales.csv, plot the totals, and export a summary CSV.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "313": {
+    "text": "One-way ANOVA: F(2, 27) = 4.85, p = 0.0159. The boxplots show each group’s distribution.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "314": {
+    "text": "Control|Treatment 1|Treatment 2",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "315": {
+    "text": "PlantGrowth · Three groups",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "316": {
+    "text": "Compare mean dried weight across the three PlantGrowth groups with a one-way ANOVA and a boxplot.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "317": {
+    "text": "Flagged rows only. The source file is unchanged.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "318": {
+    "text": "Missing amount|Duplicate order",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "319": {
+    "text": "Sales file checks",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "320": {
+    "text": "Check my-sales.csv for missing amounts and duplicate orders, and list the row numbers.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "321": {
+    "text": "Dot plot of fuel economy for 32 cars, grouped by transmission, with a mark for each group mean.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "322": {
+    "text": "This is your prompt. The demo does not run custom prompts. Open Rcoder to run your task.",
+    "context": [
+      "en/index.html"
+    ]
+  },
+  "323": {
+    "text": "Sample result expanded",
+    "context": [
+      "en/index.html"
+    ]
+  },
   "324": {
-    "text": "Your Personal R Tutor",
+    "text": "Showing the code and run steps…",
     "context": [
       "en/index.html"
     ]
   },
   "325": {
-    "text": "Learn R at your own pace with personalised guidance, hands-on practice, and instant feedback.",
+    "text": "Sent:",
     "context": [
       "en/index.html"
     ]
   },
   "326": {
-    "text": "Beautiful Data Visualisations",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "327": {
-    "text": "Turn your data into polished, publication-ready visualisations with ggplot2.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "328": {
-    "text": "Recreate Any Chart Style",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "329": {
-    "text": "Start with a reference image and recreate sophisticated visualisations with R.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "330": {
-    "text": "Analyse Data in Plain Language",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "331": {
-    "text": "Describe what you want to discover. Let Rcoder write the code and run the analysis.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "332": {
-    "text": "Generate Professional Reports",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "333": {
-    "text": "Bring your findings, figures, and interpretations together in editable Word documents.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "334": {
-    "text": "Turn Insights into Presentations",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "335": {
-    "text": "Transform analytical results into compelling, editable PowerPoint presentations.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "336": {
     "text": "Selected examples",
     "context": [
       "en/index.html"
     ]
   },
-  "337": {
-    "text": "From a question to a result",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "338": {
-    "text": "See the chart, inspect the R code, and take the data with you. Start with a task that looks like yours.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "339": {
-    "text": "CSV analysis",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "340": {
-    "text": "From CSV checks to a sales briefing",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "341": {
-    "text": "Check a sample CSV, analyse the trend, and turn the findings into a report.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "342": {
-    "text": "View example →",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "343": {
-    "text": "Data exploration",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "344": {
-    "text": "Manual or automatic: which cars get better mileage?",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "345": {
-    "text": "Explore weight, fuel economy, and transmission type in mtcars.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "346": {
-    "text": "Data visualisation",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "347": {
-    "text": "Explore iris with ggplot2",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "348": {
-    "text": "Map species to colour to see how petal length and width differ.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "349": {
+  "327": {
     "text": "Choose the AI model that works for you.",
     "context": [
       "en/index.html"
     ]
   },
-  "350": {
+  "328": {
     "text": "Compatible endpoints are supported. Pricing and limits depend on your provider.",
     "context": [
       "en/index.html"
     ]
   },
-  "351": {
+  "329": {
     "text": "Stop and show all",
     "context": [
       "en/index.html"
     ]
   },
-  "352": {
+  "330": {
     "text": "Play carousel",
     "context": [
       "en/index.html"
     ]
   },
-  "353": {
+  "331": {
     "text": "Zhipu AI",
     "context": [
       "en/index.html"
     ]
   },
-  "354": {
+  "332": {
     "text": "FAQ",
     "context": [
       "en/index.html"
     ]
   },
-  "355": {
+  "333": {
     "text": "What is Rcoder? Do I need an API key?",
     "context": [
       "en/index.html"
     ]
   },
-  "356": {
+  "334": {
     "text": "Rcoder is an AI agent for data analysis with R. It also offers a workspace where you can run R yourself. The interactive demo and the R console don’t need a key. To analyze your data with the AI Agent, configure an API key for your model provider.",
     "context": [
       "en/index.html"
     ]
   },
-  "357": {
-    "text": "Where is my API key stored?",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "358": {
-    "text": "Rcoder lets you bring your own API key (BYOK). Your key is stored in your current browser and used to authenticate requests to the model service you configure. Use a separate key for Rcoder with only the permissions it needs. Set a short expiry if your provider supports it, and revoke the key when you no longer need it.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "359": {
-    "text": "Can Rcoder help me learn R?",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "360": {
-    "text": "Yes. Tell Rcoder what you already know and what you want to learn. It can suggest exercises at your level, walk you through your first chart with data you care about, and help you work through errors.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "361": {
+  "335": {
     "text": "Can I analyze my own reports without knowing R?",
     "context": [
       "en/index.html"
     ]
   },
-  "362": {
+  "336": {
     "text": "Yes. Import a CSV and ask in plain language, for example: “Summarize sales by month and plot the trend.” Rcoder Agent can write and run the R code and make the chart. You can check it against your data.",
     "context": [
       "en/index.html"
     ]
   },
-  "363": {
+  "337": {
     "text": "How can I tell if the results are reliable?",
     "context": [
       "en/index.html"
     ]
   },
-  "364": {
+  "338": {
     "text": "When Agent runs an analysis, R computes the numbers and generates the charts. You can inspect the code and output, make changes, and rerun it. AI can still misread a column, choose the wrong method, or misinterpret the output. Double-check important conclusions.",
     "context": [
       "en/index.html"
     ]
   },
-  "365": {
-    "text": "Does Rcoder support DeepSeek?",
+  "339": {
+    "text": "Where is my key stored and who receives my data?",
     "context": [
       "en/index.html"
     ]
   },
-  "366": {
-    "text": "Yes. Rcoder also supports providers such as OpenAI, Claude, and Gemini. Set up a provider to use Agent. No model API key is needed to run R manually.",
+  "340": {
+    "text": "The web app stores your API key in this browser. Agent sends prompts and any included files or project content to your model provider. Check its policies and your permissions before using sensitive data.",
     "context": [
       "en/index.html"
     ]
   },
-  "367": {
-    "text": "Can I use Rcoder with RStudio?",
+  "341": {
+    "text": "How do I back up a project or open it in RStudio?",
     "context": [
       "en/index.html"
     ]
   },
-  "368": {
-    "text": "Yes. Import R scripts and data files from RStudio into Rcoder, or export a project ZIP from Rcoder, unzip it, and open the",
+  "342": {
+    "text": "Web projects stay in this browser. Export a project ZIP before changing browsers, devices or domains. Unzip it and open the .Rproj file in RStudio. Install any missing packages.",
     "context": [
       "en/index.html"
     ]
   },
-  "369": {
-    "text": "file in RStudio. Some R packages may need to be installed in the new environment.",
+  "343": {
+    "text": "Should I use Rcoder Web or the DSH plugin?",
     "context": [
       "en/index.html"
     ]
   },
-  "370": {
-    "text": "Where are projects saved? Can I switch browsers?",
+  "344": {
+    "text": "Use Rcoder Web to analyze tables, make charts or write reports in your browser. If you already use DeepSeek Harness and want to recreate charts with local R, choose the Rcoder Charts plugin.",
     "context": [
       "en/index.html"
     ]
   },
-  "371": {
-    "text": "Project files are stored in your current browser by default. Before switching browsers, devices, or domains, export a ZIP and check that you can open it in the new environment. The ZIP contains project files, not the entire workspace state.",
+  "345": {
+    "text": "Start with a question",
     "context": [
       "en/index.html"
     ]
   },
-  "372": {
-    "text": "Where does my data go when I use Agent?",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "373": {
-    "text": "Agent sends requests to the model provider you configure. This can include your prompt and any attachments or project content included in the request. Check the provider’s policies and your data requirements before using sensitive data.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "374": {
-    "text": "Start your next data analysis project with Rcoder.",
-    "context": [
-      "en/index.html"
-    ]
-  },
-  "375": {
+  "346": {
     "text": "AI models",
     "context": [
       "en/index.html"
     ]
   },
-  "376": {
+  "347": {
     "text": "YouTube demo",
     "context": [
       "en/index.html"
     ]
   },
-  "377": {
-    "text": "Explore the tools from the Rcoder project.",
+  "348": {
+    "text": "Analyze data in the browser or recreate charts in R with DeepSeek Harness. See a real workspace, a plugin demo and setup instructions.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "378": {
+  "349": {
     "text": "Rcoder products | Rcoder",
     "context": [
       "en/products/index.html"
     ]
   },
-  "379": {
+  "350": {
     "text": "Two ways to use Rcoder",
     "context": [
       "en/products/index.html"
     ]
   },
-  "380": {
-    "text": "Choose the tool that fits your task.",
+  "351": {
+    "text": "Watch demo",
     "context": [
       "en/products/index.html"
     ]
   },
-  "381": {
+  "352": {
     "text": "Rcoder Web",
     "context": [
       "en/products/index.html"
     ]
   },
-  "382": {
-    "text": "An AI agent that writes and runs R code for data analysis, charts and reports.",
+  "353": {
+    "text": "Ask a question in plain language. Let AI analyze your table, plot the results and create a Word report or PowerPoint slides.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "383": {
-    "text": "dsh-rcoder-ggplot",
+  "354": {
+    "text": "No R installation needed. Connect a model to use AI.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "384": {
-    "text": "AI helps you create charts",
+  "355": {
+    "text": "Screenshot",
     "context": [
       "en/products/index.html"
     ]
   },
-  "385": {
-    "text": "A DeepSeek Harness (DSH) plugin for recreating reference charts and making R visualizations.",
+  "356": {
+    "text": "Rcoder Charts",
     "context": [
       "en/products/index.html"
     ]
   },
-  "386": {
-    "text": "Install the dsh-rcoder-ggplot plugin in DSH and launch it.",
+  "357": {
+    "text": "DSH plugin",
     "context": [
       "en/products/index.html"
     ]
   },
-  "387": {
-    "text": "Copy instruction",
+  "358": {
+    "text": "Upload a reference chart to generate editable R code. Refine colors and layout in the chat.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "388": {
+  "359": {
+    "text": "Requires DeepSeek Harness and local R. To recreate a chart, choose a model that accepts images.",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "360": {
+    "text": "Copy install prompt",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "361": {
+    "text": "Setup guide",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "362": {
+    "text": "Send this prompt to the DSH agent",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "363": {
+    "text": "Install the dsh-rcoder-ggplot plugin in DSH and tell me how to configure local R.",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "364": {
+    "text": "Manual installation",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "365": {
+    "text": "In DSH, open Plugins → Add plugin → npm and enter this package name.",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "366": {
+    "text": "Reload DSH when prompted. In Settings → Rcoder settings, detect and test R.",
+    "context": [
+      "en/products/index.html"
+    ]
+  },
+  "367": {
     "text": "Copied. Send it to your agent.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "389": {
+  "368": {
     "text": "Could not copy. Select the instruction and copy it manually.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "390": {
+  "369": {
+    "text": "Close preview",
+    "context": [
+      "en/products/index.html",
+      "shared UI"
+    ]
+  },
+  "370": {
     "text": "2025 Q4 sales briefing",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "391": {
+  "371": {
     "text": "RCODER · SAMPLE REPORT",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "392": {
+  "372": {
     "text": "Q4 sales rose 25.1% from Q3, and December contributed just over half of the increase.",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "393": {
+  "373": {
     "text": "Monthly trend",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "394": {
+  "374": {
     "text": "Monthly sales",
     "context": [
       "assets/case-report-en.html",
       "assets/case-sales-en.svg"
     ]
   },
-  "395": {
+  "375": {
     "text": "2025 synthetic monthly sales, from 3,090 in January to 6,850 in December.",
     "context": [
       "assets/case-report-en.html",
       "assets/case-sales-en.svg"
     ]
   },
-  "396": {
+  "376": {
     "text": "Sales (demo units)",
     "context": [
       "assets/case-report-en.html",
@@ -2550,350 +2424,350 @@
       "assets/case-word-sales-en.html"
     ]
   },
-  "397": {
+  "377": {
     "text": "Month · 2025",
     "context": [
       "assets/case-report-en.html",
       "assets/case-sales-en.svg"
     ]
   },
-  "398": {
+  "378": {
     "text": "Source: 24 synthetic orders from the sample CSV. Values use illustrative currency units.",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "399": {
+  "379": {
     "text": "Q4 versus Q3, month by month",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "400": {
+  "380": {
     "text": "Matched months",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "401": {
+  "381": {
     "text": "Change",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "402": {
+  "382": {
     "text": "First month: Jul → Oct",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "403": {
+  "383": {
     "text": "Second month: Aug → Nov",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "404": {
+  "384": {
     "text": "Third month: Sep → Dec",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "405": {
+  "385": {
     "text": "Quarter total",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "406": {
+  "386": {
     "text": "December accounted for 37.5% of Q4 sales. Its difference from September was 2,020, or 55.2% of the total quarter-on-quarter increase.",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "407": {
+  "387": {
     "text": "What this does not tell us",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "408": {
+  "388": {
     "text": "This sample shows when sales changed, not why. It contains no promotions, product mix or customer information, and the order values are synthetic.",
     "context": [
       "assets/case-report-en.html"
     ]
   },
-  "409": {
+  "389": {
     "text": "2025 monthly sales trends",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "410": {
+  "390": {
     "text": "Sample report using simulated orders",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "411": {
+  "391": {
     "text": "Sales rose overall, from 3,090 in January to 6,850 in December, with a few dips. Q4 sales totalled 18,250, up 25.1% from Q3.",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "412": {
+  "392": {
     "text": "Figure 1. Monthly sales (demo units)",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "413": {
+  "393": {
     "text": "Quarterly totals",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "414": {
+  "394": {
     "text": "Quarter",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "415": {
+  "395": {
     "text": "Source: 24 simulated orders, grouped by transaction month. These figures describe the trend but do not establish what caused it.",
     "context": [
       "assets/case-word-sales-en.html"
     ]
   },
-  "416": {
+  "396": {
     "text": "Adjusted hazard ratio (95% CI)",
     "context": [
       "assets/case-cox-en.svg"
     ]
   },
-  "417": {
+  "397": {
     "text": "Guided vs self-service",
     "context": [
       "assets/case-cox-en.svg"
     ]
   },
-  "418": {
+  "398": {
     "text": "Prior usage +1",
     "context": [
       "assets/case-cox-en.svg"
     ]
   },
-  "419": {
+  "399": {
     "text": "Log scale",
     "context": [
       "assets/case-cox-en.svg"
     ]
   },
-  "420": {
+  "400": {
+    "text": "Iris petal measurements",
+    "context": [
+      "assets/case-iris-en.svg"
+    ]
+  },
+  "401": {
     "text": "Petal length and width for 150 flowers in three species.",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "421": {
+  "402": {
     "text": "Petal width (cm)",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "422": {
+  "403": {
     "text": "Petal length (cm)",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "423": {
+  "404": {
     "text": "setosa",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "424": {
+  "405": {
     "text": "versicolor",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "425": {
+  "406": {
     "text": "virginica",
     "context": [
       "assets/case-iris-en.svg"
     ]
   },
-  "426": {
+  "407": {
     "text": "Paper-style reference",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "427": {
+  "408": {
     "text": "Four synthetic estimates with 95% intervals; vertical dashed line at zero.",
     "context": [
       "assets/case-recreate-reference-en.svg",
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "428": {
+  "409": {
     "text": "95% intervals",
     "context": [
       "assets/case-recreate-reference-en.svg",
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "429": {
+  "410": {
     "text": "I",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "430": {
+  "411": {
     "text": "II",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "431": {
+  "412": {
     "text": "III",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "432": {
+  "413": {
     "text": "IV",
     "context": [
       "assets/case-recreate-reference-en.svg"
     ]
   },
-  "433": {
+  "414": {
     "text": "Difference vs. control (percentage points)",
     "context": [
       "assets/case-recreate-reference-en.svg",
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "434": {
+  "415": {
     "text": "Recreated plot with demo data",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "435": {
+  "416": {
     "text": "A",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "436": {
+  "417": {
     "text": "B",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "437": {
+  "418": {
     "text": "C",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "438": {
+  "419": {
     "text": "D",
     "context": [
       "assets/case-recreate-result-en.svg"
     ]
   },
-  "439": {
+  "420": {
     "text": "Motor Trend cars: vehicle weight and fuel economy by transmission",
     "context": [
       "assets/mtcars-chart.svg"
     ]
   },
-  "440": {
+  "421": {
     "text": "Weight and fuel economy",
     "context": [
       "assets/mtcars-chart.svg"
     ]
   },
-  "441": {
+  "422": {
     "text": "mtcars · 32 models",
     "context": [
       "assets/mtcars-chart.svg"
     ]
   },
-  "442": {
+  "423": {
     "text": "Weight (1,000 lb)",
     "context": [
       "assets/mtcars-chart.svg"
     ]
   },
-  "443": {
+  "424": {
     "text": "Fuel economy (US mpg)",
     "context": [
       "assets/mtcars-chart.svg",
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "444": {
+  "425": {
     "text": "Automatic",
     "context": [
       "assets/mtcars-chart.svg",
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "445": {
+  "426": {
     "text": "Manual",
     "context": [
       "assets/mtcars-chart.svg",
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "446": {
+  "427": {
     "text": "Fuel economy by transmission · mtcars",
     "context": [
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "447": {
+  "428": {
     "text": "Group mean",
     "context": [
       "assets/mtcars-transmission-en.svg"
     ]
   },
-  "448": {
+  "429": {
     "text": "Language",
     "context": [
       "shared UI"
     ]
   },
-  "449": {
-    "text": "Close preview",
-    "context": [
-      "shared UI"
-    ]
-  },
-  "450": {
+  "430": {
     "text": "The chart could not load.",
     "context": [
       "shared UI"
     ]
   },
-  "451": {
+  "431": {
     "text": "Empty file",
     "context": [
       "shared UI"
     ]
   },
-  "452": {
+  "432": {
     "text": "Opening…",
     "context": [
       "shared UI"
     ]
   },
-  "453": {
+  "433": {
     "text": "The preview could not open. Close it and try again.",
     "context": [
       "shared UI"
