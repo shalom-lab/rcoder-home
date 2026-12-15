@@ -62,3 +62,25 @@ for (const page of ['docs/index.html', 'docs/en/index.html']) {
   }
 }
 console.log('Both locales: mtcars chart and downloads, shared CSV inputs, totals, and missing value.');
+
+for (const page of ['docs/index.html', 'docs/en/index.html']) {
+  const html = readFileSync(page, 'utf8');
+  const locale = page.includes('/en/') ? 'en' : 'zh';
+  const shots = [...html.matchAll(/<figure id="shot-([a-z]+)"[^>]*>([\s\S]*?)<\/figure>/g)];
+  assert.deepEqual(shots.map(([, id]) => id), ['surface', 'iris', 'cars', 'season', 'report']);
+  for (const [i, [, id, figure]] of shots.entries()) {
+    const path = (locale === 'en' ? '../' : '') + 'assets/screenshots/';
+    const image = path + id + '-' + locale + '.png';
+    const script = path + (id === 'report' ? 'report-' + locale : id) + '.R';
+    assert.ok(html.includes('href="' + image + '" aria-controls="shot-' + id + '"'), image);
+    assert.ok(figure.includes('src="' + image + '"') && figure.includes('href="' + image + '"'), image);
+    assert.match(figure, /alt="[^"]+"/);
+    assert.ok(figure.includes(i ? 'loading="lazy"' : 'fetchpriority="high"'), image);
+    const png = readFileSync(resolve(dirname(page), image));
+    assert.equal(png.toString('ascii', 1, 4), 'PNG');
+    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [2112, 1140], image);
+    assert.ok(figure.includes('href="' + script + '" download'), script);
+    assert.match(readFileSync(resolve(dirname(page), script), 'utf8'), /datasets::/);
+  }
+}
+console.log('Workspace gallery: 5 screenshots and reproducible script links per language.');
