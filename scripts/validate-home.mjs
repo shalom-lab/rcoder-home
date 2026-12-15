@@ -127,6 +127,7 @@ for (const route of ['', 'about/', 'products/', 'examples/', ...slugs.map(slug =
   for (const loc of locales) {
     const at = (loc === 'zh-CN' ? '' : loc + '/') + route;
     const raw = readFileSync(resolve('docs', at, 'index.html'), 'utf8');
+    if (!route) validateGallery(raw, loc, at);
     const url = new URL(at, origin);
     assert.equal(raw.match(/<html lang="([^"]+)"/)?.[1], language(loc), at);
     assert.ok(raw.includes('content="noindex, follow"'), at);
@@ -158,3 +159,25 @@ for (const route of ['', 'about/', 'products/', 'examples/', ...slugs.map(slug =
 console.log(`Verified ${locales.length * (4 + slugs.length)} landing pages across ${locales.length} languages, with equivalent-page switching and valid local assets.`);
 
 await import('./validate-language.mjs');
+
+function validateGallery(html, locale, path) {
+  const lang = locale === 'zh-CN' ? 'zh' : locale;
+  const root = (path ? '../' : '') + 'assets/screenshots/';
+  const shots = [...html.matchAll(/<figure id="shot-([a-z]+)"[^>]*>([\s\S]*?)<\/figure>/g)];
+  assert.deepEqual(shots.map(([, id]) => id), ['surface', 'iris', 'cars', 'season', 'report'], locale);
+  assert.match(html, /data-locale-anchors="[^"]*\bgallery\b/, locale);
+  for (const [i, [, id, figure]] of shots.entries()) {
+    const image = root + id + '-' + lang + '.png';
+    const script = root + (id === 'report' ? 'report-' + lang : id) + '.R';
+    assert.ok(html.includes('href="' + image + '" aria-controls="shot-' + id + '"'), image);
+    assert.ok(figure.includes('src="' + image + '"') && figure.includes('href="' + image + '"'), image);
+    assert.match(figure, /alt="[^"]+"/);
+    assert.ok(figure.includes(i ? 'loading="lazy"' : 'fetchpriority="high"'), image);
+    const png = readFileSync(resolve('docs', path, image));
+    assert.equal(png.toString('ascii', 1, 4), 'PNG');
+    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [2112, 1140], image);
+    assert.ok(figure.includes('href="' + script + '" download'), script);
+    assert.match(readFileSync(resolve('docs', path, script), 'utf8'), /datasets::/);
+  }
+}
+console.log('Workspace gallery: 5 original captures and runnable script links in each of 10 locales.');

@@ -5,7 +5,7 @@ import re, json
 ROOT=Path(__file__).resolve().parents[2]
 DOCS=ROOT/'docs'
 LOCALES=['zh-CN','en','ja','es','fr','de','ru','pt','zh-hant','ko']
-ATTRS={'alt','title','aria-label','placeholder','data-chart-alt','data-custom','data-detail','data-done','data-example','data-failure','data-hero-pause','data-hero-play','data-idle','data-labels','data-note','data-pause','data-play','data-prompt','data-running','data-sent','data-stop','data-success','data-title'}
+ATTRS={'alt','title','aria-label','placeholder','data-chart-alt','data-custom','data-detail','data-done','data-example','data-failure','data-fit','data-hero-pause','data-hero-play','data-idle','data-labels','data-note','data-pause','data-play','data-prompt','data-running','data-sent','data-stop','data-success','data-title'}
 NO_TRANSLATE={'Rcoder','Rcoder Agent','GitHub','DeepSeek','OpenAI','Gemini','Claude','Qwen','Kimi','MiniMax','Zhipu','SiliconFlow','Ollama','R','CSV','SVG','HTML','DOCX','R CONSOLE','QUICK DEMO','AGENT','Q1','Q2','Q3','Q4','R script','mtcars.R'}
 def template_paths():
  return [*sorted((DOCS/'en').rglob('index.html')), DOCS/'assets/case-report-en.html', DOCS/'assets/case-word-sales-en.html']
@@ -48,14 +48,14 @@ def build():
   types.setdefault(v[raw],set()).add(ctx)
  for p in template_paths():
   for e,ty,a in slots(parse(p)):
-   add(key(value(e,ty,a)),str(p.relative_to(DOCS)))
+   add(key(value(e,ty,a)),p.relative_to(DOCS).as_posix())
  for p in svg_templates():
-  for e,ty,a in svg_slots(etree.parse(str(p))):add(key(value(e,ty,a)),str(p.relative_to(DOCS)))
+  for e,ty,a in svg_slots(etree.parse(str(p))):add(key(value(e,ty,a)),p.relative_to(DOCS).as_posix())
  for raw in ['Language','Close preview','The chart could not load.','Empty file','Opening…','The preview could not open. Close it and try again.']:
   add(raw,'shared UI')
  return v,types
 if __name__=='__main__':
  v,t=build()
  out=ROOT/'scripts/i18n/source.json'
- out.write_text(json.dumps({i:{'text':raw,'context':sorted(t[i])} for raw,i in v.items()},ensure_ascii=False,indent=2)+'\n')
+ out.write_bytes((json.dumps({i:{'text':raw,'context':sorted(t[i])} for raw,i in v.items()},ensure_ascii=False,indent=2)+'\n').encode('utf-8'))
  print(len(v),out)

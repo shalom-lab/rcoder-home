@@ -45,8 +45,8 @@
     }
     return deck;
   }
-  let deck = newDeck(motion.matches ? 0 : -1);
-  const history = { index: motion.matches ? 0 : deck.shift(), timer: 0, inView: true, playing: !motion.matches };
+  let deck = newDeck(0);
+  const history = { index: 0, timer: 0, inView: true, playing: !motion.matches };
   const canRun = () => history.playing && history.inView && !document.hidden;
   function paint(line, count = Infinity, cursor = false) {
     let left = count;
@@ -95,7 +95,7 @@
   }
   function showState() {
     toggle.setAttribute('aria-pressed', String(history.playing));
-    control.textContent = history.playing ? toggle.dataset.heroPause : toggle.dataset.heroPlay;
+    toggle.title = control.textContent = history.playing ? toggle.dataset.heroPause : toggle.dataset.heroPlay;
   }
   toggle.addEventListener('click', () => {
     history.playing = !history.playing;

@@ -1,6 +1,6 @@
 # Rcoder Home (test)
  
-Rcoder Agent bilingual interactive landing page. The demo uses four prepared examples; it never uploads prompts or calls an AI model.
+Rcoder Agent multilingual interactive landing page. The demo uses four prepared examples; it never uploads prompts or calls an AI model.
  
 Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The **Deploy Rcoder Home to GitHub Pages** workflow validates and publishes `docs/` on pushes to `main`. For the first deployment after selecting the source, use **Actions → Deploy Rcoder Home to GitHub Pages → Run workflow** on `main` if no run is active. The test pages use `noindex`; public access remains possible. No product code, GIF reference, or private recordings are included.
 
@@ -30,3 +30,17 @@ Build with Python 3 and `lxml`: `python scripts/i18n/build.py`. The generated pa
 are checked in so GitHub Pages does not need Python. Run
 `python scripts/i18n/build.py --check` and `node scripts/validate-home.mjs`
 before committing changes. Keep the previews noindex.
+
+## Workspace screenshots
+
+The gallery in all ten language editions uses real Rcoder Web sessions with built-in R datasets. Files in [docs/assets/screenshots](docs/assets/screenshots/) include five 2112 × 1140 PNGs per language and the R scripts used to produce them. Each edition uses the corresponding Rcoder interface. The four prepared Agent prompts remain separate from these live R runs.
+
+| Example | Run in a fresh project | Capture |
+| --- | --- | --- |
+| Maunga Whau | `surface.R` | Dark theme, elevation surface and console range |
+| Iris | `iris.R` | Scatter plot and species means |
+| Road tests | `cars.R` | Open the exported `cars.csv` alongside the plot |
+| Air travel | `season.R` | Seasonal profiles and peak month |
+| Old Faithful | `report-<locale>.R` | Open `report.md` beside the histogram with the console collapsed |
+
+For matching captures, use a 1408 × 760 viewport at 1.5× device scale with the Agent panel collapsed. Set Files to 250 px and Plots to 620 px. Use a fresh browser profile without account or model credentials. Run `node scripts/validate-home.mjs` after updating the gallery.

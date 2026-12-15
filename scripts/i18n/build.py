@@ -25,7 +25,7 @@ HEAD_START='<!-- rlocale-assets:start -->'
 HEAD_END='<!-- rlocale-assets:end -->'
 HEAD_REGEX=r'<!-- rlocale-assets:start -->[\s\S]*?<!-- rlocale-assets:end -->\n?'
 ALT_REGEX=r'[ \t]*<link\s+rel="alternate"\s+hreflang="[^"]+"\s+href="[^"]+"[^>]*>\s*\n?'
-JS_ROUTE_IDS={'index.html':['top','main','workflow','demo','faq','agent-preview','capabilities','models','footer'],'examples/index.html':['main','example-list']}
+JS_ROUTE_IDS={'index.html':['top','main','gallery','workflow','demo','faq','agent-preview','capabilities','models','footer'],'examples/index.html':['main','example-list']}
 NAMES_EN={'Language':'Language'}
 NAMES_ZH={'Language':'语言'}
 OUTFILES={}
@@ -43,6 +43,8 @@ def relto(page,target):
 def esc(s):return escape(s,quote=True)
 def local_asset(path,lang,localizable):
  if lang in {'en','zh-CN'}:return path
+ if re.fullmatch(r'assets/screenshots/[a-z]+-en\.(?:png|R)',path):
+  return path.replace('-en.',f'-{lang}.')
  if path in localizable:
   return path[:-7]+f'-{lang}.svg' if path.endswith('-en.svg') else path[:-4]+f'-{lang}.svg'
  if re.fullmatch(r'assets/case-(?:report|word-sales)-en\.html',path):
@@ -102,7 +104,7 @@ def add_traditional_footer(tree):
 def generate(allowed):
  data,contexts=build()
  source={i:{'text':raw,'context':sorted(contexts[i])} for raw,i in data.items()}
- expected=json.loads((BASE/'source.json').read_text())
+ expected=json.loads((BASE/'source.json').read_text(encoding='utf-8'))
  if source!=expected:
   # Shared navigation changes do not enter the English content inventory.
   missing=[x for x in expected if x not in source or expected[x]['text']!=source[x]['text']]
@@ -115,9 +117,9 @@ def generate(allowed):
    if not sourcefile.startswith('en/'):continue
    content=sourcefile[3:]
    p=DOCS/(prefix(lang)+content)
-   write(p,apply_shared(p.read_text(),lang,content,names))
+   write(p,apply_shared(p.read_text(encoding='utf-8'),lang,content,names))
  for lang in allowed:
-  mapping=json.loads((BASE/(lang+'.json')).read_text())
+  mapping=json.loads((BASE/(lang+'.json')).read_text(encoding='utf-8'))
   if set(mapping)!=set(expected) or any(not isinstance(s,str) or not s.strip() for s in mapping.values()):
    raise ValueError(f'{lang}: missing {set(expected)-set(mapping)}; extra {set(mapping)-set(expected)}')
   tr={raw:mapping[n] for raw,n in data.items()}
@@ -179,9 +181,9 @@ def main():
  diffs=[]
  for p,text in OUTFILES.items():
   if a.check:
-   if not p.exists() or p.read_text()!=text:diffs.append(p.relative_to(ROOT))
+   if not p.exists() or p.read_text(encoding='utf-8')!=text:diffs.append(p.relative_to(ROOT))
   else:
-   p.parent.mkdir(parents=True,exist_ok=True);p.write_text(text,encoding='utf-8')
+   p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(text.encode('utf-8'))
  if diffs:raise ValueError(f'{len(diffs)} generated files need rebuilding: {diffs[:4]}')
  print(f'{len(OUTFILES)} locale pages, art assets and sitemap {"checked" if a.check else "built"}.')
 if __name__=='__main__':main()
