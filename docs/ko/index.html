@@ -20,8 +20,9 @@
 <title>Rcoder | R로 실행하는 AI 데이터 분석 에이전트</title>
 <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="../assets/screenshots/previews/surface-ko.webp">
 <link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css?v=home-10">
+<link rel="stylesheet" href="../styles.css?v=home-11">
 <script src="../app.js?v=home-6" defer></script>
+<script src="../media-viewer.js?v=1" defer></script>
 <script src="../composer.js?v=5" defer></script>
 <script src="../hero-typing.js?v=3" defer></script>
 <meta name="robots" content="noindex, follow">
@@ -84,7 +85,8 @@
             <p class="hero-description">브라우저에서 R을 실행하고 그래프를 확인하세요. 사용 중인 AI 모델을 연결하면 스크립트와 보고서를 작성할 수 있습니다.</p>
             <div class="actions">
               <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">작업 공간 열기</a>
-              <a class="button button-quiet" href="#agent-preview">데모 보기</a>
+              <a class="button button-quiet hero-video" href="../assets/products/web-en.mp4" type="video/mp4"><svg aria-hidden="true" width="14" height="14" viewbox="0 0 16 16" fill="currentColor"><path d="M3 1l12 7-12 7z"></path></svg><span>영상 보기</span> <time datetime="PT46S">0:46</time></a>
+              <a class="hero-demo" href="#agent-preview">인터랙티브 데모</a>
             </div>
           </div>
         </div>
@@ -287,6 +289,11 @@
       <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">작업 공간 열기</a>
     </div></div>
   </section>
+
+  <dialog class="product-viewer">
+   <button type="button" aria-label="미리 보기 닫기">×</button>
+   <div></div>
+  </dialog>
 </main>
 <footer class="site-footer" id="footer">
   <div class="shell footer-frame">

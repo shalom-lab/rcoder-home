@@ -20,8 +20,9 @@
 <title>Rcoder｜Rを動かすデータ分析AIエージェント</title>
 <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="../assets/screenshots/previews/surface-ja.webp">
 <link rel="icon" href="../assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css?v=home-10">
+<link rel="stylesheet" href="../styles.css?v=home-11">
 <script src="../app.js?v=home-6" defer></script>
+<script src="../media-viewer.js?v=1" defer></script>
 <script src="../composer.js?v=5" defer></script>
 <script src="../hero-typing.js?v=3" defer></script>
 <meta name="robots" content="noindex, follow">
@@ -84,7 +85,8 @@
             <p class="hero-description">ブラウザで R を実行し、グラフを確認。お使いの AI モデルを接続して、スクリプトやレポートを作成できます。</p>
             <div class="actions">
               <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">ワークスペースを開く</a>
-              <a class="button button-quiet" href="#agent-preview">デモを見る</a>
+              <a class="button button-quiet hero-video" href="../assets/products/web-en.mp4" type="video/mp4"><svg aria-hidden="true" width="14" height="14" viewbox="0 0 16 16" fill="currentColor"><path d="M3 1l12 7-12 7z"></path></svg><span>動画を見る</span> <time datetime="PT46S">0:46</time></a>
+              <a class="hero-demo" href="#agent-preview">体験デモ</a>
             </div>
           </div>
         </div>
@@ -287,6 +289,11 @@
       <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">ワークスペースを開く</a>
     </div></div>
   </section>
+
+  <dialog class="product-viewer">
+   <button type="button" aria-label="プレビューを閉じる">×</button>
+   <div></div>
+  </dialog>
 </main>
 <footer class="site-footer" id="footer">
   <div class="shell footer-frame">

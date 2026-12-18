@@ -107,13 +107,6 @@ body.case-page .case-index-hero.hero-showcase,.about-hero{position:relative;isol
 #plugin-setup{margin-top:18px;border-top:1px solid var(--line);font-size:.93rem;overflow-wrap:anywhere}
 #plugin-setup h3{margin-top:16px;font-size:1rem}
 #plugin-install-prompt,#plugin-setup code{display:block;padding:10px 12px;background:#f2f6ff;border-radius:8px;color:#1a396f;user-select:all;margin-top:8px}
-html:has(.product-viewer[open]){overflow:hidden}
-.product-viewer{width:min(96vw,1440px);max-width:none;max-height:none;background:#101b2e;color:white;border:0;border-radius:14px;padding:0}
-.product-viewer::backdrop{background:#071322d9}
-.product-viewer button{display:block;margin-left:auto;background:transparent;color:white;border:0;width:46px;height:44px;font-size:1.5rem;line-height:1}
-.product-viewer button:focus-visible{outline-offset:-4px}
-.product-viewer :is(img,video){width:100%;max-height:calc(96dvh - 44px);display:block;object-fit:contain}
-.product-viewer a{display:block;padding:14px;text-align:center;text-decoration:underline}
 @media(min-width:901px){
  .product-grid{grid-template-rows:repeat(6,auto);row-gap:0}
  .product-grid:has(.setup-toggle[aria-expanded=true]) .product-card:first-child{grid-row:span 5}

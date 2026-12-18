@@ -160,7 +160,7 @@ def generate(allowed):
    raw=re.sub(HEAD_REGEX,'',raw)
    t=html.document_fromstring(raw);translate(t,slots(t))
    t.set('lang',LANG_TAG[lang])
-   if lang=='zh-hant' and content=='products/index.html':
+   if lang=='zh-hant' and content in {'index.html','products/index.html'}:
     # Use the time badges of the Chinese cuts, whose narration lengths differ.
     cn=html.document_fromstring(OUTFILES[DOCS/content])
     for badge,source in zip(t.xpath('//time'),cn.xpath('//time'),strict=True):

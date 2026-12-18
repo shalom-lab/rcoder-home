@@ -20,8 +20,9 @@
 <title>Rcoder｜用 R 运行数据分析的 AI Agent</title>
 <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/screenshots/previews/surface-zh.webp">
 <link rel="icon" href="assets/rcoder.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=home-10">
+<link rel="stylesheet" href="styles.css?v=home-11">
 <script src="app.js?v=home-6" defer></script>
+<script src="media-viewer.js?v=1" defer></script>
 <script src="composer.js?v=5" defer></script>
 <script src="hero-typing.js?v=3" defer></script>
 <meta name="robots" content="noindex, follow">
@@ -84,7 +85,8 @@
             <p class="hero-description">在浏览器里运行 R，直接看数据和图表。接入自己的 AI 模型，让 Agent 写脚本、出报告。</p>
             <div class="actions">
               <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a>
-              <a class="button button-quiet" href="#agent-preview">看互动演示</a>
+              <a class="button button-quiet hero-video" href="assets/products/web-zh.mp4" type="video/mp4"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1l12 7-12 7z"/></svg><span>观看介绍</span> <time datetime="PT50S">0:50</time></a>
+              <a class="hero-demo" href="#agent-preview">互动演示</a>
             </div>
           </div>
         </div>
@@ -287,6 +289,11 @@
       <a class="button button-primary" href="https://rcoder.rlearner.com/" target="_blank" rel="noopener noreferrer">打开工作区</a>
     </div></div>
   </section>
+
+  <dialog class="product-viewer">
+   <button type="button" aria-label="关闭预览">×</button>
+   <div></div>
+  </dialog>
 </main>
 <footer class="site-footer" id="footer">
   <div class="shell footer-frame">

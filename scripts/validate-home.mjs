@@ -199,6 +199,16 @@ console.log(`Verified ${locales.length * (4 + slugs.length)} landing pages acros
 await import('./validate-language.mjs');
 
 function validateHomepage(html, locale, path) {
+  const chinese = ['zh-CN', 'zh-hant'].includes(locale);
+  const film = chinese ? 'zh' : 'en';
+  const seconds = chinese ? 50 : 46;
+  assert.deepEqual([...html.matchAll(/href="[^"]*assets\/products\/([^"]+)\.mp4"/g)].map(m => m[1]), ['web-' + film], locale);
+  assert.ok(html.includes('hero-video" href="' + (path ? '../' : '') + 'assets/products/web-' + film + '.mp4" type="video/mp4"'), locale);
+  assert.ok(html.includes('<time datetime="PT' + seconds + 'S">0:' + seconds + '</time>'), locale);
+  assert.match(html, /href="#agent-preview"/, locale);
+  assert.match(html, /<dialog class="product-viewer">/, locale);
+  assert.match(html, /media-viewer\.js\?v=/, locale);
+  assert.doesNotMatch(html, /<video\b|(?:src|poster)="[^"]+\.(?:mp4|vtt)"|assets\/products\/[^"]+\.webp/i, locale);
   const titles = [...html.matchAll(/data-hero-line="(\d+)"[^>]*>(.*?)<\/span>\s*(?:\r?\n|$)/g)];
   assert.deepEqual(titles.map(m => Number(m[1])), Array.from({length:14}, (_,i) => i), locale);
   const full = titles.map(m => m[2].replace(/<[^>]+>/g, '').trim());

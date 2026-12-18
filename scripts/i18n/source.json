@@ -1592,289 +1592,289 @@
     ]
   },
   "239": {
-    "text": "See the demo",
+    "text": "Watch video",
     "context": [
       "en/index.html"
     ]
   },
   "240": {
-    "text": "Workspace screenshots",
+    "text": "Interactive demo",
     "context": [
       "en/index.html"
     ]
   },
   "241": {
-    "text": "Choose an analysis",
+    "text": "Workspace screenshots",
     "context": [
       "en/index.html"
     ]
   },
   "242": {
-    "text": "Terrain",
+    "text": "Choose an analysis",
     "context": [
       "en/index.html"
     ]
   },
   "243": {
-    "text": "Species",
+    "text": "Terrain",
     "context": [
       "en/index.html"
     ]
   },
   "244": {
-    "text": "Iris",
+    "text": "Species",
     "context": [
       "en/index.html"
     ]
   },
   "245": {
-    "text": "Data table",
+    "text": "Iris",
     "context": [
       "en/index.html"
     ]
   },
   "246": {
-    "text": "Cars",
+    "text": "Data table",
     "context": [
       "en/index.html"
     ]
   },
   "247": {
-    "text": "Time series",
+    "text": "Cars",
     "context": [
       "en/index.html"
     ]
   },
   "248": {
-    "text": "Flights",
+    "text": "Time series",
     "context": [
       "en/index.html"
     ]
   },
   "249": {
-    "text": "Report",
+    "text": "Flights",
     "context": [
       "en/index.html"
     ]
   },
   "250": {
-    "text": "Enlarge screenshot",
+    "text": "Report",
     "context": [
       "en/index.html"
     ]
   },
   "251": {
-    "text": "View full size",
+    "text": "Enlarge screenshot",
     "context": [
       "en/index.html"
     ]
   },
   "252": {
-    "text": "Enlarge · Terrain",
+    "text": "View full size",
     "context": [
       "en/index.html"
     ]
   },
   "253": {
-    "text": "Rcoder in dark mode with the elevation script and its 3D surface plot side by side.",
+    "text": "Enlarge · Terrain",
     "context": [
       "en/index.html"
     ]
   },
   "254": {
-    "text": "Map 5,307 elevations on Maunga Whau, ranging from 94 to 195 metres.",
+    "text": "Rcoder in dark mode with the elevation script and its 3D surface plot side by side.",
     "context": [
       "en/index.html"
     ]
   },
   "255": {
-    "text": "Download R script",
+    "text": "Map 5,307 elevations on Maunga Whau, ranging from 94 to 195 metres.",
     "context": [
       "en/index.html"
     ]
   },
   "256": {
-    "text": "Enlarge · Species",
+    "text": "Download R script",
     "context": [
       "en/index.html"
     ]
   },
   "257": {
-    "text": "Rcoder showing petal length versus width in three species and group means in the console.",
+    "text": "Enlarge · Species",
     "context": [
       "en/index.html"
     ]
   },
   "258": {
-    "text": "Compare petal measurements for 150 flowers. Setosa petals are shorter and narrower in this sample.",
+    "text": "Rcoder showing petal length versus width in three species and group means in the console.",
     "context": [
       "en/index.html"
     ]
   },
   "259": {
-    "text": "Enlarge · Data table",
+    "text": "Compare petal measurements for 150 flowers. Setosa petals are shorter and narrower in this sample.",
     "context": [
       "en/index.html"
     ]
   },
   "260": {
-    "text": "A CSV table of car models alongside a plot of weight and fuel economy with a fitted line.",
+    "text": "Enlarge · Data table",
     "context": [
       "en/index.html"
     ]
   },
   "261": {
-    "text": "Check 32 car models against the CSV. Heavier cars in this sample tend to travel fewer miles per gallon.",
+    "text": "A CSV table of car models alongside a plot of weight and fuel economy with a fitted line.",
     "context": [
       "en/index.html"
     ]
   },
   "262": {
-    "text": "Enlarge · Time series",
+    "text": "Check 32 car models against the CSV. Heavier cars in this sample tend to travel fewer miles per gallon.",
     "context": [
       "en/index.html"
     ]
   },
   "263": {
-    "text": "Monthly passenger totals from 1949 to 1960 in Rcoder, with 1960 highlighted in orange.",
+    "text": "Enlarge · Time series",
     "context": [
       "en/index.html"
     ]
   },
   "264": {
-    "text": "Overlay 12 years of monthly air traffic. The series peaks in July 1960 at 622,000 passengers.",
+    "text": "Monthly passenger totals from 1949 to 1960 in Rcoder, with 1960 highlighted in orange.",
     "context": [
       "en/index.html"
     ]
   },
   "265": {
-    "text": "Enlarge · Report",
+    "text": "Overlay 12 years of monthly air traffic. The series peaks in July 1960 at 622,000 passengers.",
     "context": [
       "en/index.html"
     ]
   },
   "266": {
-    "text": "Markdown report and waiting time histogram generated in Rcoder from Old Faithful eruption records.",
+    "text": "Enlarge · Report",
     "context": [
       "en/index.html"
     ]
   },
   "267": {
-    "text": "Across 272 records, the average wait was 25.5 minutes longer after eruptions lasting at least three minutes.",
+    "text": "Markdown report and waiting time histogram generated in Rcoder from Old Faithful eruption records.",
     "context": [
       "en/index.html"
     ]
   },
   "268": {
-    "text": "Full workspace screenshot",
+    "text": "Across 272 records, the average wait was 25.5 minutes longer after eruptions lasting at least three minutes.",
     "context": [
       "en/index.html"
     ]
   },
   "269": {
-    "text": "Previous",
+    "text": "Full workspace screenshot",
     "context": [
       "en/index.html"
     ]
   },
   "270": {
-    "text": "Next",
+    "text": "Previous",
     "context": [
       "en/index.html"
     ]
   },
   "271": {
-    "text": "Toggle original size",
+    "text": "Next",
     "context": [
       "en/index.html"
     ]
   },
   "272": {
-    "text": "Fit",
+    "text": "Toggle original size",
     "context": [
       "en/index.html"
     ]
   },
   "273": {
-    "text": "Close viewer",
+    "text": "Fit",
     "context": [
       "en/index.html"
     ]
   },
   "274": {
-    "text": "What can Rcoder help you do?",
+    "text": "Close viewer",
     "context": [
       "en/index.html"
     ]
   },
   "275": {
-    "text": "Practice with feedback on errors.",
+    "text": "What can Rcoder help you do?",
     "context": [
       "en/index.html"
     ]
   },
   "276": {
-    "text": "Analyze data",
+    "text": "Practice with feedback on errors.",
     "context": [
       "en/index.html"
     ]
   },
   "277": {
-    "text": "Ask a question and get R code.",
+    "text": "Analyze data",
     "context": [
       "en/index.html"
     ]
   },
   "278": {
-    "text": "Plot data",
+    "text": "Ask a question and get R code.",
     "context": [
       "en/index.html"
     ]
   },
   "279": {
-    "text": "Build and style plots with ggplot2.",
+    "text": "Plot data",
     "context": [
       "en/index.html"
     ]
   },
   "280": {
-    "text": "Recreate a chart",
+    "text": "Build and style plots with ggplot2.",
     "context": [
       "en/index.html"
     ]
   },
   "281": {
-    "text": "Apply a reference style to your data.",
+    "text": "Recreate a chart",
     "context": [
       "en/index.html"
     ]
   },
   "282": {
-    "text": "Write Word reports",
+    "text": "Apply a reference style to your data.",
     "context": [
       "en/index.html"
     ]
   },
   "283": {
-    "text": "Combine charts and conclusions.",
+    "text": "Write Word reports",
     "context": [
       "en/index.html"
     ]
   },
   "284": {
-    "text": "Create slides",
+    "text": "Combine charts and conclusions.",
     "context": [
       "en/index.html"
     ]
   },
   "285": {
-    "text": "Turn results into editable PowerPoint slides.",
+    "text": "Create slides",
     "context": [
       "en/index.html"
     ]
   },
   "286": {
-    "text": "Interactive demo",
+    "text": "Turn results into editable PowerPoint slides.",
     "context": [
       "en/index.html"
     ]
@@ -2234,148 +2234,149 @@
     ]
   },
   "346": {
+    "text": "Close preview",
+    "context": [
+      "en/index.html",
+      "en/products/index.html",
+      "shared UI"
+    ]
+  },
+  "347": {
     "text": "AI models",
     "context": [
       "en/index.html"
     ]
   },
-  "347": {
+  "348": {
     "text": "YouTube demo",
     "context": [
       "en/index.html"
     ]
   },
-  "348": {
+  "349": {
     "text": "Analyze data in the browser or recreate charts in R with DeepSeek Harness. See a real workspace, a plugin demo and setup instructions.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "349": {
+  "350": {
     "text": "Rcoder products | Rcoder",
     "context": [
       "en/products/index.html"
     ]
   },
-  "350": {
+  "351": {
     "text": "Two ways to use Rcoder",
     "context": [
       "en/products/index.html"
     ]
   },
-  "351": {
+  "352": {
     "text": "Watch demo",
     "context": [
       "en/products/index.html"
     ]
   },
-  "352": {
+  "353": {
     "text": "Rcoder Web",
     "context": [
       "en/products/index.html"
     ]
   },
-  "353": {
+  "354": {
     "text": "Ask a question in plain language. Let AI analyze your table, plot the results and create a Word report or PowerPoint slides.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "354": {
+  "355": {
     "text": "No R installation needed. Connect a model to use AI.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "355": {
+  "356": {
     "text": "Screenshot",
     "context": [
       "en/products/index.html"
     ]
   },
-  "356": {
+  "357": {
     "text": "Rcoder Charts",
     "context": [
       "en/products/index.html"
     ]
   },
-  "357": {
+  "358": {
     "text": "DSH plugin",
     "context": [
       "en/products/index.html"
     ]
   },
-  "358": {
+  "359": {
     "text": "Upload a reference chart to generate editable R code. Refine colors and layout in the chat.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "359": {
+  "360": {
     "text": "Requires DeepSeek Harness and local R. To recreate a chart, choose a model that accepts images.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "360": {
+  "361": {
     "text": "Copy install prompt",
     "context": [
       "en/products/index.html"
     ]
   },
-  "361": {
+  "362": {
     "text": "Setup guide",
     "context": [
       "en/products/index.html"
     ]
   },
-  "362": {
+  "363": {
     "text": "Send this prompt to the DSH agent",
     "context": [
       "en/products/index.html"
     ]
   },
-  "363": {
+  "364": {
     "text": "Install the dsh-rcoder-ggplot plugin in DSH and tell me how to configure local R.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "364": {
+  "365": {
     "text": "Manual installation",
     "context": [
       "en/products/index.html"
     ]
   },
-  "365": {
+  "366": {
     "text": "In DSH, open Plugins → Add plugin → npm and enter this package name.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "366": {
+  "367": {
     "text": "Reload DSH when prompted. In Settings → Rcoder settings, detect and test R.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "367": {
+  "368": {
     "text": "Copied. Send it to your agent.",
     "context": [
       "en/products/index.html"
     ]
   },
-  "368": {
+  "369": {
     "text": "Could not copy. Select the instruction and copy it manually.",
     "context": [
       "en/products/index.html"
-    ]
-  },
-  "369": {
-    "text": "Close preview",
-    "context": [
-      "en/products/index.html",
-      "shared UI"
     ]
   },
   "370": {
